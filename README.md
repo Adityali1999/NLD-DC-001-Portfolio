@@ -22,12 +22,13 @@
 | [`docs/CALCULATION_PACKAGE_INDEX.md`](docs/CALCULATION_PACKAGE_INDEX.md) | Index of the calculation package with key results |
 | [`docs/FINAL_DELIVERY_AUDIT.md`](docs/FINAL_DELIVERY_AUDIT.md) | Honest status audit: completion, verification, limitations |
 | [`docs/Interview_Prep_20_Questions_DRAFT.md`](docs/Interview_Prep_20_Questions_DRAFT.md) | 20 technical questions and answers on the design |
+| [`docs/UK_PUBLIC_DATA_SITE_INVESTIGATION.md`](docs/UK_PUBLIC_DATA_SITE_INVESTIGATION.md) | Public-data site investigation: BGS boreholes, nearby investigations, EA flood and gauge data, DfT traffic, ground-parameter sensitivity |
 | [`images/`](images/) | Model views and analysis results |
 
 ## Highlights
 - **Stability without bracing:** cantilever precast columns share gable wind through steel head ties; checked by hand, by my own plane-frame solver with P-Delta, and in Robot Structural Analysis 2026 (61 of 64 results within tolerance, 3 differ by rounding).
 - **Ground model from real data:** desk study with BGS borehole logs replaced a first assumption taken 500 m away; bearing, settlement and groundwater re-checked.
-- **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); lap and anchorage check found beam bars not anchored in the columns (re-detailed in the model); slotted robustness tie across the movement joint.
+- **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); lap and anchorage check found beam bars not anchored in the columns (re-detailed in the model); slotted robustness tie across the movement joint; canopy column bases and holding-down bolts.
 - **Automated BIM:** Revit 2026 model built and revised by a pyRevit / Revit API pipeline with a commit gate (0 failures, 0 warnings), run logs, IFC4 at British National Grid coordinates, and a bar bending schedule generated from the model (73.8 t).
 
 ![Structure](images/Structural_framework.png)
