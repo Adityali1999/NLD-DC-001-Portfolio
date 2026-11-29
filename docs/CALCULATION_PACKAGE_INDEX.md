@@ -23,6 +23,7 @@ Every item is a preliminary calculation by Aditya with AI-assisted scripting: **
 | HC16 | Combined joint footing | HC16_joint_footing_calc.py | H12 links in the central wall; beam shear 0.83 | Calculated |
 | HC17 | Laps, anchorage and BBS (EC2:2023 11.4/11.5) | HC17_laps_anchorage_calc.py; lib/dc/bbs.py (BBS export) | 5 beam anchorage failures found, fixed in the model (D1p); 12 of 12 pass. BBS 73.8 t | Calculated |
 | HC18 | Slotted robustness tie at the grid-5 joint | HC18_joint_tie_calc.py, HC18_detail_sketch.py | 2 M24 8.8 in 26 x 90 slots, 20 mm fins, 2 cover plates 160 x 12; travel ±32 mm; 150 kN accidental, use 0.86 | Calculated |
+| HC19 | Canopy column base and holding-down bolts | HC19_canopy_holding_down_calc.py, HC19_detail_sketch.py | 450 x 450 x 25 plate, 4 M20 8.8 headed h_ef 400; 10/10 pass (bolt bending 0.53, edge distance 0.80) | Calculated |
 | SA01 | Own plane-frame solver (P-Delta) | sa_frame.py, SA01_run.py | Within 8% of hand checks; ties must be non-slip | Analysed (own software) |
 | SA02 | Commercial cross-check (Robot 2026) | SA02_robot_modelA.ps1, SA02_robot_full.ps1, SA02_compare.py (14 Robot models) | Warehouse line (linear, P-Delta, slip) and office frames: 61 of 64 within tolerance, 3 explained by rounding; SA01 confirmed | Analysed (commercial software) |
 | T13 | Crack widths (EC2:2023 9.2 + UK NA) | T13_crack_width_calc.py | All pass (0.16 to 0.24 mm) | Calculated |
