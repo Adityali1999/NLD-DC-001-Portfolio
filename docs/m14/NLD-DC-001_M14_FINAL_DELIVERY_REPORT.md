@@ -137,9 +137,10 @@ See the M13 report. Software cross-checks:
 | 69d8003 | Restructure |
 | 87d9187 | M11–M13 checkpoint |
 | a91a37d | M13 QA |
-| later | Final sync (see `git log`) |
+| 74daa59 | D1v sync: pond ballast + parking, QA matrix 17/3/1, visual learning index, learning links re-pointed |
+| later | Further syncs (see `git log`) |
 
-**Public `NLD-DC-001-Portfolio`:** branch `m11-m14-update` (see the M14 addendum at the end of this file).
+**Public `NLD-DC-001-Portfolio`:** branch `m11-m14-update`, commit 3a612f8 (from main 41734ec): README, docs/m10-m14, 7 new images. Not merged; Aditya merges.
 
 ## 16. Recommended next actions
 1. Merge `dc-master-delivery` (private) and `m11-m14-update` (public) after review.
