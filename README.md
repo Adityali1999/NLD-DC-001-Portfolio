@@ -9,7 +9,7 @@
 |---|---|
 | Warehouse | 80 x 55 m, eaves 10.5 m. Precast RC cantilever columns 600 x 600 in 3.5 x 3.5 x 1.5 m pocket footings, precast roof beams 400 x 1000, steel head ties, movement joint at grid 5 |
 | Office | 20 x 15 m, two storeys, RC frame on pads |
-| Site | 8 raised docks, 40 m HGV apron, 45 parking bays, 760 m³ lined attenuation pond (5 l/s outfall), fire route and hydrants |
+| Site | 8 raised docks, 40 m HGV apron, 45 parking bays, 760 m³ lined attenuation pond with ballast against groundwater uplift (5 l/s outfall), fire route and hydrants |
 | Fire | Sprinklers + REI 30 compartment wall on the movement joint |
 | Codes | EN 1990/1991 + UK NAs, BS EN 1992-1-1:2023 + UK NA, EN 1997-1, BS 8500, Approved Document B Vol 2 |
 
@@ -23,20 +23,26 @@
 | [`docs/FINAL_DELIVERY_AUDIT.md`](docs/FINAL_DELIVERY_AUDIT.md) | Honest status audit: completion, verification, limitations |
 | [`docs/Interview_Prep_20_Questions_DRAFT.md`](docs/Interview_Prep_20_Questions_DRAFT.md) | 20 technical questions and answers on the design |
 | [`docs/UK_PUBLIC_DATA_SITE_INVESTIGATION.md`](docs/UK_PUBLIC_DATA_SITE_INVESTIGATION.md) | Public-data site investigation: BGS boreholes, nearby investigations, EA flood and gauge data, DfT traffic, ground-parameter sensitivity |
-| [`images/`](images/) | Model views and analysis results |
+| [`docs/m10/`](docs/m10/), [`docs/m11/`](docs/m11/), [`docs/m12/`](docs/m12/), [`docs/m13/`](docs/m13/), [`docs/m14/`](docs/m14/) | Milestone reports: structural validation (M10), engineering coordination (M11), civil and specialist (M12), verification and QA (M13), final delivery (M14) |
+| [`docs/learning/`](docs/learning/) | Selected visual learning modules built on this design (load paths, stability, pocket foundations, design corrections) |
+| [`images/`](images/) | Model views, analysis results, sketches (force diagrams, earthworks sections, ground profile, levels and drainage) |
 
 ## Highlights
 - **Stability without bracing:** cantilever precast columns share gable wind through steel head ties; checked by hand, by my own plane-frame solver with P-Delta, and in Robot Structural Analysis 2026 (61 of 64 results within tolerance, 3 differ by rounding).
 - **Ground model from real data:** desk study with BGS borehole logs replaced a first assumption taken 500 m away; bearing, settlement and groundwater re-checked.
 - **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); lap and anchorage check found beam bars not anchored in the columns (re-detailed in the model); slotted robustness tie across the movement joint; canopy column bases and holding-down bolts.
-- **Automated BIM:** Revit 2026 model built and revised by a pyRevit / Revit API pipeline with a commit gate (0 failures, 0 warnings), run logs, IFC4 at British National Grid coordinates, and a bar bending schedule generated from the model (73.8 t).
+- **Automated BIM:** Revit 2026 model built and revised by a pyRevit / Revit API pipeline with a commit gate (0 failures, 0 warnings), run logs, georeferenced IFC4 (EPSG:27700 with map conversion), and a bar bending schedule generated from the model (about 73.4 t).
+- **Coordination beyond "zero warnings":** Revit-API clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified). Found and fixed real defects: footing reinforcement through pocket voids, dock leveller pits over a footing, a placeholder side rail inside the gable beams, an apron slab overlapping a retaining wall.
+- **Verification register:** 20 governing components, each with its check level (self-check, alternative calculation, Robot / Navisworks / Vehicle Tracking cross-check). None is independently reviewed.
+- **Swept paths:** Autodesk Vehicle Tracking 2027 (FTA 2016 artic): access into the yard verified; the road-to-yard corner failed and was fixed with an 8 m kerb radius. Reverse docking still to verify.
+- **Office slab:** Robot plate models (rigid and flexible supports, mesh-converged) showed the hand-method coefficients were unconservative at supports and spans; the provided steel still passes (0.96 / 0.71).
 
 ![Structure](images/Structural_framework.png)
 ![Foundations](images/Foundations_and_reinforcement.png)
 ![Analysis](images/NLD-DC-001_structural_analysis_results.png)
 
 ## Limitations (stated in full in the audit)
-No ground investigation (parameters assumed); no independent engineer review; swept-path check in Vehicle Tracking outstanding; drainage is a strategy without a network model; supplier-designed items (cladding, purlins, doors, sprinklers, precast connections) are placeholders; envelope at LOD 300.
+No ground investigation (parameters inferred from public records); no independent engineer review; reverse docking swept paths outstanding; drainage is a strategy without a network model; supplier-designed items (cladding, purlins, doors, sprinklers, precast connections) are placeholders; model at LOD 300; the warehouse pad footings are modelled 350 mm higher than designed (a documented Revit modelling limitation). Engineering completion by my own reproducible scoring: **59.6%** (verification 20%, independent assurance 0%).
 
 ## How it was made
-I set the brief and made every design decision (recorded with options, consequences and dates). An AI assistant (Claude) wrote the automation and calculation scripts and drafted documents under my direction; I reviewed the results. Licensed standards were used locally and are not reproduced here.
+I set the brief and made the key design decisions (recorded with options, consequences and dates); some routine choices were delegated to the AI assistant and are recorded as such. An AI assistant (Claude) wrote the automation and calculation scripts, drove the engineering software, and drafted documents under my direction; I reviewed the results. Licensed standards were used locally and are not reproduced here.
