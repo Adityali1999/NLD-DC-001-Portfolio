@@ -155,3 +155,17 @@ See the M13 report. Software cross-checks:
 1. Review and merge the two pull requests (links in the GitHub branch pages).
 2. Choose X14 option A or B.
 3. Run reverse docking in Vehicle Tracking: Civil 3D 2027, open `07_Highways/T17b_Vehicle_Tracking_Base.dwg`, Park Vehicle into D8; or ask Claude to drive it with you watching.
+
+## Addendum A — 2026-11-30 00:23 (Europe/London)
+Work after the main report, on Aditya's instruction "finish as much as possible".
+
+| Item | Result | Evidence |
+|---|---|---|
+| D1v saved | Pond membrane + ballast, 3 accessible bays, 9 EV-ready bays, charger, cycle shelter; saved 30/11 00:07:44; re-run `run_20261130_000805` created 0 (gatehouse rebar ping-pong fix confirmed) | run logs |
+| M13b alternative checks (same author, different method; not independent) | Forklift: Annex C dynamic force 0.2–0.4 of static 5W (static governs); fibre-integration M_Rd within 0.4% of M11-P2; sliding 0.85 with tan δ (M11-P2's 1.03 is the cautious bound). Ground slab: Westergaard first-crack stresses near or above plain flexural strength at rack legs near joints, so local cracking is expected and the fibre post-crack capacity is essential (HC12 ULS unchanged). Pond: FoS 1.13 agrees, but the limit is 23.52 m AOD at 18 kN/m³ (0.02 m margin) and 17 kN/m³ fails: **specification tightened to γ ≥ 19 kN/m³ tested** | `05_Structural_Engineering/M13b_alternative_checks_results.md`; M11-P1 addendum |
+| Verification register | 0 self-check-only rows (was 3); all rows have an alternative calculation or a software cross-check; still 0 independent | M13 register |
+| D1w pedestrian routes | Drivers' walkway apron → gatehouse (CV-WALK-DRV1/2); 2 m footway A605 → car park on the side away from HGVs (CV-FOOT-ACC/RD). `run_20261130_002032` COMMITTED, 4 created, 0 failed, 0/0 warnings, no clash pairs for review; 4 LD 150 slabs in IFC 002041; saved 00:21:51 | run log, clash report |
+| Consistency matrix | 22 rows: 18 match, 3 documented mismatch, 1 partial | M13 matrix |
+| Scores | Engineering **60.1%** (was 59.6%), ceiling 64.0%, preliminary 75.1%, mean M 69.3%, mean C 76.1%, mean V 21.1%, independent 0% | `01_Project_Management/M14_scoring_results.md` |
+
+Still open: X14 footing level (default kept: documented limitation, option A), reverse docking swept path (needs Aditya at Vehicle Tracking), Navisworks re-run on the latest IFC, and the external items X1–X15.

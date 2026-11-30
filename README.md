@@ -42,7 +42,7 @@
 ![Analysis](images/NLD-DC-001_structural_analysis_results.png)
 
 ## Limitations (stated in full in the audit)
-No ground investigation (parameters inferred from public records); no independent engineer review; reverse docking swept paths outstanding; drainage is a strategy without a network model; supplier-designed items (cladding, purlins, doors, sprinklers, precast connections) are placeholders; model at LOD 300; the warehouse pad footings are modelled 350 mm higher than designed (a documented Revit modelling limitation). Engineering completion by my own reproducible scoring: **59.6%** (verification 20%, independent assurance 0%).
+No ground investigation (parameters inferred from public records); no independent engineer review; reverse docking swept paths outstanding; drainage is a strategy without a network model; supplier-designed items (cladding, purlins, doors, sprinklers, precast connections) are placeholders; model at LOD 300; the warehouse pad footings are modelled 350 mm higher than designed (a documented Revit modelling limitation). Engineering completion by my own reproducible scoring: **60.1%** (verification 21%, independent assurance 0%).
 
 ## How it was made
 I set the brief and made the key design decisions (recorded with options, consequences and dates); some routine choices were delegated to the AI assistant and are recorded as such. An AI assistant (Claude) wrote the automation and calculation scripts, drove the engineering software, and drafted documents under my direction; I reviewed the results. Licensed standards were used locally and are not reproduced here.

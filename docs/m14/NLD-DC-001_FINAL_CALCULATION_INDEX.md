@@ -1,5 +1,5 @@
 # NLD-DC-001 Final calculation index (DRAFT)
-Generated 2026-11-29 16:10 by 01_Project_Management/make_calc_index.py. Every note is DRAFT, preliminary and self-checked; see 15_Verification_and_QA/M13_Computational_Verification_Register_DRAFT.md for which have alternative or software checks. No note is independently verified.
+Generated 2026-11-30 00:23 by 01_Project_Management/make_calc_index.py. Every note is DRAFT, preliminary and self-checked; see 15_Verification_and_QA/M13_Computational_Verification_Register_DRAFT.md for which have alternative or software checks. No note is independently verified.
 
 Repository paths are relative to `projects/industrial-distribution-centre/` in the private repository.
 
@@ -33,6 +33,7 @@ Repository paths are relative to `projects/industrial-distribution-centre/` in t
 | M11 | Structural | M11-P1 / P4: pocket footing rebar correction and clash coordination (DRAFT) | DRAFT, not for construction | `05_Structural_Engineering/M11_P1_P4_Pocket_and_Clash_Coordination_DRAFT.md` | M11_C1_F5_step_detail.png, M11_C1_F5_step_detail.py, M11_C1_F5_step_detail_results.txt, M11_P2_force_diagrams.png, M11_P2_force_diagrams.py, M11_P2_forklift_canopy_calc.py ... |
 | M11 | Structural | M11-P2 structural checks: forklift impact, canopy uplift LTB, office slab plate model (DRAFT) | DRAFT, not for construction | `05_Structural_Engineering/M11_P2_Structural_Checks_DRAFT.md` | M11_C1_F5_step_detail.png, M11_C1_F5_step_detail.py, M11_C1_F5_step_detail_results.txt, M11_P2_force_diagrams.png, M11_P2_force_diagrams.py, M11_P2_forklift_canopy_calc.py ... |
 | M13 | Structural | M13 dock wall drained sliding: alternative check (DRAFT) | DRAFT | `05_Structural_Engineering/M13_dock_wall_alt_check_results.md` | M13_dock_wall_alt_check.py |
+| M13b | Structural | M13b alternative checks (DRAFT) | DRAFT | `05_Structural_Engineering/M13b_alternative_checks_results.md` | M13b_alternative_checks.py |
 | SA01 | Structural | SA01 Software frame analysis vs hand checks (DBR §10) (DRAFT) | Two plane-frame models run and compared with HC02, HC06 and HC08. Every member still passes. Two findings. Not for construction. Not checked. | `05_Structural_Engineering/SA01_Frame_Analysis_DRAFT.md` | SA01_results.txt, SA01_run.py |
 | SA02 | Structural | SA02 Brief: cross-check SA01 in commercial software (Robot or Tekla Structural Designer) (DRAFT) | DRAFT | `05_Structural_Engineering/SA02_Commercial_Crosscheck_Brief_DRAFT.md` | SA02_A_SLIP_E17.5_tieEA0.01.rtd, SA02_A_SLS_E17.5.rtd, SA02_A_SLS_E35.rtd, SA02_A_ULS_E10.5_PD.rtd, SA02_A_ULS_E10.5_linear.rtd, SA02_A_ULS_E35_PD.rtd ... |
 | SA02 | Structural | SA02 Robot Structural Analysis Professional 2026 (version 26) vs SA01, run 2026-11-28 16:56 | DRAFT | `05_Structural_Engineering/SA02_compare_results.md` | SA02_A_SLIP_E17.5_tieEA0.01.rtd, SA02_A_SLS_E17.5.rtd, SA02_A_SLS_E35.rtd, SA02_A_ULS_E10.5_PD.rtd, SA02_A_ULS_E10.5_linear.rtd, SA02_A_ULS_E35_PD.rtd ... |
@@ -63,4 +64,4 @@ Repository paths are relative to `projects/industrial-distribution-centre/` in t
 | M13 | Verification and QA | M13 IFC validation report (DRAFT) | DRAFT | `15_Verification_and_QA/M13_IFC_Validation_Report.md` | M13_model_qa.py |
 | M13 | Verification and QA | M13 model element inventory (DRAFT) | DRAFT | `15_Verification_and_QA/M13_Model_Element_Inventory.md` | M13_model_qa.py |
 
-Total notes: 57.
+Total notes: 58.

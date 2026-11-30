@@ -43,8 +43,8 @@ Inputs:
 |---|---|---|
 | Car park → office entrance | Car park south of the building; HGVs confined to the north yard by the building itself | **Good inherent segregation:** no pedestrian route crosses the HGV yard |
 | Fire appliance route along the car park aisle (FR 200, T14) | Shared with cars | Acceptable: low speed, hammerhead keep-clear hatched |
-| Drivers from the yard to the gatehouse/office | Not defined | **Gap:** a marked walkway along the apron east edge to the gatehouse, with barriers at the dock fronts [proposed] |
-| Footway from the A605 (bus or walk-in staff) | Not modelled | **Gap:** a 2 m footway along the access road to the car park (crosses the HGV entrance: needs a crossing point with visibility) |
+| Drivers from the yard to the gatehouse/office | **D1w: CV-WALK-DRV1/2, 1.8 m walkway from the apron east edge (north of the T17c taper) to the gatehouse** | Barriers at the dock fronts and the walkway edge still to detail |
+| Footway from the A605 (bus or walk-in staff) | **D1w: CV-FOOT-ACC + CV-FOOT-RD, 2 m footway on the south side of the access road and the east side of the car road** | Routed so it never crosses the HGV road; one dropped-kerb crossing of the car road at the car park (markings not modelled) |
 
 ## 5. Pavements and drainage of roads
 - **Construction:** T20 sets HD 250 (yard), FR 200 (fire route) and LD 150 (car park, permeable blocks in the north row). It needs a CBR from the GI (M11 GI spec §2).
