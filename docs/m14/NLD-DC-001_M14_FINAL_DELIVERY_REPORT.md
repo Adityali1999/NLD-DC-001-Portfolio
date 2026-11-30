@@ -8,7 +8,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 - **Public main:** 41734ec (HC19 + site investigation merged).
 
 ## 2. Final checkpoint (at the time of writing)
-- **Model:** file saved 16:06:15 (run `run_20261129_160440`). Run `run_20261129_205629` (D1v) COMMITTED in the open Revit session (0 failed, 0/0 warnings), not yet saved to disk at 21:01.
+- **Model:** file saved 16:06:15 (run `run_20261129_160440`). Run `run_20261129_205629` (D1v) COMMITTED (0 failed, 0/0 warnings), saved 30/11 00:07:44; re-run `run_20261130_000805` created 0 (gatehouse fix confirmed).
 - **IFC:** IFC4 georeferenced.
 - **Private branch:** `dc-master-delivery` (commits below).
 - **Engineering completion:** **59.6%** (ceiling 63.6%).
@@ -90,7 +90,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 - **Run 155557:** gatehouse roof retyped to C40/50.
 - **Run 160440:** 80 purlin/rail placeholders relabelled.
 - **Run 205629 (D1v):** pond membrane at 22.20 + ballast 22.20-23.00 (replaces EN-POND-LINER); 3 accessible bays, 9 EV-ready bays, charger post, cycle shelter (M12). COMMITTED, 0 failed, 0/0 warnings.
-- **revise.py fix (D1v):** the HC09 gatehouse routine no longer forces the roof back to 'DC RC Slab 200' when it carries its own C40/50 duplicate type; this stops 44 gatehouse rebar sets being rebuilt every run. Not yet confirmed by a run.
+- **revise.py fix (D1v):** the HC09 gatehouse routine no longer forces the roof back to 'DC RC Slab 200' when it carries its own C40/50 duplicate type; this stops 44 gatehouse rebar sets being rebuilt every run. Confirmed by run 000805 (created 0).
 - **Earlier today:**
   - pocket top mats;
   - HT3E/JL3;
