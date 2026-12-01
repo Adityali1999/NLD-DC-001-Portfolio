@@ -1,5 +1,5 @@
 # NLD-DC-001 Final calculation index (DRAFT)
-Generated 2026-11-30 00:23 by 01_Project_Management/make_calc_index.py. Every note is DRAFT, preliminary and self-checked; see 15_Verification_and_QA/M13_Computational_Verification_Register_DRAFT.md for which have alternative or software checks. No note is independently verified.
+Generated 2026-12-01 20:21 by 01_Project_Management/make_calc_index.py. Every note is DRAFT, preliminary and self-checked; see 15_Verification_and_QA/M13_Computational_Verification_Register_DRAFT.md for which have alternative or software checks. No note is independently verified.
 
 Repository paths are relative to `projects/industrial-distribution-centre/` in the private repository.
 
@@ -58,10 +58,14 @@ Repository paths are relative to `projects/industrial-distribution-centre/` in t
 | M12 | Civil / highways / drainage | M12 earthworks sections (existing EA LiDAR vs proposed, from config D1u) | DRAFT | `06_Civil_Engineering/M12_earthworks_sections_results.md` | M12_Earthworks_Sections_DRAFT.png, M12_earthworks_sections.py |
 | T20 | Civil / highways / drainage | T20 Pavement design: HGV yard, ramp, access road, car areas (DRAFT, outline) | DRAFT | `07_Highways/T20_Pavement_Design_DRAFT.md` | T20_pavement_calc.py |
 | T21 | Civil / highways / drainage | T21 Surface-water drainage strategy (DRAFT, in progress) | DRAFT | `08_Drainage_and_SuDS/T21_Surface_Water_Drainage_DRAFT.md` | T21_drainage_calc.py, T21_drainage_calc_results.txt, T21_network_calc.py, T21_network_calc_results.txt |
+| AR10 | Fire and building coordination | AR10 Building Regulations compliance matrix (DRAFT) | DRAFT | `09_Building_Coordination/AR10_Building_Regulations_Compliance_Matrix_DRAFT.md` |  |
+| CS01 | Fire and building coordination | CS01 CDM designer risk register (DRAFT) | DRAFT | `09_Building_Coordination/CS01_CDM_Designer_Risk_Register_DRAFT.md` |  |
 | T14 | Fire and building coordination | T14 Outline fire strategy (DRAFT) | Outline done. Compartmentation option A adopted (sprinklers + wall on the grid-5 joint) [DECISION, Aditya, 28/11/2026]. Office fire path still to be laid out (T16). | `09_Building_Coordination/T14_Outline_Fire_Strategy_DRAFT.md` | T14_escape_check.py, T14_escape_check_results.txt, T14_fire_path_calc.py, T14_fire_path_calc_results.txt |
 | M13 | Verification and QA | M13 calculation-to-model consistency matrix (DRAFT) | DRAFT | `15_Verification_and_QA/M13_Calc_to_Model_Consistency_Matrix.md` | M13_model_qa.py |
 | M13 | Verification and QA | M13 Computational verification register (DRAFT) | DRAFT | `15_Verification_and_QA/M13_Computational_Verification_Register_DRAFT.md` | M13_model_qa.py |
 | M13 | Verification and QA | M13 IFC validation report (DRAFT) | DRAFT | `15_Verification_and_QA/M13_IFC_Validation_Report.md` | M13_model_qa.py |
 | M13 | Verification and QA | M13 model element inventory (DRAFT) | DRAFT | `15_Verification_and_QA/M13_Model_Element_Inventory.md` | M13_model_qa.py |
+| QA01 | Verification and QA | QA01 Project quality plan (DRAFT) | DRAFT | `15_Verification_and_QA/QA01_Project_Quality_Plan_DRAFT.md` |  |
+| QA12 | Verification and QA | QA12 Outstanding issues register (DRAFT) | DRAFT | `15_Verification_and_QA/QA12_Outstanding_Issues_Register_DRAFT.md` |  |
 
-Total notes: 58.
+Total notes: 62.
