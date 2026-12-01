@@ -1,5 +1,5 @@
 # QA12 Outstanding issues register (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:23 (Europe/London). One list of everything still open. External items keep their X numbers from the external requirements register.
+NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). One list of everything still open. External items keep their X numbers from the external requirements register.
 
 | # | Issue | Type | Owner | Unblocks | Status |
 |---|---|---|---|---|---|

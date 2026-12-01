@@ -1,5 +1,5 @@
 # PM03 Scope of works (DRAFT)
-NLD-DC-001 Industrial Distribution Centre. Written 2026-12-01 20:15 (Europe/London). **Portfolio project: fictional client, real site east of Oundle. DRAFT, LOD 300, not for construction, no independent review.**
+NLD-DC-001 Industrial Distribution Centre. Written 2026-12-01 20:20 (Europe/London). **Portfolio project: fictional client, real site east of Oundle. DRAFT, LOD 300, not for construction, no independent review.**
 
 ## 1. Purpose
 Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a distribution centre as a professional portfolio, using real public site data, reproducible calculations and an automated Revit model, and publish it honestly with its limits.

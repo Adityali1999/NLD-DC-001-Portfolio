@@ -1,5 +1,5 @@
 # PM11 / BM06 Responsibility matrix (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:16 (Europe/London). Portfolio project. R = responsible, A = accountable, C = consulted, I = informed. "Claude" = AI assistant used under Aditya's direction (see the honest AI-assistance section of the interview pack).
+NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. R = responsible, A = accountable, C = consulted, I = informed. "Claude" = AI assistant used under Aditya's direction (see the honest AI-assistance section of the interview pack).
 
 | Activity | Aditya (graduate engineer, owner) | Claude (AI assistant) | External (not engaged) |
 |---|---|---|---|

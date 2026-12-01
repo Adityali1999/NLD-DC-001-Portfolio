@@ -1,5 +1,5 @@
 # FB08 Connection and bolt schedule (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:19 (Europe/London). Compiled from the hand checks; **preliminary, not for fabrication; final connection design by the precast and steel suppliers (X8).** Counts are from the model where the placeholders exist.
+NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Compiled from the hand checks; **preliminary, not for fabrication; final connection design by the precast and steel suppliers (X8).** Counts are from the model where the placeholders exist.
 
 | Ref | Connection | Components | Governing check | Source |
 |---|---|---|---|---|

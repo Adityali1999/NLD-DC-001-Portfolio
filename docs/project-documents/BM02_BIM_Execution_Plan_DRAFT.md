@@ -1,5 +1,5 @@
 # BM02 BIM execution plan, with information requirements (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:17 (Europe/London). Portfolio project. Follows the ISO 19650 structure in outline (standard not reproduced). Covers BM01 (information requirements), BM03 (delivery plan), BM05 (level of information need), BM07 (CDE), BM08 (naming and revisions), BM09 (federation), BM11 (authoring standards) and BM14 (exchanges).
+NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows the ISO 19650 structure in outline (standard not reproduced). Covers BM01 (information requirements), BM03 (delivery plan), BM05 (level of information need), BM07 (CDE), BM08 (naming and revisions), BM09 (federation), BM11 (authoring standards) and BM14 (exchanges).
 
 ## 1. Information requirements (BM01)
 | Purpose | Information needed | Format |

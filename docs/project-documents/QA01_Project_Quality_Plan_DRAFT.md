@@ -1,5 +1,5 @@
 # QA01 Project quality plan (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:22 (Europe/London). Portfolio project. Describes the controls actually used; it does not claim a certified quality system.
+NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Describes the controls actually used; it does not claim a certified quality system.
 
 ## 1. Principles
 1. Status from evidence only: a status (Modelled > Detailed > Analysed > Coordinated > Internally checked > Independently verified > Approved) is reported only with a run log or a calculation.

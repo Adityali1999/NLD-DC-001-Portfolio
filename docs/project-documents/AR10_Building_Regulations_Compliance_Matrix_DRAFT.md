@@ -1,5 +1,5 @@
 # AR10 Building Regulations compliance matrix (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:21 (Europe/London). England, Approved Documents as the route. Status words: **Addressed** (project document exists), **Partial**, **Not addressed**, **External** (needs a specialist or approval). Nothing here is a compliance certificate.
+NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). England, Approved Documents as the route. Status words: **Addressed** (project document exists), **Partial**, **Not addressed**, **External** (needs a specialist or approval). Nothing here is a compliance certificate.
 
 | Part | Requirement | Status | Evidence / gap |
 |---|---|---|---|
