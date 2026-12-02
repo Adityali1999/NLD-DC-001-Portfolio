@@ -1,5 +1,5 @@
 # PM07 Design inputs and assumptions register (DRAFT)
-NLD-DC-001. Generated 2026-12-01 20:20 by `make_project_documents.py`: every [ASSUMED], [TBC] and [CHECK] tag in the project documents, with its context. Also covers PM05 (engineering inputs): each assumption names the input it stands in for. Consolidated earlier register: `05_Structural_Design/Calcs/M10_F_Verification_and_Assumptions_Register_DRAFT.md`.
+NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [ASSUMED], [TBC] and [CHECK] tag in the project documents, with its context. Also covers PM05 (engineering inputs): each assumption names the input it stands in for. Consolidated earlier register: `05_Structural_Design/Calcs/M10_F_Verification_and_Assumptions_Register_DRAFT.md`.
 
 | # | File | Statement (up to the tag) | Continues |
 |---|---|---|---|
@@ -73,8 +73,8 @@ NLD-DC-001. Generated 2026-12-01 20:20 by `make_project_documents.py`: every [AS
 | 68 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Element / Exposure class / Concrete / c_min,dur + Δc_dev = c_nom / Used in calcs / model / Fire resistance (Approved Document B Vol 2, Table B4 [CHECK: AD B not in the licensed set] | ) / |
 | 69 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | = 40 mm / 40 / 40, OK / Single-storey storage building: structural frame need not have fire resistance, except members supporting a boundary or compartment wall [CHECK, boundary distances unknown] | / |
 | 70 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Warehouse pocket footings, canopy pads / XC2 + ground chemical class AC-2s assumed (Jurassic mudstone can contain pyrite) [ASSUMED, GI] | / C32/40 designed concrete to DC-2 limits; footings CEM I |
-| 71 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | slabs (heated, inside the envelope) / XC1 / C32/40 / 15 + 10 = 25 mm / slab 25, beams and columns 30 / model 40, OK / 2 storeys, office, top floor < 5 m: R30 [CHECK AD B] | . EN 1992-1-2 tabulated minima for R30 (about 200 mm colum |
-| 72 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | top floor < 5 m: R30 [CHECK AD B]. EN 1992-1-2 tabulated minima for R30 (about 200 mm columns, 80 mm beam width, 60 mm slab, axis distances 10 to 25 mm [CHECK EN 1992-1-2] | ) are far exceeded / |
+| 71 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | slabs (heated, inside the envelope) / XC1 / C32/40 / 15 + 10 = 25 mm / slab 25, beams and columns 30 / model 40, OK / 2 storeys, office, top floor &lt; 5 m: R30 [CHECK AD B] | . EN 1992-1-2 tabulated minima for R30 (about 200 mm colum |
+| 72 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | top floor &lt; 5 m: R30 [CHECK AD B]. EN 1992-1-2 tabulated minima for R30 (about 200 mm columns, 80 mm beam width, 60 mm slab, axis distances 10 to 25 mm [CHECK EN 1992-1-2] | ) are far exceeded / |
 | 73 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / XC4 (+ XF1 freeze-thaw on vertical faces) / C40/50 [DECISION, Aditya, 27/11/2026] / 30 + 10 = 40 mm / 40 / 40, OK (HC09 updated) / Single storey: none [CHECK AD B] | / |
 | 74 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Canopy / Steel, galvanised / S355 / n/a / n/a / Open canopy: none [CHECK] | / |
 | 75 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Warehouse roof: purlins, cladding, insulation, services / 0.25 kN/m² total (adopted by Aditya, 27/11/2026). Component breakdown and supplier figure [TBC] | / [ASSUMED] / |
@@ -174,7 +174,7 @@ NLD-DC-001. Generated 2026-12-01 20:20 by `make_project_documents.py`: every [AS
 | 169 | `HC18_Slotted_Joint_Tie_DRAFT.md` | / Differential head sway of the halves, X wind (SA01 range 5 to 9 mm) / 10 mm [ASSUMED] | / |
 | 170 | `HC18_Slotted_Joint_Tie_DRAFT.md` | / Erection tolerance / ±10 mm [ASSUMED] | / |
 | 171 | `HC18_Slotted_Joint_Tie_DRAFT.md` | Service: the joint slides at about 4 kN (μ 0.1 PTFE, snug clamp 10 kN per bolt [ASSUMED] | ), small against the 31 to 56 kN head-tie forces, so the h |
-| 172 | `HC19_Canopy_Holding_Down_DRAFT.md` | Codes: EN 1993-1-8 (not in the licensed set: formulae as HC06/HC07); EN 1992-4 (not held: anchor formulae from public summaries, [CHECK] | ); EC2:2023 for the pads. Script `HC19_canopy_holding_down |
+| 172 | `HC19_Canopy_Holding_Down_DRAFT.md` | Codes: EN 1993-1-8 (not in the licensed set: formulae as HC06/HC07); EN 1992-4 (not held: anchor formulae from public summaries, [CHECK] | ); EC2:2023 for the pads. Script 'HC19_canopy_holding_down |
 | 173 | `HC19_Canopy_Holding_Down_DRAFT.md` | / Grout / 40 mm non-shrink, 40 N/mm² [ASSUMED] | / |
 | 174 | `HC19_Canopy_Holding_Down_DRAFT.md` | M 28 kNm (wind) with uplift N −34 kN; compression case N +40 kN [ASSUMED] | ; base shear V = 1.5 x 4.65 = 7.0 kN. |
 | 175 | `M10_B2_Purlins_Rails_Panels_DRAFT.md` | purlin uplift capacities are used as a proxy for rail suction capacity (inner flange unrestrained in both cases). Side-rail tables from the supplier must confirm this [TBC] | . |

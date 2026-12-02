@@ -1,5 +1,5 @@
 # PM06 Standards and guidance register (DRAFT)
-NLD-DC-001. Generated 2026-12-01 20:20 by `01_Project_Management/make_project_documents.py` from the standards actually cited in the project documents. **Licensed texts are held privately for reading only; they are cited by clause and never reproduced or uploaded.** Where a document says a standard is not held, its use is marked [CHECK] there.
+NLD-DC-001. Generated 2026-12-02 04:37 by `01_Project_Management/make_project_documents.py` from the standards actually cited in the project documents. **Licensed texts are held privately for reading only; they are cited by clause and never reproduced or uploaded.** Where a document says a standard is not held, its use is marked [CHECK] there.
 
 | Standard / guidance | Subject | Cited in (files) | Number of files |
 |---|---|---|---|
