@@ -6,6 +6,7 @@ Inputs:
 - **Car park:** config.PAVEMENTS and the car park markings in lib/dc/envelope.py (bays counted below).
 
 ## 1. Access and junction
+
 | Item | Status | Evidence | Gap |
 |---|---|---|---|
 | Single access from the A605 opposite the yard (L1), about 50 m road into the apron, 10 m wide, 1 in 25 | Modelled (CV-ACCESS2) | T16, T19 | Junction form (priority/ghost island), visibility splays and the stopping sight distance are not designed. **Junction capacity is not claimed**: AADF 21 839 is a link flow, and turning flows are unmeasured (T16) |
@@ -13,6 +14,7 @@ Inputs:
 | Road/apron inner corner (x 80, y 72) | **Resolved:** 8 m kerb radius / taper (about 3.3 m clearance), CV-ACCESS-NE-TAPER | M11-T17c | — |
 
 ## 2. HGV circulation and docking (Vehicle Tracking, FTA 2016 articulated vehicle)
+
 | Manoeuvre | Result |
 |---|---|
 | A605 access road → apron | Pass (software swept path) after the corner fix |
@@ -22,6 +24,7 @@ Inputs:
 | Apron depth 40 m in front of the dock face | Consistent with common 35–40 m guidance for 16.5 m artics [CHECK operator] |
 
 ## 3. Car parking (counted from the model markings)
+
 | Row | Bays | Size |
 |---|---|---|
 | North (x 31–70), less 5 bays given to accessible spaces (D1v) | 11 | 2.4 x 4.8 m |
@@ -39,6 +42,7 @@ Inputs:
 | HGV parking / drivers' welfare | None separate | Trailers wait on the docks or the north strip; driver welfare at the gatehouse [CHECK operator] |
 
 ## 4. Pedestrian and vehicle segregation
+
 | Route | Arrangement | Finding |
 |---|---|---|
 | Car park → office entrance | Car park south of the building; HGVs confined to the north yard by the building itself | **Good inherent segregation:** no pedestrian route crosses the HGV yard |

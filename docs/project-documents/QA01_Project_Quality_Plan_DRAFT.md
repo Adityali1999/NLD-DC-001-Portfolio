@@ -8,6 +8,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Describ
 4. Times on every record are read from the clock.
 
 ## 2. Controls
+
 | Control | How | Evidence |
 |---|---|---|
 | Model change control | One master script; commit gate (all phases OK, 0 failed, no new warnings) or rollback | `19_Automation_Logs/run_*.md` |

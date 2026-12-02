@@ -2,6 +2,7 @@
 NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project, DRAFT.
 
 ## 1. Datum
+
 | Item | Value | Source |
 |---|---|---|
 | Revit internal origin | British National Grid E 504 700, N 287 980 | `config.SITE_E`, `SITE_N`; `setup.py _site_position` |
@@ -12,6 +13,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project, DRAFT.
 | Project north | Grid aligned to BNG (no rotation) | setup.py |
 
 ## 2. Model levels relative to the datum
+
 | Level / item | Model (m) | m AOD |
 |---|---|---|
 | Warehouse FFL | 0.00 | 25.30 |
@@ -24,6 +26,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project, DRAFT.
 IFC4 export (docs.export_ifc) passes the georeference options `GeoRefEPSGCode`, `GeoRefCRSName`, `GeoRefCRSDesc`, `GeoRefGeodeticDatum`, `GeoRefMapUnit` to `IFCExportOptions.AddOption`. The IFC files contain `IfcProjectedCRS` (EPSG:27700) and `IfcMapConversion` (verified 29/11/2026 10:51, M11 report).
 
 ## 4. Checks done
+
 | Check | Result | Evidence |
 |---|---|---|
 | BNG → WGS84 conversion of the origin | Within 1 m of an independent conversion | M11 report P3 |

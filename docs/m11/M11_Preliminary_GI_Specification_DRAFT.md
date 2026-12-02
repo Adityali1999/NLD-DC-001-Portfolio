@@ -16,6 +16,7 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 - **C:** construction or environmental.
 
 ## 1. Exploratory holes (about 14 positions; model coordinates in m)
+
 | Ref | Type, depth | Position | Closes | Rank |
 |---|---|---|---|---|
 | BH1–BH4 | Cable percussion to 15 m or 5 m into competent clay/mudstone, SPT every 1.5 m, U100/UT samples in clay | Warehouse corners (0,0), (80,0), (0,55), (80,55) | Two-layer model A: gravel thickness, clay c_u profile; whether the Stamford Member or Upper Lias lies beneath (T05 conflict) | A |
@@ -26,6 +27,7 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 | TP1–TP4 | Machine trial pits to 3 m, pit-wall logging, plate load test at formation | Two warehouse pads, dock wall, apron | Gravel density, stability and inflow at 23.45 formation (M10-A6 sump pumping) | B/C |
 
 ## 2. In-situ testing
+
 | Test | Where | Closes |
 |---|---|---|
 | SPT N with depth; energy-ratio certificate | All BHs | Gravel φ', settlement E' (T06 used E' 30–50 MPa) |
@@ -34,6 +36,7 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 | CBR (plate or DCP) | Apron, road, car park | T20 pavement thickness |
 
 ## 3. Groundwater and gas monitoring
+
 | Item | Duration | Closes |
 |---|---|---|
 | Standpipes with data loggers in BH1, BH5, BH7, plus one at the north site edge | **Over a full winter (October to April), plus a pre-construction summer reading** | Adverse 23.5 m AOD retained in M10-A6; pond uplift (M11-P1); dock key 22.90 and pad formations 23.45 relative to the water table. Monitoring **confirms** the assumption; it does not replace the ballast |
@@ -41,6 +44,7 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 | River level correlation (EA gauge data) | Same period | Groundwater–Nene continuity (T05) |
 
 ## 4. Laboratory testing
+
 | Test | Samples | Closes |
 |---|---|---|
 | Classification: moisture content, Atterberg limits, PSD | All strata | Shrink–swell (gatehouse, kerbs), gravel fines |

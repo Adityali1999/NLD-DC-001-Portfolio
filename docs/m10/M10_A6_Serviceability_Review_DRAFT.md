@@ -5,6 +5,7 @@ Review instruction (2026-11-29): retain 23.5 m AOD as an adverse groundwater sce
 
 ## 1. Groundwater 23.5 m AOD (retained as an adverse scenario)
 Mechanisms that could produce it despite the low river level at the site reach (about 21.2 m AOD, 1% AEP): a winter recharge mound in the terrace gravel sitting on low-permeability clay; perched water in made ground or above clay lenses; local ponding where the alluvial clay cap (OUNDLE 10) impedes drainage. None is measured; none can be excluded without standpipe monitoring over a winter.
+
 | Element | Level (m AOD) | At 23.0 (T06 Part 2) | At 23.5 (this review) | Consequence |
 |---|---|---|---|---|
 | Pocket footing formation | 23.45 | 0.45 m above | **0.05 m below** | Excavations reach water: sump pumping in gravel; formation protection (blinding the same day) |
@@ -14,6 +15,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 | Access road formation near the A605 | 21.6–22.7 | below | below | Subgrade drainage (already noted in T06 Part 2) |
 
 ### Pond: options (significant change: for decision, not applied)
+
 | Option | What it means | Difference | Consequences | Safe? |
 |---|---|---|---|---|
 | A: underdrain | Drainage layer and perforated pipe under the liner to the outfall chamber, invert ≤ 22.9, non-return valve | Keeps the base at 23.00 | Needs the 300 m gravity outfall (T21) below 22.9 (river about 19.3: feasible). The flap valve may close in a river flood, so relief fails exactly when the river is high | Yes, with maintenance |
@@ -22,6 +24,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 | **D: monitor first (recommended)** | Keep option C (base 23.00) as the design; add winter standpipe monitoring to the GI; choose A or B if monitoring exceeds 23.0 | No change now | Follows the review instruction (no redesign until justified); the risk stays stated | Yes, as a preliminary design |
 
 ## 2. Settlement serviceability (combined adverse: clay top 22.45, m_v x 1.5, c_u 35, φ' 30, groundwater 23.5)
+
 | Location | Settlement (mm) |
 |---|---|
 | Joint pad interior (governs) | **53.4** |
@@ -31,6 +34,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 | Corner pad | 26.5 |
 
 ### Criteria (justification)
+
 | Criterion | Value | Source / reason |
 |---|---|---|
 | Total settlement, open pad foundations | about 50 mm | EN 1997-1:2004 Annex H (informative), as used in T06. The 2024 edition is held but DRM-protected and was not re-read **[CHECK]** |
@@ -39,6 +43,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 | Across a movement joint | Joint vertical capacity, not rotation | No structural continuity across the joint |
 
 ### Compatibility assessment
+
 | Item | Movement (combined adverse) | Assessment |
 |---|---|---|
 | Warehouse frame | 13.4 mm over 10 m = 1/746 | **OK** (1/500) |
@@ -53,6 +58,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 **Conclusion:** no foundation redesign is justified. The combined-adverse case exceeds the total-settlement guide by 3.4 mm at one pad, with all five parameters adverse at once. The movements require **detailing measures** (joint slip capacity, flexible drain connections, partition heads, dock pit joint), recorded in the DBR. Clay compressibility must be measured (oedometer tests) before final design.
 
 ## 3. Ground model scenarios (preliminary model kept: gravel over Upper Lias Clay)
+
 | Scenario | Evidence | Effect on the foundations | Resolvable without GI? |
 |---|---|---|---|
 | Gravel over Upper Lias Clay (adopted) | 3 nearest logs | As T06 / this review | No: thickness and strength need boreholes |
@@ -61,6 +67,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 | Alluvial clay cap at the north | OUNDLE 10 | Soft pockets under the apron north edge and the pond: remove and replace | Partly (LiDAR shows the level change; extent needs trial pits) |
 
 ## 4. Drainage (preliminary assumptions retained)
+
 | Item | Status |
 |---|---|
 | Receiving system | River Nene floodplain to the north by a gravity pipe about 300 m long with a flap valve (T21). **Landowner consent, EA permit (and Anglian Water if a sewer route is used) TBC** |

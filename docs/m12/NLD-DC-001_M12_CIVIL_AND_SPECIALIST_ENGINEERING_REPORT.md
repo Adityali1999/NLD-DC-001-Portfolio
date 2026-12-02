@@ -10,6 +10,7 @@ M12 built on the M11 civil work (terrain, pond, exceedance, Vehicle Tracking). E
 - HC13 / T15 docks.
 
 ## 1. Terrain and earthworks (phase 4)
+
 | Item | Result | Evidence |
 |---|---|---|
 | EA LiDAR terrain in Revit | Done in M11: TR-EXIST mesh, 39 x 35 points at 5 m | `lib/dc/terrain.py`, run 041855 |
@@ -32,6 +33,7 @@ M12 built on the M11 civil work (terrain, pond, exceedance, Vehicle Tracking). E
 - **Junction capacity: not claimed** (AADF link flows only).
 
 ## 3. Drainage and SuDS (phase 6)
+
 | Item | Status |
 |---|---|
 | Catchments, discharge 5 l/s, CC +25/+40% | T21 (rainfall depths are placeholders: X4) |
@@ -43,6 +45,7 @@ M12 built on the M11 civil work (terrain, pond, exceedance, Vehicle Tracking). E
 | Network model | Not done (Civil 3D drainage network not built) |
 
 ## 4. Industrial floor and loading infrastructure (phase 7)
+
 | Item | Status |
 |---|---|
 | Steel-fibre floor (HC12) | Outline to TR34 principles (TR34 not held); **supplier verification required (X8)**; settlement compatibility from M10-A6 (1/2074 long-wave, OK) |
@@ -51,6 +54,7 @@ M12 built on the M11 civil work (terrain, pond, exceedance, Vehicle Tracking). E
 | Vehicle protection | Bollards at canopy columns (HC07); column guards recommended for FL4+ forklifts (M11-P2) |
 
 ## 5. Building coordination (phase 8)
+
 | Item | Result |
 |---|---|
 | **Gatehouse concrete grade discrepancy** | **Fixed:** DBR materials row corrected; the gatehouse roof now has its own floor type 'DC RC Slab 200 GH C40/50' (run 155557, IFC 155606 checked) |

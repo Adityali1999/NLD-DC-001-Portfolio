@@ -5,6 +5,7 @@ Written 2026-11-29 03:40 (Europe/London). Portfolio project, fictional client, h
 Evidence classes used below: **[SITE]** measured at the project footprint · **[NEAR]** measured elsewhere, distance given · **[INFER]** inferred from [NEAR] or maps · **[ASSUME]** engineering assumption.
 
 ## 1. Datasets retrieved
+
 | # | Dataset | Source / URL | Date | Coverage | Accuracy | Licence | Limitations | Relevance |
 |---|---|---|---|---|---|---|---|---|
 | D1 | BGS borehole index (GeoIndex Onshore, layer 0) | https://map.bgs.ac.uk/arcgis/rest/services/GeoIndex_Onshore/boreholes/MapServer/0 (queried live, `UKPD_bgs_rings.py`) | Index updated 2013; records 1891 to 2023 | 10 x 10 km box | Positions ±10 m (some ±100 m) | BGS © UKRI; index free to view, scans free for non-commercial use with attribution | Many logs are 1974 mineral-assessment percussion holes ≤ 9 m; confidential holes not shown | Borehole density and nearest logs (§2) |
@@ -28,6 +29,7 @@ Evidence classes used below: **[SITE]** measured at the project footprint · **[
 **Searched but not found publicly (not fabricated):** the Oundle School January 2023 geotechnical investigation (no public copy found; BGS lists only a 1930s Oundle School well, D2); the full Geosphere 2022 GI report (only its FRA summary, D13); any GI for the St Christopher's Drive housing (only the archaeology and planning records, D11 and D12); official Bekaert/TR34 floor documents (only unofficial uploads of a licensed publication were found: **not used**); Planning Inspectorate cases at the site (none found).
 
 ## 2. Historical boreholes (D1, D2)
+
 | Ring from E 504 700, N 287 980 | Records | ≥ 10 m deep | Notes |
 |---|---|---|---|
 | ≤ 500 m | **3** | 0 | OUNDLE 10 (143 m, 4.5 m), Ashton Mill well (449 m, 8.8 m), OUNDLE 2 (500 m, 5.2 m) |
@@ -37,6 +39,7 @@ Evidence classes used below: **[SITE]** measured at the project footprint · **[
 | BGS SI reports in the 5 km tile | 3 | | Biggin Grange, Oundle Substation, Oundle Mill: held by BGS, not reviewed (copy request needs approval) |
 
 Nearest logs (already read in T05, **[NEAR]**):
+
 | BH | Distance | Ground (m AOD) | Profile | Water |
 |---|---|---|---|---|
 | OUNDLE 10 (1974) | 143 m N | 23.5 | 1.2 m soil/made ground; 0.8 m alluvial clay; 1.5 m sandy gravel (7% fines, 50% sand, 43% gravel); **Upper Lias Clay from 3.5 m (20.0 m AOD)** | 21.5 m AOD (July) |
@@ -46,6 +49,7 @@ Nearest logs (already read in T05, **[NEAR]**):
 Laboratory data available publicly: **particle grading only** (1974 MA holes: fines 3–7%). No public SPT, c_u, plasticity, sulfate or CBR results were found within 2 km.
 
 ## 3. Is the Upper Lias Clay ground model supported?
+
 | Evidence | Says | Weight |
 |---|---|---|
 | Logs OUNDLE 10, OUNDLE 11, Barnwell 13 (143 m to 1.06 km) | Terrace gravel over **firm Upper Lias Clay** at 20.0 / 17.6 / 14.9 m AOD | Direct observation **[NEAR]**: strong |
@@ -55,6 +59,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 **Conclusion:** the **two-layer form (terrace sand and gravel over Jurassic) is supported**. The **lower layer's identity is unresolved**: the nearest observations say Upper Lias Clay, the map says Stamford Member. Clay is the more cautious assumption for bearing and settlement, so **design model A (T05) stays the right preliminary basis**. It remains [INFER], not [SITE].
 
 ## 4. Groundwater and flooding
+
 | Item | Evidence | Class |
 |---|---|---|
 | Water in the gravel | 21.5 m AOD at OUNDLE 10 (July 1974); 19.7 and 17.8 at lower holes | [NEAR] |
@@ -66,6 +71,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 **Correction (2026-11-29, correction 1):** the Lilford record (24.16 m AOD) is 4.5 km upstream; the river falls towards the site. T04 (EA flood extents on LiDAR) puts the **1% AEP level at the site reach at about 21.2 m AOD** (design flood level 22.0, conservative). River floods therefore cannot raise the gravel water under the site (ground 24.5) to 23.5. Groundwater under the terrace is driven by recharge: summer 21.5 + seasonal 1.5 m = **23.0 m AOD upper level, as already checked in T06 Part 2** (pond base 23.00 OK; dock key 0.10 m below it: temporary dewatering). The 23.5 case in §7 is kept only as an extreme bound.
 
 ## 5. Rainfall, drainage, traffic and environment
+
 | Topic | Finding | Class | Use |
 |---|---|---|---|
 | Design rainfall | FEH depth-duration-frequency data is licensed (paid): **not purchased**. EA gauge E2544 (1.9 km) has records, not design statistics | — | T21 keeps assumed FEH values; PWS FRA (D13) confirms FEH + 25% climate change is the local practice |
@@ -76,6 +82,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | SPZ / landfill / radon | SPZ 3; no permitted landfill within 2 km; radon class 2 (T05) | [SITE map] | Unchanged |
 
 ## 6. Preliminary evidence-backed ground model (for review; replaces nothing yet)
+
 | Stratum | Top (m AOD) | Thickness | Basis | Characteristic values (preliminary) |
 |---|---|---|---|---|
 | Topsoil / made ground | 24.5–25.2 (LiDAR) | 0.3–1.2 m | [SITE] levels; [NEAR] made ground 1.2 m at OUNDLE 10 | Strip; check for infill near the south boundary |
@@ -85,6 +92,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | Groundwater | **22.5 design (range 21.5–23.5)** | — | [NEAR] strikes + river record | Check buoyancy at 23.5 |
 
 ## 7. Sensitivity of the current foundations (T06 model re-run, `UKPD_ground_sensitivity.py`; T06 files unchanged)
+
 | Case | Worst ULS use | Max settlement (mm) | Worst frame distortion | Office/warehouse pair |
 |---|---|---|---|---|
 | Base (T06) | 0.54 | 34.0 | 1/1114 | 1/339 |
@@ -100,6 +108,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay compressibility**, the one parameter no public source measures; only the combined-adverse case exceeds 50 mm. Frame distortion stays within 1/500 in every case. The office/warehouse pair is across the movement joint, so the joint must take the differential settlement (as T06 already states); with soft clay it reaches 1/251.
 
 ## 8. Comparison with DBR P30 and recommended corrections (none applied)
+
 | DBR P30 item | Current | Evidence now | Recommendation |
 |---|---|---|---|
 | Ground model (§5, T05 model A) | Gravel over Upper Lias Clay | Supported in form; bedrock identity unresolved | **Keep**; state the map conflict; GI must resolve it |
@@ -115,6 +124,7 @@ Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay co
 | Site context | Hypothetical site | Adjoining land has housing consent | State in the DBR site section; HGV noise at the boundary |
 
 ## 9. Outstanding engineering tasks: what this information allows
+
 | Task | Can it be completed now? | Using |
 |---|---|---|
 | Confirm the two-layer ground model form | **Yes (desk level)** | D1, D2, D11 |
@@ -133,6 +143,7 @@ Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay co
 `UKPD_bgs_rings.py` / `_results.txt` (D1), `UKPD_ea_dft_query.py` / `UKPD_ea_dft_results.txt` (D7–D10), `UKPD_ground_sensitivity.py` / `_results.txt` (§7). Earlier: T03, T04, T05, T06 in this folder.
 
 ## 10. Corrections applied (2026-11-29 03:46, after review request "All five in order")
+
 | # | Correction | Status |
 |---|---|---|
 | 1 | Flood-peak groundwater | **Done, no design change**: river floods do not govern under the site (site-reach 1% AEP about 21.2, T04); upper level 23.0 kept (§4 corrected) |

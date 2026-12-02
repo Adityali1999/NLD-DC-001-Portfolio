@@ -2,6 +2,7 @@
 NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows the ISO 19650 structure in outline (standard not reproduced). Covers BM01 (information requirements), BM03 (delivery plan), BM05 (level of information need), BM07 (CDE), BM08 (naming and revisions), BM09 (federation), BM11 (authoring standards) and BM14 (exchanges).
 
 ## 1. Information requirements (BM01)
+
 | Purpose | Information needed | Format |
 |---|---|---|
 | Portfolio demonstration of a coordinated preliminary design | Federated structural/civil model, drawings, calculations, verification evidence | RVT, IFC4, PDF, MD |
@@ -17,6 +18,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 - Design revisions D1 … D1w are controlled by `config.DESIGN_REV`; deletions by mark pattern in `revise.py`.
 
 ## 3. Level of information need (BM05)
+
 | Element group | Geometry | Information | Documentation |
 |---|---|---|---|
 | Precast columns, beams, pocket footings | LOD 300: true size, position, length | Type, concrete grade, mark | HC01–HC03, schedules FB02–FB04 |
@@ -29,6 +31,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | MEP | Not modelled | — | Out of scope |
 
 ## 4. Common data environment (BM07)
+
 | State | Location |
 |---|---|
 | Work in progress | Local project folder `C:\DC_Distribution_Centre_2026` (numbered discipline folders) |
@@ -38,6 +41,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILES_MANIFEST.md`. Licensed standards are never uploaded.
 
 ## 5. Naming and revisions (BM08)
+
 | Item | Convention | Example |
 |---|---|---|
 | Project code | NLD-DC-001 | — |
@@ -55,6 +59,7 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 - Vehicle Tracking (Civil 3D 2027) on a DXF/DWG base exported from the layout (T17b).
 
 ## 7. Information exchanges and delivery plan (BM03, BM14)
+
 | Exchange | From → to | Format | Frequency |
 |---|---|---|---|
 | Model → IFC | Revit → `18_Final_Delivery/IFC` | IFC4 georeferenced | Every master run |

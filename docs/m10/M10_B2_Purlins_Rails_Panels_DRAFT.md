@@ -2,12 +2,14 @@
 Written 2026-11-29 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION.** Selections are **preliminary, against published catalogue data only: they are not supplier design or supplier approval**. EN 1993-1-3 is not held; capacities are the manufacturers' published values. Demands from HC14 (DBR §8: q_p 0.81 kN/m², roof G 0.25, Q 0.6 kN/m², doors-open internal pressure).
 
 ## Sources (public)
+
 | Source | URL | Basis stated by the source |
 |---|---|---|
 | Metsec sleeved purlin system load table | https://www.metsec.com/products/purlins-side-rails/technical-details/load-tables/sleeved-purlin-system-load-table/ | Ultimate UDL in kN per span, deflection loads (span/180, span/360), uplift capacity with 0, 1 or 2 rows of anti-sag rods; valid when fixed as Metsec's manual describes |
 | Kingspan KS1000 RW data sheet (via distributor PIRS Ltd) | https://www.pirsltd.co.uk/wp-content/uploads/2019/07/12578_Kingspan_PIR_Trapezoidal_Roof_KS1000RW_Datasheet-_EN_UK.pdf | Unfactored load/span, BS EN 14509:2013, 0.5/0.4 mm steel; deflection L/200 pressure, L/150 suction; fixings checked separately |
 
 ## 1. Purlins: span 10.0 m between roof beams, double-span sleeved, spacing 1.8 m (0.9 m in corner and edge zones F, G)
+
 | Case (HC14) | Demand per span | Metsec 302 Z 23 (10.0 m table) | Use |
 |---|---|---|---|
 | Gravity ULS 1.35G + 1.5Q: 2.23 kN/m | 22.3 kN | Ultimate UDL 25.06 kN | **0.89** |
@@ -19,6 +21,7 @@ Next size down (302 Z 20: 21.90 kN gravity) fails gravity (use 1.02). **Selectio
 
 ## 2. Side rails (spacing 1.8 m; 1.2 m in the 4 m corner zones, D-HC14-1)
 Assumption: the published purlin uplift capacities are used as a proxy for rail suction capacity (inner flange unrestrained in both cases). **Side-rail tables from the supplier must confirm this [TBC].**
+
 | Wall | Demand (HC14, zone B, doors open) | Candidate (Metsec table) | Capacity | Use |
 |---|---|---|---|---|
 | Long walls, 10.0 m | 3.13 kN/m → 31.3 kN | 302 Z 23, 1 anti-sag row | 44.54 kN | 0.70 |
@@ -28,6 +31,7 @@ Assumption: the published purlin uplift capacities are used as a proxy for rail 
 **Selection: long walls 302 Z 23; gables 342 Z 23 (11 m), 1 row of anti-sag rods each.**
 
 ## 3. Roof panels: Kingspan KS1000 RW, double span over purlins at 1.8 m
+
 | Load (unfactored, as the table requires) | Demand | 80 mm core (U 0.25) | 100 mm core (U 0.20) |
 |---|---|---|---|
 | Downward: imposed 0.6 or snow (uniform, highest roof) **[DBR §8]** | ≤ 1.0 kN/m² | 2.88 | 3.18 |
@@ -36,6 +40,7 @@ Assumption: the published purlin uplift capacities are used as a proxy for rail 
 Panels have large spare capacity; **thickness will be set by Part L thermal requirements, not strength: 100 mm (U 0.20) proposed [Part L compliance TBC]**. Fastener numbers and pull-out in the corner zones are by the supplier (data-sheet note 4).
 
 ## Summary
+
 | Item | Preliminary selection | Governing use | Supplier action |
 |---|---|---|---|
 | Purlins | Metsec 302 Z 23 sleeved @ 1.8 m (0.9 m in F/G), 1 anti-sag row | 0.89 gravity | Confirm system, cleats, bracing |

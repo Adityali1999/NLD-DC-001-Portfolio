@@ -15,6 +15,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. R = res
 | Status reporting (STATUS.md from run logs only) | A | R | — |
 
 ## BIM roles (BM06)
+
 | BIM role | Holder |
 |---|---|
 | Appointing party (client) | Fictional |

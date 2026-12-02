@@ -3,6 +3,7 @@ Written 2026-11-29 05:58 (Europe/London). Portfolio project NLD-DC-001. **DRAFT 
 Evidence: runs `run_20261129_041855`, `054713`, `054913` (all COMMITTED, 0 failed, warnings 0/0); clash reports `19_Automation_Logs/clash_20261129_041955.md`, `_054819.md`, `_055019.md`; model saved 29/11/2026 05:50:48 (11.1 MB). Code backups `20_Project_Backups/code_before_M11_20261129`, `code_before_M11b_20261129`.
 
 ## 1. Defect M10-B5: footing top mat through the pocket voids (fixed)
+
 | Item | Before (D1q) | After (D1r, run 041855 + 054913) |
 |---|---|---|
 | Top mat H12 @ 200 both ways (565 mm²/m) | Continuous through the 750 x 750 x 1250 pocket void | Bars crossing a pocket cut 81 mm outside the pocket face (`rebar._cut_top_mat`, marks `T{X/Y}{group}{a/b/c}`) |
@@ -13,6 +14,7 @@ Evidence: runs `run_20261129_041855`, `054713`, `054913` (all COMMITTED, 0 faile
 Cause of the last 144: the JL links sat exactly r1 + r2 = 14 mm from the inner hoop legs; Revit's closed-stirrup geometry put the east hoop leg 2 mm closer. Fixed with a 3 mm placing gap (the cut-loop start was moved to the outer leg as well, HT3E).
 
 ### Trimming, anchorage, cover, spacing, load transfer (per pocket, each direction)
+
 | Check | Value | Result |
 |---|---|---|
 | Bars cut by one pocket (750 mm wide at 200 mm centres) | 4 H12 = 452 mm² | |
@@ -25,6 +27,7 @@ Cause of the last 144: the JL links sat exactly r1 + r2 = 14 mm from the inner h
 
 ## 2. Clash coordination (Revit-API checks, `lib/dc/clash.py`, phase 6e)
 **Zero Revit warnings did not mean zero clashes:** run 041855 had 0 warnings and still 144 rebar clashes and 157 unclassified solid intersections.
+
 | Class (run 054913) | Pairs | Status |
 |---|---|---|
 | Column stub through ground slab (isolation joint) | 66 | Intentional |
@@ -38,6 +41,7 @@ Cause of the last 144: the JL links sat exactly r1 + r2 = 14 mm from the inner h
 
 ### Genuine clash M11-C1: leveller pits 4 and 5 vs footing F5 (grid-5 joint)
 Pits 2.0 m wide at x 36.0–38.0 and 42.0–44.0 m, base −0.80; F5 footing 4.5 m wide (x 37.75–42.25), y 53.25–56.75. **Overlap 250 mm in plan over 1.75 m**, even with the real pad top at −0.20.
+
 | Option | What changes | Effect | Safe? |
 |---|---|---|---|
 | **A: step the F5 footing top down to −0.80 under the two 250 mm strips (pit base cast on the footing)** | Footing detail only; top mat locally lowered | No layout change; footing loses about 0.1 m³ per side; pit walls bear on the footing (load small) | Yes, with a detail check **[recommended]** |

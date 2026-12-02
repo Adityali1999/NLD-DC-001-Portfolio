@@ -1,7 +1,8 @@
 # NLD-DC-001 Master document register (FD07, DRAFT)
-Generated 2026-12-01 20:20 by `01_Project_Management/make_project_documents.py`. Each of the 205 items of the proposed requirements register is checked against an evidence file in the project; a 'Produced' status whose file is missing is automatically downgraded. **Portfolio project, LOD 300, not for construction, no independent review.** Shortlist (S) = the documents a preliminary-design portfolio package needs; construction, handover and MEP items are recorded but not planned.
+Generated 2026-12-02 04:32 by `01_Project_Management/make_project_documents.py`. Each of the 205 items of the proposed requirements register is checked against an evidence file in the project; a 'Produced' status whose file is missing is automatically downgraded. **Portfolio project, LOD 300, not for construction, no independent review.** Shortlist (S) = the documents a preliminary-design portfolio package needs; construction, handover and MEP items are recorded but not planned.
 
 ## Summary
+
 | Status | All 205 | Shortlist (124) |
 |---|---|---|
 | Produced (DRAFT) | 93 | 93 |
@@ -28,6 +29,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | FD Final delivery and handover | 15 | 8 | 1 | 2 | 0 | 4 | 9 |
 
 ## PM Project management and design basis
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | PM01 | Project Brief | Produced (DRAFT) | S | `02_Client_Requirements/Operational_Brief_DRAFT.md` |  |
@@ -44,6 +46,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | PM12 | Master Deliverables Register | Produced (DRAFT) | S | `18_Final_Delivery/README_DRAFT_Deliverables.md` | repo MASTER_DELIVERABLE_INDEX generated on sync |
 
 ## SI Site investigation and planning
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | SI01 | Site Location and Boundary Plan | Partial | S | `04_Site_and_Geotechnical/T16_Site_Layout_DRAFT.md` | PF-01 shows the site; no location plan sheet |
@@ -62,6 +65,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | SI14 | Site Access Assessment | Produced (DRAFT) | S | `04_Site_and_Geotechnical/T17_Swept_Paths_DRAFT.md`<br>`07_Civil_Engineering/M12_Highways_and_Circulation_Review_DRAFT.md` |  |
 
 ## BM BIM management
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | BM01 | Exchange Information Requirements | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §1 |
@@ -80,6 +84,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | BM14 | BIM Information Exchange Register | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §7 |
 
 ## ST Structural engineering calculations
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | ST01 | Structural Design Philosophy | Produced (DRAFT) | S | `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` | DBR |
@@ -113,6 +118,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | ST29 | Independent Structural Design Check | Blocked (external) |  | — | external (X3) |
 
 ## CE Civil engineering
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | CE01 | Civil Engineering Design Basis | Partial | S | `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` | civil sections of the DBR |
@@ -134,6 +140,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | CE17 | External Works Specification | Not produced |  | — |  |
 
 ## AR Architectural and operational
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | AR01 | Architectural Design Brief | Partial |  | `02_Client_Requirements/Operational_Brief_DRAFT.md` |  |
@@ -148,6 +155,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | AR10 | Building Regulations Compliance Matrix | Produced (DRAFT) | S | `16_Health_Safety_and_Compliance/AR10_Building_Regulations_Compliance_Matrix_DRAFT.md` | new 01/12 |
 
 ## ME MEP and fire
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | ME01 | MEP Design Basis Report | Not applicable at this stage |  | — | MEP out of scope |
@@ -168,6 +176,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | ME16 | MEP Equipment Schedule | Not applicable at this stage |  | — | MEP out of scope |
 
 ## DR Engineering drawings
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | DR01 | Site Location Plan | Not produced |  | — |  |
@@ -207,6 +216,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | DR35 | MEP Coordination Drawings | Not applicable at this stage |  | — | MEP out of scope |
 
 ## FB Fabrication and material schedules
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | FB01 | Bar Bending Schedule | Produced (DRAFT) | S | `18_Final_Delivery/BBS` | BS 8666 style, not for fabrication |
@@ -225,6 +235,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | FB14 | Supplier Technical Submittal Register | Partial |  | `18_Final_Delivery/GitHub_Delivery/External_Requirements/NLD-DC-001_EXTERNAL_REQUIREMENTS_REGISTER.md` | X8 list |
 
 ## QA QA/QC and verification
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | QA01 | Project Quality Plan | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/QA01_Project_Quality_Plan_DRAFT.md` | new 01/12 |
@@ -243,6 +254,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | QA14 | Design Acceptance Checklist | Not produced |  | — |  |
 
 ## CS Construction and health and safety
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | CS01 | CDM Design Risk Register | Produced (DRAFT) | S | `16_Health_Safety_and_Compliance/CS01_CDM_Designer_Risk_Register_DRAFT.md` | new 01/12 |
@@ -262,6 +274,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | CS15 | Construction Health and Safety File | Not applicable at this stage |  | — | construction stage |
 
 ## FD Final delivery and handover
+
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | FD01 | Native Revit Model | Produced (DRAFT) | S | `10_LOD400_Models/NLD-DC-001.rvt` | LOD 300 |

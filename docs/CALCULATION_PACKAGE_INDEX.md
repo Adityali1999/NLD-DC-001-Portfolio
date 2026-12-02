@@ -3,6 +3,7 @@ Written 2026-11-28 16:53 (Europe/London). Portfolio project, fictional client. *
 Every item is a preliminary calculation by Aditya with AI-assisted scripting: **self-checked only, not independently verified** (status ladder: Modelled > Calculated > Analysed > Verified). Design basis: `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` Rev P30. Decisions are recorded in each document as [DECISION, Aditya, date].
 
 ## A. Structural calculations (`05_Structural_Design/Calcs`)
+
 | ID | Subject | Script(s) | Key result | Status |
 |---|---|---|---|---|
 | HC01 | Warehouse roof beam 400 x 1000 precast | (hand, in .md) | M_Ed 408 kNm, 4H20 B; shear H10 @ 300; 90° bend-up anchorage | Calculated |
@@ -31,6 +32,7 @@ Every item is a preliminary calculation by Aditya with AI-assisted scripting: **
 | T15 | Docks and dock wall arrangement | (note) | 8 docks, levellers, wall line | Calculated |
 
 ## B. Site, geotechnical and civil (`04_Site_and_Geotechnical`, `07_Civil_Engineering`)
+
 | ID | Subject | Script(s) | Key result | Status |
 |---|---|---|---|---|
 | T03 | Site levels from EA LiDAR | T03_read_dtm.py, T03_sample_levels.py, bng.py | Placement and platform levels | Desk study |
@@ -44,11 +46,13 @@ Every item is a preliminary calculation by Aditya with AI-assisted scripting: **
 | T21 | Surface water and SuDS | T21_drainage_calc.py, T21_network_calc.py | 5 l/s; pond 760 m³; interceptor | Strategy (FEH, network model open) |
 
 ## C. Fire (`16_Health_Safety_and_Compliance`)
+
 | ID | Subject | Script(s) | Key result | Status |
 |---|---|---|---|---|
 | T14 | Outline fire strategy (AD B Vol 2) | T14_escape_check.py, T14_fire_path_calc.py | Sprinklers + REI 30 wall; escape 28.7 m vs 30 m; fire route, hydrants | Outline (not a fire engineer's strategy) |
 
 ## D. Model, calculation and drawing consistency (checked 2026-11-28 16:53)
+
 | Check | Result |
 |---|---|
 | Latest committed model run | run_20261128_180055 (D1q): COMMITTED, 0 failed, Revit warnings 0 / 0; rebar 1 362 sets; model saved 18:02:21 (10.9 MB) |

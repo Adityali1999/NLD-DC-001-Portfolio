@@ -20,6 +20,7 @@ Full register: `15_Verification_and_QA/M13_Computational_Verification_Register_D
 - **Earlier in M11:** pocket rebar through voids; hoop/link clashes; pit/F5 clash; road/apron corner.
 
 ## 2. BIM coordination and model QA (phase 10)
+
 | Deliverable | Result | File |
 |---|---|---|
 | Corrected IFC | IFC4, 10.2 MB, EPSG:27700 + IfcMapConversion, 104 IfcFooting (PAD_FOOTING), 1 704 IfcReinforcingBar | `15_Verification_and_QA/M13_IFC_Validation_Report.md` |

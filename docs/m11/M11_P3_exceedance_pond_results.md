@@ -7,6 +7,7 @@ Pond stage-storage: V(TWL 23.40) = 760 m3, V(bank 23.70) = 1406 m3
 | 1% AEP +40% (upper end) | 12 | 749 | 23.39 | 0.31 |
 
 Blocked outlet (zero discharge), 1% AEP +40%: full runoff volume by duration
+
 | D (h) | Runoff (m3) | Level (m AOD) | Over bank? |
 |---|---|---|---|
 | 0.25 | 234 | 23.13 | no |
@@ -23,6 +24,7 @@ Half-drain time (design storage 637 m3 at 5 l/s): 17.7 h (CIRIA C753 aim <= 24 h
 Outfall: pond base 23.00 and outlet invert about 22.90 vs site-reach 1% AEP river flood 21.2-22.0 (T04): free outfall in the design river flood (0.9 m clear); flap valve kept for the residual case. Joint probability not assessed.
 
 Overland exceedance paths, D8 steepest descent on the EA LiDAR 5 m DTM (existing ground; proposed grading changes the first 10-40 m)
+
 | Start (model x, y m) | Start ground (m AOD) | End (model x, y m) | End ground | Length (m) | Ends in |
 |---|---|---|---|---|---|
 | Apron north edge, centre (40, 97) | 24.33 | (12, 168) | 21.33 | 95 | local low point (DTM pit) |

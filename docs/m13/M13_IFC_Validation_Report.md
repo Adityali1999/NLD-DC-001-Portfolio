@@ -14,6 +14,7 @@ Generated 2026-11-29 21:00 by 15_QA_QC_and_Inspection/M13_model_qa.py from `NLD-
 | Property sets | Revit default Psets only; no project Pset or classification (Uniclass) mapping | LIMITATION |
 
 ## Product entities
+
 | IFC class | Count |
 |---|---|
 | IFCCOLUMN | 154 |

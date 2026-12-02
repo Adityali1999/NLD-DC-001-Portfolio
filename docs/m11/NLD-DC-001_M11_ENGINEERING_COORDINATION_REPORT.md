@@ -2,6 +2,7 @@
 Written 2026-11-29 06:19, updated 11:21 (Europe/London: Navisworks run, M11-C1 option A, pond B confirmed, Robot model B, IFC georeference). Portfolio project, fictional client, real site east of Oundle. **DRAFT - NOT FOR CONSTRUCTION. Self-checked by the author's workflow only: no independent verification, no professional approval, no ground investigation.**
 
 ## 0. Summary
+
 | Package | Done | Not done / limitation |
 |---|---|---|
 | P1 pond uplift | Options A/B/C compared; **B ballasted liner selected** (0.8 m soil over geomembrane at 22.20; 1.02 at γ 18) | Confirmed 29/11/2026 10:46 (choice delegated by Aditya); chamber flotation TBC |
@@ -16,6 +17,7 @@ Written 2026-11-29 06:19, updated 11:21 (Europe/London: Navisworks run, M11-C1 o
 | P5 scoring | **Engineering 54.2% → 57.9%** (ceiling 62.4%); verification 17.1%; site evidence 20%; independent assurance 0% | — |
 
 ## 1. Model runs (evidence)
+
 | Run | Mode | Created | Failed | Warnings | Notes |
 |---|---|---|---|---|---|
 | run_20261129_041855 | COMMITTED | 517 | 0 | 0 / 0 | D1r: top mats cut, HT2/JL2, terrain mesh, lat/lon; 174 superseded sets deleted; rebar 1 704 sets; BBS 73 395 kg |
@@ -28,6 +30,7 @@ Model saved 29/11/2026 10:51:21 (earlier saves 05:50:48, 08:01:40) (`10_LOD400_M
 ## 2. P1 critical defects
 ### 2.1 Pond uplift at the adverse 23.5 m AOD groundwater
 File: `07_Civil_Engineering/M11_P1_Pond_Uplift_Mitigation_DRAFT.md`.
+
 | Option | Principle | Main consequence | Verdict |
 |---|---|---|---|
 | A pressure-relief underdrain | gravel + pipe under the liner to the outfall chamber (22.9) | continuous groundwater discharge about 1.8 l/s in SPZ 3 (consent); blockage gives a sudden liner lift | rejected |
@@ -46,6 +49,7 @@ File: `05_Structural_Design/Calcs/M11_P1_P4_Pocket_and_Clash_Coordination_DRAFT.
 ## 3. P2 structural verification
 File: `05_Structural_Design/Calcs/M11_P2_Structural_Checks_DRAFT.md` (scripts `M11_P2_forklift_canopy_calc.py`, `M11_P2_robot_slab_plate.ps1`).
 ### 3.1 Forklift impact (BS EN 1991-1-7 4.4, UK NA NA.2.21: F = 5W at 0.75 m)
+
 | Item | FL3 [ASSUMED] | Use |
 |---|---|---|
 | Base moment 259 kNm vs M_Rd 799 kNm (γ_c 1.2, γ_s 1.0) | | 0.32 |
@@ -72,6 +76,7 @@ Robot 2026 shell model, rigid line supports, own quad mesh h = 1.0 / 0.5 / 0.25 
 **Settlement limitations unchanged** (M10-A6: no GI, ranges only).
 
 ## 4. P3 civil and site integration
+
 | Item | Result | Evidence |
 |---|---|---|
 | LiDAR terrain in the model | 39 x 35 point 5 m grid (EA LiDAR DTM, 20.85–25.61 m AOD), DirectShape mesh TR-EXIST, 2 584 triangles, Topography category; exports as the IfcSite representation | run 041855; `lib/dc/terrain.py`; `04_Site_and_Geotechnical/M11_terrain_grid.py` |
@@ -109,6 +114,7 @@ Robot 2026 shell model, rigid line supports, own quad mesh h = 1.0 / 0.5 / 0.25 
 Navisworks Manage 2026, IFC opened directly. Test: whole model against itself, hard, 1 mm tolerance, composite objects.
 
 Clashes are classified with `19_Automation_Logs/navisworks_M11/M11_navis_classify.py`. It uses a Revit element-id → DC mark map that `clash.py` writes on every run (`id_marks_latest.csv`).
+
 | Run | IFC | Clashes | Unclassified |
 |---|---|---|---|
 | 1 | 104949 | 2 561 | 0 after rules |
@@ -137,6 +143,7 @@ Clashes are classified with `19_Automation_Logs/navisworks_M11/M11_navis_classif
 
 ## 6. P5 scoring (method unchanged: 0.20 M + 0.55 C + 0.25 V; renormalised for n/a; engineering = mean of workstreams 1–20)
 Full table: `01_Project_Management/M11_scoring_results.md` (script `M11_scoring.py`).
+
 | # | Workstream | M10 % | M11 % | Change evidence |
 |---|---|---|---|---|
 | 2 | Primary framework | 72.6 | 74.4 | forklift, canopy LTB |
@@ -170,6 +177,7 @@ Alternative verification routes investigated:
 These raise V without independent assurance; they are self-checks.
 
 ## 7. Decisions for Aditya
+
 | # | Decision | Options | Recommended |
 |---|---|---|---|
 | D1 | Pond uplift mitigation | A underdrain / B ballast / C tank | **B: confirmed 10:46 (delegated)** |

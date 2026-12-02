@@ -14,6 +14,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 - **Engineering completion:** **59.6%** (ceiling 63.6%).
 
 ## 3. Tasks completed
+
 | Phase | Work | Evidence |
 |---|---|---|
 | 0 | Baseline, timestamped backup (`20_Project_Backups/checkpoint_M11M14_start_20261129_1552`), GitHub-first restructure (22 folders), re-runnable sync with a skipped-files manifest | `01_Project_Management/github_sync.py` |
@@ -76,6 +77,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 - Forklift FL3 introduced.
 
 ## 9. Key calculation results
+
 | Item | Result |
 |---|---|
 | Office slab plate (A/B) | 0.96 / 0.71 |
@@ -132,6 +134,7 @@ See the M13 report. Software cross-checks:
 
 ## 15. GitHub commit references
 **Private `BIM-Automation-Workspace`, branch `dc-master-delivery`:**
+
 | Commit | Content |
 |---|---|
 | 69d8003 | Restructure |

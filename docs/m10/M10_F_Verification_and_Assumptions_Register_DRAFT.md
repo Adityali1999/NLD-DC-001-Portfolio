@@ -6,6 +6,7 @@ Verification levels used here (distinct, never merged):
 - **IR: independent professional review**: a qualified engineer not involved in the design. **None exists for this project.**
 
 ## F1 Verification register
+
 | Item | Result | Level | Evidence | Standards / clauses actually checked (read locally) | Open |
 |---|---|---|---|---|---|
 | HC01 roof beam | M 408 / −71 kNm, V 149 kN | SC + **CX (Robot, ±0.3%)** | HC01; M10_B8 | EC2:2023 8.1, 8.2 (bending, shear) per HC01; EN 1990 UK NA Table NA.A1.1 (ψ) | Cracked deflection by span/depth only |
@@ -29,6 +30,7 @@ Verification levels used here (distinct, never merged):
 | **Independent professional review** | **none** | — | — | — | Whole package |
 
 ## F2 Assumptions register
+
 | # | Assumption | Value | Class | Evidence / basis | Replaced by |
 |---|---|---|---|---|---|
 | A1 | Ground model | Terrace gravel over Upper Lias Clay | INFER | 3 logs within 1.1 km; map says Stamford Member | GI boreholes ≥ 10 m |

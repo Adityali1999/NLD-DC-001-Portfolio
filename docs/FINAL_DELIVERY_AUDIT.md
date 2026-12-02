@@ -17,6 +17,7 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 | Interview readiness (22) | 50% | **62%** | 20 Q&As |
 
 ### 1a. Workstream table (now)
+
 | # | Workstream | Rev 6 | Now | M | C | V | Change since Rev 7 (16:52) |
 |---|---|---|---|---|---|---|---|
 | 1 | Design basis | 65 | 68 | n/a | 96 | 5 | — |
@@ -43,6 +44,7 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 | 22 | Interview readiness | 50 | 62 | n/a | 90 | 0 | Q6/Q20 updated |
 
 ## 2. Execution results (final execution directive, Phases 1–7)
+
 | Task | Status | Evidence | Remaining work | Est. time |
 |---|---|---|---|---|
 | 1 Consistency, DBR P30 | Completed | `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` Rev P30 + HC17/HC18/T13b rows | — | — |
@@ -57,6 +59,7 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 | Extra (after directive): T13b, HC17 + BBS, HC18 | Completed | Notes in `05_Structural_Design/Calcs/` | — | — |
 
 ## 3. Physical model audit (latest run run_20261128_180055, COMMITTED, 0 failed, warnings 0 / 0; saved 18:02:21, 10.9 MB)
+
 | Element | Status |
 |---|---|
 | Primary framework | Modelled: 54+6 precast columns, 51 roof beams, SHS head ties, grid-5 joint pairs |
@@ -79,6 +82,7 @@ Screenshots (actual exports from run 180055, `audit_img/`):
 ![Loading area](audit_img/Loading_dock_and_HGV_yard.png)
 
 ## 4. Engineering and documentation audit
+
 | Item | Finding |
 |---|---|
 | DBR | Rev P30 (+ HC17, HC18, T13b register rows) |
@@ -91,6 +95,7 @@ Screenshots (actual exports from run 180055, `audit_img/`):
 | Inconsistencies | Case study and one-page summary predate HC17/HC18/T13b; laps modelled collinear; office bottom bars at interior columns exactly 10φ (1.00); `22_Headless` points at Project1.rvt |
 
 ## 5. Portfolio delivery
+
 | Item | Ready? |
 |---|---|
 | Cover image | Nearly: exterior view usable, crop the empty sky |
@@ -116,6 +121,7 @@ FINISH → REVIEW → PUBLISH → NEXT PROJECT.
 
 ## Addendum 2026-11-29 01:01: GitHub delivery done
 The MCP connector could not reach the private repo (Claude app authorized but not installed). Pushed instead with local git (Git Credential Manager, signed in by Aditya) to a new branch, `main` untouched.
+
 | Item | Value |
 |---|---|
 | Repository | https://github.com/Adityali1999/BIM-Automation-Workspace (private) |
