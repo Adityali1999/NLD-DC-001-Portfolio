@@ -11,6 +11,7 @@ Generated 2026-12-01 20:15 by `lib/dc/schedules.py` (phase 6f, read-only) from `
 | FB13 quantity take-off | `FB13_Quantity_Takeoff_DRAFT.csv` | 21 groups | 7962.1 |
 
 ## Quantity take-off by category and material
+
 | Category | Material | Count | Volume (m3) | Area (m2) |
 |---|---|---|---|---|
 | Floors | DC Concrete C32/40 | 32 | 2418.31 | 11262.5 |

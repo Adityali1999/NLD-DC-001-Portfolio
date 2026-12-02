@@ -13,6 +13,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Compiled from the hand che
 | C8 | Purlins / side rails to frame | Metsec 302 Z 23 / 302 Z 20 sleeved, cleats by supplier | Catalogue tables (M10-B2, M11-B2R) | Supplier |
 
 ## Bolt summary (from the hand checks; counts indicative)
+
 | Bolt | Grade | Use | Per connection | Notes |
 |---|---|---|---|---|
 | M20 | 8.8 preloaded | Head ties, tie straps (C2, C3) | 3 | Galvanised faying surfaces, class D slip |

@@ -5,6 +5,7 @@ NLD-DC-001 Industrial Distribution Centre. Written 2026-12-01 20:20 (Europe/Lond
 Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a distribution centre as a professional portfolio, using real public site data, reproducible calculations and an automated Revit model, and publish it honestly with its limits.
 
 ## 2. Development
+
 | Element | Scope | Key document |
 |---|---|---|
 | Warehouse | 80 x 55 m single-storey precast RC frame, 10 m eaves, columns as cantilevers in pocket footings, 11 m roof beams, movement joint at grid 5 | DBR, HC01–HC03, HC15–HC18 |
@@ -17,6 +18,7 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 | Fire | Outline fire strategy, REI 30 compartment wall at grid 5, appliance route, hydrants, sprinkler plant placeholder | T14 |
 
 ## 3. Disciplines in scope
+
 | In scope (produced in this project) | Out of scope (recorded, not designed) |
 |---|---|
 | Structural (precast RC, RC, secondary steel) | MEP services design (power, lighting, HVAC, water, sanitary) |

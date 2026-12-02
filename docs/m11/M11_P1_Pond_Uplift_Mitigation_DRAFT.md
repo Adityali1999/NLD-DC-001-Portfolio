@@ -4,12 +4,14 @@ Context: M10-A6 showed the lined pond (T21 option C: base 23.00, TWL 23.40, bank
 
 ## Uplift check (EN 1997-1 UPL principle: γ_G,stb 0.9, γ_G,dst 1.0; pond empty; groundwater 23.5)
 Ballast thickness t over a geomembrane at (23.00 − t): 0.9 γ t ≥ 9.81 (23.5 − 23.00 + t)
+
 | Ballast γ (kN/m³) | t required | Adopted 0.80 m: stabilising / destabilising (kPa) |
 |---|---|---|
 | 18 (cautious) | 0.77 m | 12.96 / 12.75 → 1.02 OK |
 | 19 | 0.67 m | 13.68 / 12.75 → 1.07 OK |
 
 ## Options
+
 | Criterion | A: pressure-relief underdrain | **B: ballasted liner (0.8 m soil over geomembrane at 22.20)** | C: alternative construction (sealed geocellular tank under the apron) |
 |---|---|---|---|
 | How it works | Gravel blanket + perforated pipe under the liner to the outfall chamber, invert 22.9, non-return valve | Liner weighed down by site soil; pond floor stays at 23.00, storage unchanged | Wrapped tank; pavement and cover as ballast (about 16 kPa vs 8.8 kPa uplift) |

@@ -3,6 +3,7 @@ Issued 2026-11-29 04:07 (Europe/London) by Claude (AI assistant that built the a
 Responds to: "Independent review response and M10 execution directive" (ChatGPT review of Rev 9 and the public-data investigation).
 
 ## 1. Completed M10 tasks and evidence
+
 | Task | Outcome | Evidence (05_Structural_Design/Calcs unless stated) |
 |---|---|---|
 | **B7** governing ULS/SLS combinations | All ψ and γ factors used agree with **NA to BS EN 1990 Tables NA.A1.1, NA.A1.2(A)/(B)** (read locally). Expression 6.10 used throughout (allowed, conservative). HC15 ψ0 [CHECK] closed. SA01 combined 1.35G + 1.5Q ± 1.5W (more severe than 6.10): closes the HC08 note. Gaps: forklift impact on internal columns; canopy beam uplift LTB | `M10_B7_Load_Combination_Audit_DRAFT.md` |
@@ -15,6 +16,7 @@ Responds to: "Independent review response and M10 execution directive" (ChatGPT 
 **Not repeated:** A1–A5, C2–C5, D1–D6 (done in Rev 8/9 work).
 
 ## 2. Engineering corrections from the review (applied)
+
 | Topic | Correction |
 |---|---|
 | Groundwater | 23.5 m AOD retained as an adverse scenario (the UKPD "not credible" wording is withdrawn as a basis); consequences in §1 A6 |
@@ -28,6 +30,7 @@ Calculations: new M10 notes and scripts as §1; DBR rows (groundwater adverse, d
 
 ## 4. Progress scores (reproducible)
 Method unchanged: workstream = 0.20 M + 0.55 C + 0.25 V; if M is n/a, (0.55 C + 0.25 V)/0.80; if C is n/a, (0.20 M + 0.25 V)/0.45. Engineering = mean of workstreams 1–20. Script: `01_Project_Management/M10_scoring.py`; full table: `01_Project_Management/M10_scoring_results.md`.
+
 | Measure | Rev 9 | M10 | Projected ceiling (all remaining A/B tasks, no GI, no IR) |
 |---|---|---|---|
 | Engineering completion (historical formula) | 52.5% | **54.2%** | 60.5% |
@@ -45,6 +48,7 @@ No GI; no independent review; FEH, TR34, EN 1993-1-3/1-8, EN 1992-4, CIRIA C665 
 run_20261129_033410: COMMITTED, 0 failed, Revit warnings 0 / 0; model saved 2026-11-29 03:35 (10.9 MB); IFC `NLD-DC-001_DRAFT_20261129_033420.ifc`. Unchanged in M10.
 
 ## 7. Outstanding tasks for M11 (proposal, not started)
+
 | Task | Class | Est. |
 |---|---|---|
 | Pond decision (A6 options A–D) | Your decision | — |
