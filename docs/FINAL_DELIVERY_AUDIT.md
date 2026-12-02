@@ -1,19 +1,6 @@
 # Industrial Distribution Centre (NLD-DC-001): final delivery audit (Rev 8)
 Audit 2026-11-28 18:10 (Europe/London). Read-only: the engineering model was not modified during this audit. Auditor: Claude (AI assistant that also built the automation and drafted the calculations): **not independent**. Portfolio project, fictional client, real location (east Oundle). **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION.** Target LOD 300.
 
-## Current status · D1w / M14 addendum
-
-This Rev 8 audit records the 28 November 2026 checkpoint. Use the [M14 final delivery report and addendum](m14/NLD-DC-001_M14_FINAL_DELIVERY_REPORT.md) for current status.
-
-- **Model and issue status.** D1w was saved on 30 November 2026 at 00:21:51 (Europe/London). It added the drivers’ walkway and the separate access footway. The public portfolio and GitHub Pages are now published. Earlier delivery blockers below are historical.
-- **Engineering progress.** M14 reports 60.1% on its internal scoring method, with a 64.0% current ceiling and 0% independent verification. The D1w matrix records 18 matches, three documented mismatches and one partial match. Earlier Rev 8 percentages describe a different checkpoint.
-- **Verification.** [M13b](m13/M13b_alternative_checks_results.md) provides alternative same-author checks, including the basis for specifying tested compacted pond ballast of at least 19 kN/m³. Latest IFC Navisworks re-run, ground investigation, independent engineering review and D8 reverse docking and outbound tracking remain open. The 350 mm modelled footing level discrepancy was retained as X14.
-- **Portfolio material.** The PDFs in the [Technical Library](library.html) are earlier draft issues. Use the latest milestone reports for changes since those issues.
-
-DRAFT · PORTFOLIO DESIGN · NOT FOR CONSTRUCTION · LOD 300
-
----
-
 ## 1. Progress summary (Rev 6 → now)
 Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated + 0.25 Verified (renormalised where a term is n/a). Figures below are **plain means of the workstream table**. Note: the Rev 6 (47%) and Rev 7 (52%) headlines used a weighting that cannot be reproduced from those documents; their plain means were 44.8% and 50.9%. Like-for-like plain means are given.
 
@@ -83,13 +70,13 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 | Terrain and earthworks | **Not modelled** (T19 calc only; Toposolid removed) |
 | Drainage and pond | Pond modelled; pipe network **not** modelled (indicative on PF-01) |
 
-Published model views (see the milestone reports for the latest model checkpoint):
-![Exterior](assets/images/Cover_Exterior.png)
-![Aerial](assets/images/Aerial_site.png)
-![Interior](assets/images/Warehouse_interior.png)
-![Structure](assets/images/Structural_framework.png)
-![Foundations](assets/images/Foundations_and_reinforcement.png)
-![Loading area](assets/images/Loading_dock_and_HGV_yard.png)
+Screenshots (actual exports from run 180055, `audit_img/`):
+![Exterior](audit_img/Exterior_perspective.png)
+![Aerial](audit_img/Aerial_site.png)
+![Interior](audit_img/Warehouse_interior.png)
+![Structure](audit_img/Structural_framework.png)
+![Foundations](audit_img/Foundations_and_reinforcement.png)
+![Loading area](audit_img/Loading_dock_and_HGV_yard.png)
 
 ## 4. Engineering and documentation audit
 | Item | Finding |
