@@ -12,6 +12,7 @@ Basis: BS EN 1991-1-7:2006+A1 4.4 with UK NA NA.2.21 (recommended value): **F = 
 | Shear, links only (no β), 4 legs H10 @ 300 | 345 kN | V_Rd,s 633 kN | 0.54 |
 | Pocket / footing moment | 259 kNm | ≤ HC02 wind ULS 404 kNm already designed (HC03) | covered |
 | **Footing sliding** | 345 kN | friction 243 + half passive 92 = 335 kN; full passive 427 kN | **1.03 / 0.81** |
+
 Result: column section OK for FL3. **Footing sliding governs: OK only with full passive resistance (about 10–20 mm movement, acceptable for an accidental action [ASSUMED]) or slab restraint.** Classes: FL4 (500 kN) bending 0.47 but shear β-route 0.78 and sliding fails; FL5/FL6 fail shear. **Recommendation: steel column guards (or rack-end protection) on aisle columns for FL4+ trucks, and in any case to protect finishes.** Dock-line canopy columns are protected by bollards (HC07).
 
 ## 2. Canopy beam UB 305 x 165 x 40 S355 under uplift (cross-check of HC07 Part 2)
@@ -21,6 +22,7 @@ Uplift 1.0G − 1.5W: M = 54 kNm hogging, bottom flange in compression, unrestra
 |---|---|---|---|---|---|
 | 1.13 (UDL at shear centre; HC07 basis) | 88 kNm | 1.58 | 0.393 | 87 kNm | **0.62** (matches HC07) |
 | 1.00 (uniform moment, lower bound) | 78 kNm | 1.68 | 0.353 | 78 kNm | 0.69 |
+
 Uplift acts through the deck on the top (tension) flange: stabilising. **OK in both cases.** The HC07 [TBC] flag on line 30 is closed by HC07 Part 2 and this cross-check.
 
 ## 3. Office slab: Robot plate (shell) model vs HC04 (the M10-B8 19% discrepancy)
@@ -36,6 +38,7 @@ Model A: 250 mm C32/40 plate (E 33 GPa, ν 0.2), 4 x 3 bays of 5.0 m, rigid line
 | End span, corner panel (sagging) | 13.23 | 12.26 | **12.09** | −1.4% |
 | End span, middle row | 9.88 | 9.62 | **9.39** | −2.4% |
 | Interior span | 9.55 | 9.80 | **9.54** | −2.7% |
+
 Converged at h = 0.25 m (support moments within 1%, span moments within 3%).
 ### Comparison and explanation
 
@@ -45,6 +48,7 @@ Converged at h = 0.25 m (support moments within 1%, span moments within 3%).
 | Central support | 21.4 | 15.8 | 17.7 | +21% |
 | End span | 9.4 to 12.1 | 15.2 | 13.5 | −30% to −10% |
 | Interior span | 9.5 | 9.6 | 13.5 | −29% |
+
 **The 19% is explained, and HC04's coefficients are unconservative at the supports:** the BS 8110-style two-way coefficients (Table 3.14 type) assume about 20% moment redistribution from supports to spans, averaged over the middle strip; the elastic plate has none, so support moments are higher and span moments lower. The strip (M10-B8) sits between the two because it ignores two-way torsion. Peaks are at the line-support centreline; at the 300 mm beam face they would be about 10% lower (EC2 5.3.2.2(4)) **[not taken]**.
 ### Reinforcement verification (H10 @ 250 top and bottom both ways, 314 mm²/m; cover 25 [HC04])
 
@@ -53,6 +57,7 @@ Converged at h = 0.25 m (support moments within 1%, span moments within 3%).
 | 25.6 kNm/m hogging (worst, edge row) | 205 mm (HC04 d 215 less one bar) | 302 mm²/m | 314 | **OK (0.96)** |
 | 21.7 kNm/m hogging (typical) | 205 mm | 256 mm²/m | 314 | OK |
 | 12.1 kNm/m sagging (corner panel) | 205 mm | 143 mm²/m | 314 | OK (minimum governs) |
+
 **H10 @ 250 is confirmed with the elastic plate moments, but with only 4% reserve at the supports beside the corner panels.** No redistribution is needed. Deflection and cracking were not re-checked with plate moments.
 ### Model B (300 x 600 beams as bars on the grid lines, columns as point supports): done 29/11/2026 10:48
 The first attempt returned zero results because the bars were numbered 1..N and overwrote the 12 panel objects (Robot shares object numbers between bars and panels). Bars renumbered from 1001; calc status −1 (success), mid-panel G deflection 0.64 mm.
@@ -67,5 +72,6 @@ The first attempt returned zero results because the bars were numbered 1..N and 
 | End span x = 2.5, corner panel | 17.81 | 17.72 | 12.09 | 17.7 |
 | End span y = 2.5 (Y) | 19.00 | **18.91** | 9.55 | **18.9** |
 | Interior span x = 7.5 | 11.71 | 11.59 | 9.54 | 11.6 |
+
 Converged (h 0.5 → 0.25 within 1.5%). Beam flexibility moves moment from the supports (−14% to −46% at mid-beam) to the spans (up to +98%). The beams are concentric rectangles without a T-flange or offset, so B is the softest bound; the real slab lies between A and B.
 **Reinforcement on the A/B envelope:** hogging 25.6 kNm/m (A) → 302 mm²/m (0.96); **sagging 18.9 kNm/m (B) → 223 mm²/m (0.71)**; both within H10 @ 250 (314). **H10 @ 250 confirmed for both support assumptions.** HC04's span coefficient (13.5) is unconservative for flexible beams (18.9, +40%), as its support coefficient is for rigid ones: the minimum steel covers both.

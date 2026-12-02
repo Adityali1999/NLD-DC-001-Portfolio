@@ -11,6 +11,7 @@ Note: the first run gave fixed-end results (136 kNm = wL²/24) because the suppo
 | U3 end shear | 148.5 kN | 149 kN | −0.3% | OK |
 | U4 reversal moment (−4.7 kN/m) | −71.1 kNm | −71 kNm | +0.1% | OK |
 | G elastic mid-span deflection, gross section, E 35 GPa | 2.0 mm (L/5 400) | span/depth check | — | Gross uncracked only; HC01 relies on span/depth (cracking and creep would increase it) |
+
 Expected agreement: same statically determinate model, so the check confirms arithmetic and loading only.
 
 ## 2. HC04 office slab: 1 m strip, 4 spans x 5.0 m, two-way share 0.5 (Rankine–Grashof, square panels)
@@ -22,4 +23,5 @@ Envelope by superposition: G' (0.5 x 1.35 x 7.25 = 4.89 kN/m) always + each span
 | Central support (x = 10 m) | 15.8 | 17.7 | -11% | 178 |
 | End span | 15.2 | 13.5 | +12% | 171 |
 | Interior span | 9.6 | 13.5 | -29% | 109 |
+
 **Tolerance and explanation:** the two methods differ by design. The strip with a fixed 50/50 load split ignores the torsional stiffness of two-way panels (and BS 8110-style coefficients include some redistribution), so the strip is expected to give higher moments, by up to about 20% **[ASSUMED tolerance for this method pair]**. The largest difference is +19% at the first interior support. **Every required area (237 mm²/m maximum) stays below the minimum steel of 306 mm²/m that governs HC04, so H10 @ 250 (314 mm²/m) is confirmed.** A plate (shell) model would be the proper check of the two-way coefficients: not done.

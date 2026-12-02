@@ -13,6 +13,7 @@ Responds to: "Independent review response and M10 execution directive" (ChatGPT 
 | **B4** connection details | Dimensioned sketches: roof-beam bearing and dowel (HC05 layout A); head-tie fin lap with 3 M20 (HC06). One drafting error in the head-tie geometry (bolts drawn through the SHS) found and corrected | `M10_B4_bearing_detail.png`, `M10_B4_head_tie_detail.png` |
 | **B5** pocket coordination | Hoop cover 40 mm to the pocket face and the joint central wall (138 mm between legs) OK. **Conflict found: the top mat (H12 @ 200) runs through every pocket void in the model**: 4 bars each way per pocket footing, 4 + 8 per joint footing. Structurally the cut bars are not needed (565 vs 95 mm²/m; hoops trim the opening), but the model is wrong there | `M10_B5_pocket_rebar_check.py` / results |
 | **F1–F2** registers | Verification register separates self-check (SC), computational cross-check (CX) and independent review (IR: none). 16 assumptions registered with class and replacement route | `M10_F_Verification_and_Assumptions_Register_DRAFT.md` |
+
 **Not repeated:** A1–A5, C2–C5, D1–D6 (done in Rev 8/9 work).
 
 ## 2. Engineering corrections from the review (applied)
@@ -38,6 +39,7 @@ Method unchanged: workstream = 0.20 M + 0.55 C + 0.25 V; if M is n/a, (0.55 C + 
 | Computational and self verification (mean V) | — | 10.0% | — |
 | Site-specific evidence (key parameters measured at the site) | — | 20% (2 of 10: LiDAR levels, flood zone) | 20% without GI |
 | Independent professional assurance | 0% | **0%** | 0% |
+
 Workstreams changed in M10 (M/C/V → score): 2 Primary framework 88/84/35 → 72.5; 3 Secondary 60/75/0 → 53.3; 5 Loading 30/80/40 → 60.0; 6 RC 84/86/10 → 66.6; 7 Foundations 85/90/5 → 67.8; 8 Connections 60/76/0 → 53.8; 11 Roofing 70/40/0 → 36.0; 12 Office 88/75/25 → 65.1; 18 Calcs n/a/97/20 → 72.9; 20 BIM QA 95/58/30 → 58.4. No historical score was changed.
 **Verification ceiling justification:** V is graded 0 (none), about 20 (self-check by a second method), 30 to 45 (cross-check of governing members in commercial software), 60+ only with independent professional review, 100 independently verified and approved. Without IR, analysed structural workstreams can reach 35 to 45; civil, drainage, fire and drawings only about 0 to 10 (no software cross-check available). The resulting average is about 30, hence the 82.5% bound (M = C = 100, V = 30) and the 60.5% workstream-level projection.
 
@@ -60,6 +62,7 @@ run_20261129_033410: COMMITTED, 0 failed, Revit warnings 0 / 0; model saved 2026
 | LiDAR terrain in Revit; levels and drainage sheets | B | 6 h |
 | Office slab plate model in Robot (two-way check) | A | 2 h |
 | Vehicle Tracking run | You | 2–3 h |
+
 M10 wall-clock time: about 20 minutes (03:52 to 04:07), against the 14–15 h estimate. The estimate assumed manual drafting; most tasks were short scripts reusing existing calculations. Speed is not evidence of quality: every result above is a self-check or computational cross-check only.
 
 ## 8. GitHub

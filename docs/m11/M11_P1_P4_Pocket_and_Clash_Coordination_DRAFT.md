@@ -11,6 +11,7 @@ Evidence: runs `run_20261129_041855`, `054713`, `054913` (all COMMITTED, 0 faile
 | Grid-5 joint links H12 | JL (crossed the mats) | JL3, 3 mm placing gap to the hoops |
 | Bar sets with segments inside a pocket void | many (M10-B5) | **0** (clash phase 1) |
 | Rebar-to-rebar clashes in pocket footings (overlap > 0.5 mm) | not checked | 144 HT2E/JL2 (041855) → 144 JL2/HT3E, 2.0 mm overlap (054713) → **0** (054913); 35 088 intentional contacts (crossing layers) |
+
 Cause of the last 144: the JL links sat exactly r1 + r2 = 14 mm from the inner hoop legs; Revit's closed-stirrup geometry put the east hoop leg 2 mm closer. Fixed with a 3 mm placing gap (the cut-loop start was moved to the outer leg as well, HT3E).
 
 ### Trimming, anchorage, cover, spacing, load transfer (per pocket, each direction)
@@ -47,6 +48,7 @@ Pits 2.0 m wide at x 36.0–38.0 and 42.0–44.0 m, base −0.80; F5 footing 4.5
 | **A: step the F5 footing top down to −0.80 under the two 250 mm strips (pit base cast on the footing)** | Footing detail only; top mat locally lowered | No layout change; footing loses about 0.1 m³ per side; pit walls bear on the footing (load small) | Yes, with a detail check **[recommended]** |
 | B: move docks 4 and 5 outward 350 mm | DOCK_CENTRES_X; doors, levellers, shelters, markings move | Door centres 3.65 m (about 0.65 m between 3.0 m doors): tight for shelters | Yes, but reworks the envelope and docks |
 | C: narrow F5 to 4.0 m | Footing retype | Bearing area −11% on the most loaded joint footing; HC15/HC16 re-check | Not without re-check |
+
 Status: **option A adopted [DECISION, Aditya, 29/11/2026]. Pit 4/5 bases trimmed in the model (DK-PIT4/5-BASE2, run_20261129_080005, COMMITTED, 0 failed, 0/0 warnings, saved 08:01:40); clash report clash_20261129_080111: 0 genuine, 0 unclassified. F5 step checked in `M11_C1_F5_step_detail.py` (step face use 0.01); the step itself is not modelled (M11-L1).**
 
 ## 3. Not done (stated, not hidden)
