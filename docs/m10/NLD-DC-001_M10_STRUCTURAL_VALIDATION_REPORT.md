@@ -65,5 +65,5 @@ run_20261129_033410: COMMITTED, 0 failed, Revit warnings 0 / 0; model saved 2026
 
 M10 wall-clock time: about 20 minutes (03:52 to 04:07), against the 14–15 h estimate. The estimate assumed manual drafting; most tasks were short scripts reusing existing calculations. Speed is not evidence of quality: every result above is a self-check or computational cross-check only.
 
-## 8. GitHub
+## 8. Online repository
 See the final message for the private-workspace commit and the public-repo update branch.

@@ -55,7 +55,7 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 | 6a SA02 commercial cross-check | Completed | `Calcs/SA02_compare_results.md`: 61/64, 3 by rounding | — | — |
 | 6b Vehicle Tracking | Not done (user task) | T17b brief + base DXF | Run in Vehicle Tracking | 2–3 h (Aditya) |
 | 6c Calculation index, consistency | Completed | `Calcs/CALCULATION_PACKAGE_INDEX.md` | — | — |
-| 7 GitHub delivery | **Blocked** | §7 | Create repo | 0.2 h |
+| 7 online repository delivery | **Blocked** | §7 | Create repo | 0.2 h |
 | Extra (after directive): T13b, HC17 + BBS, HC18 | Completed | Notes in `05_Structural_Design/Calcs/` | — | — |
 
 ## 3. Physical model audit (latest run run_20261128_180055, COMMITTED, 0 failed, warnings 0 / 0; saved 18:02:21, 10.9 MB)
@@ -109,25 +109,25 @@ Screenshots (actual exports from run 180055, `audit_img/`):
 
 ## 6. Final publication decision
 **READY WITH DOCUMENTED LIMITATIONS.**
-Essential before publishing: (1) refresh case study + summary (0.5 h, 0 new scripts); (2) crop cover image (0.1 h); (3) create the GitHub repo (user, 0.2 h). Vehicle Tracking (2–3 h) strengthens but does not block. **Remaining: about 1 h for Claude + 0.2 h user; 0 additional scripts.**
+Essential before publishing: (1) refresh case study + summary (0.5 h, 0 new scripts); (2) crop cover image (0.1 h); (3) create the online repository (user, 0.2 h). Vehicle Tracking (2–3 h) strengthens but does not block. **Remaining: about 1 h for Claude + 0.2 h user; 0 additional scripts.**
 
-## 7. GitHub delivery
-- Local file: `C:\DC_Distribution_Centre_2026\18_Final_Delivery\GitHub_Delivery\INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md`
-- **Blocked:** the GitHub connector is authenticated as `Adityali1999`, which has 0 public repositories; `BIM-Automation-Workspace` cannot be found (search: "resources do not exist or you do not have permission"). No file link or commit SHA exists. Nothing was created or pushed.
+## 7. Online repository delivery
+- Local file: `C:\DC_Distribution_Centre_2026\18_Final_Delivery\Delivery\INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md`
+- **Blocked:** the online repository connector is authenticated as `Adityali1999`, which has 0 public repositories; `BIM-Automation-Workspace` cannot be found (search: "resources do not exist or you do not have permission"). No file link or commit SHA exists. Nothing was created or pushed.
 - Unblock: create the repository (or give the correct name / grant access), then the audit, roadmap and delivery files can be pushed.
 
-DONE: model, calcs, sheets, case study, Q&As, SA02, T13b, HC17/BBS, HC18. NEXT: refresh case study, crop cover, publish. BLOCKED: GitHub repo; Vehicle Tracking (user).
+DONE: model, calcs, sheets, case study, Q&As, SA02, T13b, HC17/BBS, HC18. NEXT: refresh case study, crop cover, publish. BLOCKED: online repository; Vehicle Tracking (user).
 FINISH → REVIEW → PUBLISH → NEXT PROJECT.
 
-## Addendum 2026-11-29 01:01: GitHub delivery done
+## Addendum 2026-11-29 01:01: online repository delivery done
 The MCP connector could not reach the private repo (Claude app authorized but not installed). Pushed instead with local git (Git Credential Manager, signed in by Aditya) to a new branch, `main` untouched.
 
 | Item | Value |
 |---|---|
-| Repository | https://github.com/Adityali1999/BIM-Automation-Workspace (private) |
+| Repository |  (private) |
 | Branch | `dc-portfolio-delivery` |
 | Commit SHA | `8ce5f7050d371fefe143f18f2683bb5872645cfb` |
-| Audit file | https://github.com/Adityali1999/BIM-Automation-Workspace/blob/dc-portfolio-delivery/projects/industrial-distribution-centre/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md |
-| Roadmap | https://github.com/Adityali1999/BIM-Automation-Workspace/blob/dc-portfolio-delivery/MASTER_PORTFOLIO_ROADMAP.md |
-| Open a PR to merge | https://github.com/Adityali1999/BIM-Automation-Workspace/pull/new/dc-portfolio-delivery |
+| Audit file |  |
+| Roadmap |  |
+| Open a PR to merge |  |
 

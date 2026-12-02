@@ -17,7 +17,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 
 | Phase | Work | Evidence |
 |---|---|---|
-| 0 | Baseline, timestamped backup (`20_Project_Backups/checkpoint_M11M14_start_20261129_1552`), GitHub-first restructure (22 folders), re-runnable sync with a skipped-files manifest | `01_Project_Management/github_sync.py` |
+| 0 | Baseline, timestamped backup (`20_Project_Backups/checkpoint_M11M14_start_20261129_1552`), repository-first restructure (22 folders), re-runnable sync with a skipped-files manifest | the sync script |
 | 1 | 350 mm footing level discrepancy traced (T06 top −0.35 vs model at FFL), corrected in all documents (was described as 0.20 m); preliminary GI specification; inferred ground profile vs every foundation level | `04_Site_and_Geotechnical/M11_*` |
 | 2 | Force diagrams (BMD/SFD/axial/deflection) from HC01/HC02 + Robot values; earlier M11: forklift impact, canopy LTB, Robot plate models A and B | `05_Structural_Engineering/M11_P2_*` |
 | 3 | Roof zone H suction error corrected; side rails re-selected from the manufacturer's side-rail table (302 Z 20 / 302 Z 23); purlin/rail placeholders relabelled in the model | `M11_B2R_*`, run 160440 |
@@ -132,7 +132,7 @@ See the M13 report. Software cross-checks:
 ## 14. Remaining external requirements
 `21_External_Requirements/NLD-DC-001_EXTERNAL_REQUIREMENTS_REGISTER.md` (X1–X15).
 
-## 15. GitHub commit references
+## 15. Online repository commit references
 **Private `BIM-Automation-Workspace`, branch `dc-master-delivery`:**
 
 | Commit | Content |
@@ -155,7 +155,7 @@ See the M13 report. Software cross-checks:
 5. Alternative checks for the forklift (energy method) and pond uplift (second method).
 
 ## 17. Exact user actions required
-1. Review and merge the two pull requests (links in the GitHub branch pages).
+1. Review and merge the two pull requests (links on the repository branch pages).
 2. Choose X14 option A or B.
 3. Run reverse docking in Vehicle Tracking: Civil 3D 2027, open `07_Highways/T17b_Vehicle_Tracking_Base.dwg`, Park Vehicle into D8; or ask Claude to drive it with you watching.
 
