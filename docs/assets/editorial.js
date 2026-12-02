@@ -103,6 +103,14 @@ if (presentation) {
 
   if (dialog.showModal) {
     const preview = dialog.querySelector('img');
+    const zoom = dialog.querySelector('#image-zoom');
+    zoom.addEventListener('click', () => {
+      zoom.setAttribute('aria-pressed', String(dialog.classList.toggle('zoomed')));
+    });
+    dialog.addEventListener('close', () => {
+      dialog.classList.remove('zoomed');
+      zoom.setAttribute('aria-pressed', 'false');
+    });
     deck.addEventListener('click', event => {
       const link = event.target.closest('.image-link');
       if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;

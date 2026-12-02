@@ -81,7 +81,9 @@ table { width: 100%; border-collapse: collapse; font-size: .875rem; }
 :is(td, th) { text-align: left; padding: .4rem; border-bottom: 1px solid var(--line); }
 dialog { color: inherit; background: #111; border: 1px solid #858585; max-width: min(96vw, 100rem); max-height: 94dvh; }
 dialog::backdrop { background: #000e; }
-dialog form { display: flex; justify-content: end; margin-bottom: .75rem; }
+dialog form { display: flex; justify-content: end; gap: .75rem; margin-bottom: .75rem; }
+dialog figure { overflow: auto; }
+dialog.zoomed img { width: 180%; max-width: none; max-height: none; }
 dialog img { margin-inline: auto; width: auto; max-height: 75dvh; object-fit: contain; }
 .library { padding: clamp(2rem, 7vw, 6rem) var(--gutter); max-width: 90rem; margin: auto; }
 .library h1 { font-size: clamp(3rem, 8vw, 7rem); }
@@ -95,7 +97,7 @@ dialog img { margin-inline: auto; width: auto; max-height: 75dvh; object-fit: co
 .documents a { display: inline-flex; min-height: 44px; align-items: center; }
 .document-type { align-self: center; }
 footer { border-top: 1px solid var(--line); }
-@keyframes reveal { from { opacity: 0; transform: translateY(.9rem); } to { opacity: 1; transform: none; } }
+@keyframes reveal { from { transform: translateY(.9rem); } to { transform: none; } }
 @keyframes settle { from { transform: scale(1.045); } to { transform: none; } }
 @media (max-width: 48rem) {
   .hero { min-height: 72svh; }
