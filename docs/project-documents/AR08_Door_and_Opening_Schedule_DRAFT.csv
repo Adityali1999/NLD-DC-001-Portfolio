@@ -1,0 +1,33 @@
+Mark,Category,Name,Width (mm),Height (mm),Depth (mm),Bottom z (mm)
+EN-DOCKDOOR-D1,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D2,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D3,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D4,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D5,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D6,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D7,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-DOCKDOOR-D8,Doors,"DC Dock door - insulated sectional 3.0 x 3.0 m (supplier, placeholder)",3000,3000,60,0
+EN-EXIT-E-15,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-EXIT-E-42,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-EXIT-N-12,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2100,60,0
+EN-EXIT-N-29,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2100,60,0
+EN-EXIT-N-49,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2100,60,0
+EN-EXIT-N-68,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2100,60,0
+EN-EXIT-S-35,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-EXIT-S-45,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-EXIT-S-65,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-EXIT-W-15,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-EXIT-W-42,Doors,"DC Escape door 1.0 x 2.1 m, push-bar (T14, placeholder)",1000,2250,60,-150
+EN-GH-DOOR,Doors,"DC Entrance door, glazed (placeholder)",1000,2100,40,-1650
+EN-LEVELDOOR,Doors,"DC Level-access door - sectional 4.0 x 5.0 m (supplier, placeholder)",4000,5000,60,0
+EN-OF-DOOR,Doors,"DC Entrance door, glazed (placeholder)",2000,3000,40,-150
+EN-SHUTTER-5-1,Doors,"DC Fire shutter EI 30, 3.5 x 4.0 m, closes on alarm (T14, supplier, placeholder)",3500,4000,100,0
+EN-SHUTTER-5-2,Doors,"DC Fire shutter EI 30, 3.5 x 4.0 m, closes on alarm (T14, supplier, placeholder)",3500,4000,100,0
+EN-GH-GLZ-E,Windows,"DC Glazing band, double-glazed (placeholder)",2100,1300,20,-750
+EN-GH-GLZ-N,Windows,"DC Glazing band, double-glazed (placeholder)",3300,1300,20,-750
+EN-GH-GLZ-S,Windows,"DC Glazing band, double-glazed (placeholder)",3300,1300,20,-750
+EN-GH-GLZ-W,Windows,"DC Glazing band, double-glazed (placeholder)",2100,1300,20,-750
+EN-OF-GLZ-E,Windows,"DC Glazing band, double-glazed (placeholder)",14200,5700,20,900
+EN-OF-GLZ-N,Windows,"DC Glazing band, double-glazed (placeholder)",19400,5700,20,900
+EN-OF-GLZ-S,Windows,"DC Glazing band, double-glazed (placeholder)",19400,5700,20,900
+EN-OF-GLZ-W,Windows,"DC Glazing band, double-glazed (placeholder)",14200,5700,20,900

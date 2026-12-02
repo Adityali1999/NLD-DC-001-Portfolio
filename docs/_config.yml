@@ -1,0 +1,13 @@
+title: NLD-DC-001 Industrial Distribution Centre
+description: Portfolio design of a 5 000 m² precast concrete distribution centre — DRAFT, LOD 300, not for construction
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+include:
+  - project-documents
+exclude:
+  - "*.pdf~"

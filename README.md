@@ -2,14 +2,16 @@
 
 **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION.** Graduate civil and structural engineering portfolio project (UK). Fictional client, real location (east Oundle, Northamptonshire). Self-checked only; not independently verified.
 
+**Website:** https://adityali1999.github.io/NLD-DC-001-Portfolio/ (project pages built from `docs/`). **Document register:** [docs/project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md](docs/project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md)
+
 ![Exterior](images/Cover_Exterior.png)
 
 ## The scheme
 | Item | Value |
 |---|---|
-| Warehouse | 80 x 55 m, eaves 10.5 m. Precast RC cantilever columns 600 x 600 in 3.5 x 3.5 x 1.5 m pocket footings, precast roof beams 400 x 1000, steel head ties, movement joint at grid 5 |
+| Warehouse | 80 x 55 m, eaves level 10.0 m (model level DC-L03). Precast RC cantilever columns 600 x 600 in 3.5 x 3.5 x 1.5 m pocket footings, precast roof beams 400 x 1000, steel head ties, movement joint at grid 5 |
 | Office | 20 x 15 m, two storeys, RC frame on pads |
-| Site | 8 raised docks, 40 m HGV apron, 45 parking bays, 760 m³ lined attenuation pond with ballast against groundwater uplift (5 l/s outfall), fire route and hydrants |
+| Site | 8 raised docks, 40 m HGV apron, 44 parking bays (3 accessible, 9 EV-ready), drivers' walkway and footway, 760 m³ lined attenuation pond with ballast against groundwater uplift (5 l/s outfall), fire route and hydrants |
 | Fire | Sprinklers + REI 30 compartment wall on the movement joint |
 | Codes | EN 1990/1991 + UK NAs, BS EN 1992-1-1:2023 + UK NA, EN 1997-1, BS 8500, Approved Document B Vol 2 |
 
@@ -24,7 +26,6 @@
 | [`docs/Interview_Prep_20_Questions_DRAFT.md`](docs/Interview_Prep_20_Questions_DRAFT.md) | 20 technical questions and answers on the design |
 | [`docs/UK_PUBLIC_DATA_SITE_INVESTIGATION.md`](docs/UK_PUBLIC_DATA_SITE_INVESTIGATION.md) | Public-data site investigation: BGS boreholes, nearby investigations, EA flood and gauge data, DfT traffic, ground-parameter sensitivity |
 | [`docs/m10/`](docs/m10/), [`docs/m11/`](docs/m11/), [`docs/m12/`](docs/m12/), [`docs/m13/`](docs/m13/), [`docs/m14/`](docs/m14/) | Milestone reports: structural validation (M10), engineering coordination (M11), civil and specialist (M12), verification and QA (M13), final delivery (M14) |
-| [`docs/learning/`](docs/learning/) | Selected visual learning modules built on this design (load paths, stability, pocket foundations, design corrections) |
 | [`images/`](images/) | Model views, analysis results, sketches (force diagrams, earthworks sections, ground profile, levels and drainage) |
 
 ## Highlights
@@ -42,7 +43,7 @@
 ![Analysis](images/NLD-DC-001_structural_analysis_results.png)
 
 ## Limitations (stated in full in the audit)
-No ground investigation (parameters inferred from public records); no independent engineer review; reverse docking swept paths outstanding; drainage is a strategy without a network model; supplier-designed items (cladding, purlins, doors, sprinklers, precast connections) are placeholders; model at LOD 300; the warehouse pad footings are modelled 350 mm higher than designed (a documented Revit modelling limitation). Engineering completion by my own reproducible scoring: **59.6%** (verification 20%, independent assurance 0%).
+No ground investigation (parameters inferred from public records); no independent engineer review; reverse docking swept paths outstanding; drainage is a strategy without a network model; supplier-designed items (cladding, purlins, doors, sprinklers, precast connections) are placeholders; model at LOD 300; the warehouse pad footings are modelled 350 mm higher than designed (a documented Revit modelling limitation). Engineering completion by my own reproducible scoring: **60.1%** (verification 21%, independent assurance 0%).
 
 ## How it was made
 I set the brief and made the key design decisions (recorded with options, consequences and dates); some routine choices were delegated to the AI assistant and are recorded as such. An AI assistant (Claude) wrote the automation and calculation scripts, drove the engineering software, and drafted documents under my direction; I reviewed the results. Licensed standards were used locally and are not reproduced here.

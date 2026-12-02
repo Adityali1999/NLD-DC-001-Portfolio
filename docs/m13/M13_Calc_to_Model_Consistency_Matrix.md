@@ -1,5 +1,5 @@
 # M13 calculation-to-model consistency matrix (DRAFT)
-Generated 2026-11-29 21:00 by 15_QA_QC_and_Inspection/M13_model_qa.py. Model values read from lib/dc/config.py (the master script builds the model from it) and the latest IFC.
+Generated 2026-11-30 00:22 by 15_QA_QC_and_Inspection/M13_model_qa.py. Model values read from lib/dc/config.py (the master script builds the model from it) and the latest IFC.
 
 | Component | Calc | Calculation value | Model value | Status | Note |
 |---|---|---|---|---|---|
@@ -21,8 +21,9 @@ Generated 2026-11-29 21:00 by 15_QA_QC_and_Inspection/M13_model_qa.py. Model val
 | HGV apron pavement | T20 | HD 250 at -1.20 | CV-APRON40B HD 250, top -1.20 | MATCH | starts at wall face (M11) |
 | Road/apron corner | M11-T17c | 8 m kerb radius / taper | CV-ACCESS-NE-TAPER 8 x 8 m | MATCH (conservative square) |  |
 | Attenuation pond | T21 C + M11-P1 B | floor 23.00, TWL 23.40, bank 23.70; liner 22.20 under 0.8 m ballast | EN-POND-MEMBRANE at 22.20, EN-POND-BALLAST 22.20-23.00, water 23.40, banks 23.70 (run 205629, D1v) | MATCH | LOD 300 DirectShape placeholders |
+| Pedestrian routes | M12 highways review | drivers' walkway apron to gatehouse; 2 m footway from the A605 not crossing the HGV road | CV-WALK-DRV1/2, CV-FOOT-ACC, CV-FOOT-RD (run 002032, D1w; 4 LD 150 slabs in IFC 002041) | MATCH | barriers and crossing markings not modelled |
 | Car park accessible / EV / cycle | M12 highways review | 3 accessible bays, EV-ready bays + charger, cycle shelter | EN-BAYS-ACC3 (3 bays), EN-EV-BAYS (9), EN-EV-CHARGER, EN-CYCLE-SHELTER (run 205629, D1v) | MATCH | markings and placeholders only; local parking standard not confirmed (X13) |
 | Dock leveller pits 4/5 | M11-C1 | bases clear of F5; F5 stepped | DK-PIT4/5-BASE2 trimmed; step not modelled | PARTIAL |  |
 | Column embedment | HC03 | 1.2 m in pocket + 50 grout | CE- DirectShape stubs 1.2 m | MATCH (placeholder) | Revit columns start at FFL |
 
-Summary: MATCH 17, MISMATCH 3, PARTIAL 1 of 21 rows.
+Summary: MATCH 18, MISMATCH 3, PARTIAL 1 of 22 rows.
