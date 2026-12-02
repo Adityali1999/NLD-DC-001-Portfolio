@@ -35,8 +35,8 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | State | Location |
 |---|---|
 | Work in progress | Local project folder `C:\DC_Distribution_Centre_2026` (numbered discipline folders) |
-| Shared / checked | Private GitHub repository `BIM-Automation-Workspace` (branches per milestone, merged by pull request) |
-| Published | Public GitHub repository `NLD-DC-001-Portfolio` (and its website) |
+| Shared / checked | Private project repository `BIM-Automation-Workspace` (branches per milestone, merged by pull request) |
+| Published | Public project website `NLD-DC-001-Portfolio` |
 | Archive | `20_Project_Backups` (code and model before each revision) |
 
 Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILES_MANIFEST.md`. Licensed standards are never uploaded.
@@ -68,7 +68,7 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 | Model → schedules | Revit → CSV/MD | CSV | Every run (phases 6d, 6f) |
 | Model → visualisation | Revit → Datasmith → Twinmotion | .udatasmith, .tm | On demand |
 | Structure → analysis | Hand data → Robot (COM) | .rtd | SA02, M11-P2 |
-| Project → repositories | Local → GitHub | Git (branch + PR) | Each milestone |
+| Project → repositories | Local → online repository | Git (branch + PR) | Each milestone |
 
 The deliverables themselves are listed in FD07 (master document register) and the repository index.
 

@@ -11,7 +11,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. R = res
 | Ground investigation | I | — | A, R: GI contractor (X1) |
 | Supplier designs (connections, cladding, purlins, levellers, sprinklers) | I | — | A, R: suppliers (X8) |
 | Statutory approvals (planning, LLFA/EA, Building Control, fire) | I | — | A, R: regulators (X5, X10) |
-| GitHub publication, merging pull requests | A, R (merge) | R (branches, commits) | — |
+| online repository publication, merging pull requests | A, R (merge) | R (branches, commits) | — |
 | Status reporting (STATUS.md from run logs only) | A | R | — |
 
 ## BIM roles (BM06)

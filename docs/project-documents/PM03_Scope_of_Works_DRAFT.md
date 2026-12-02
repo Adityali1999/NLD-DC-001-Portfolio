@@ -27,7 +27,7 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 | BIM: Revit 2026 model, IFC4 georeferenced, clash checks (Revit API + Navisworks) | Supplier designs: precast connections, cladding, purlins, levellers, sprinklers (X8) |
 | Swept paths (Vehicle Tracking, forward runs) | Reverse docking swept paths (X7, needs the user at the software) |
 | Outline fire strategy | Fire engineer / Building Control approval (X10) |
-| Portfolio publication (GitHub, case study, learning package) | Construction stage documents (method statements, ITPs, H&S file) |
+| Portfolio publication (online repository, case study, learning package) | Construction stage documents (method statements, ITPs, H&S file) |
 
 ## 4. Level of development
 - Model: **LOD 300** (geometry and sizes of primary elements; placeholders for connections, envelope, secondary steel).
@@ -39,4 +39,4 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 - Known modelling limitation: pad footings modelled 350 mm higher than the T06 design level (M11-L1, X14).
 
 ## 6. Deliverables
-See `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md` (FD07) and the repository `MASTER_DELIVERABLE_INDEX.md`.
+See `18_Final_Delivery/Delivery/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md` (FD07) and the repository `MASTER_DELIVERABLE_INDEX.md`.

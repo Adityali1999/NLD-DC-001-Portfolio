@@ -80,7 +80,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | BM10 | Shared Coordinates and Georeferencing Report | Produced (DRAFT) | S | `03_BIM_Information_Management/BM10_Shared_Coordinates_and_Georeferencing_DRAFT.md` | new 01/12 |
 | BM11 | Model Authoring Standards | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §2 |
 | BM12 | BIM Model Audit Report | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/M13_IFC_Validation_Report.md`<br>`15_QA_QC_and_Inspection/M13_Model_Element_Inventory.md` |  |
-| BM13 | Clash Detection Strategy | Produced (DRAFT) | S | `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_M11_ENGINEERING_COORDINATION_REPORT.md` | M11 + BEP §6 |
+| BM13 | Clash Detection Strategy | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/NLD-DC-001_M11_ENGINEERING_COORDINATION_REPORT.md` | M11 + BEP §6 |
 | BM14 | BIM Information Exchange Register | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §7 |
 
 ## ST Structural engineering calculations
@@ -232,25 +232,25 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | FB11 | Precast Erection Sequence | Partial |  | `18_Final_Delivery/Engineering_Learning_Package/28_Construction_Sequencing/README.md` | learning outline only |
 | FB12 | Bill of Quantities | Not produced |  | — | no pricing |
 | FB13 | Material Quantity Take-off | Produced (DRAFT) | S | `18_Final_Delivery/Schedules/FB13_Quantity_Takeoff_DRAFT.csv` | from the model |
-| FB14 | Supplier Technical Submittal Register | Partial |  | `18_Final_Delivery/GitHub_Delivery/External_Requirements/NLD-DC-001_EXTERNAL_REQUIREMENTS_REGISTER.md` | X8 list |
+| FB14 | Supplier Technical Submittal Register | Partial |  | `18_Final_Delivery/Delivery/External_Requirements/NLD-DC-001_EXTERNAL_REQUIREMENTS_REGISTER.md` | X8 list |
 
 ## QA QA/QC and verification
 
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | QA01 | Project Quality Plan | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/QA01_Project_Quality_Plan_DRAFT.md` | new 01/12 |
-| QA02 | Engineering Calculation Register | Produced (DRAFT) | S | `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_FINAL_CALCULATION_INDEX.md` |  |
+| QA02 | Engineering Calculation Register | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/NLD-DC-001_FINAL_CALCULATION_INDEX.md` |  |
 | QA03 | Engineering Verification Register | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/M13_Computational_Verification_Register_DRAFT.md` |  |
 | QA04 | Model-to-Calculation Consistency Report | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/M13_Calc_to_Model_Consistency_Matrix.md` |  |
-| QA05 | Model-to-Drawing Consistency Report | Partial |  | `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_DRAWING_REGISTER.md` | drawings are model-generated |
+| QA05 | Model-to-Drawing Consistency Report | Partial |  | `18_Final_Delivery/Delivery/NLD-DC-001_DRAWING_REGISTER.md` | drawings are model-generated |
 | QA06 | Navisworks Clash Detection Report | Produced (DRAFT) | S | `19_Automation_Logs/navisworks_M11` |  |
-| QA07 | Clash Resolution Register | Partial | S | `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_M11_ENGINEERING_COORDINATION_REPORT.md` | classification in M11 |
+| QA07 | Clash Resolution Register | Partial | S | `18_Final_Delivery/Delivery/NLD-DC-001_M11_ENGINEERING_COORDINATION_REPORT.md` | classification in M11 |
 | QA08 | Revit Model Health Report | Produced (DRAFT) | S | `19_Automation_Logs` | run logs: 0/0 warnings |
 | QA09 | IFC Export Validation Report | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/M13_IFC_Validation_Report.md` |  |
-| QA10 | Engineering Design Review Report | Produced (DRAFT) | S | `18_Final_Delivery/GitHub_Delivery/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md` | self-review audits |
+| QA10 | Engineering Design Review Report | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md` | self-review audits |
 | QA11 | Independent Design Check Report | Blocked (external) |  | — | external (X3) |
 | QA12 | Outstanding Issues Register | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/QA12_Outstanding_Issues_Register_DRAFT.md` | new 01/12 |
-| QA13 | Final Delivery Audit | Produced (DRAFT) | S | `18_Final_Delivery/GitHub_Delivery/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md` |  |
+| QA13 | Final Delivery Audit | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md` |  |
 | QA14 | Design Acceptance Checklist | Not produced |  | — |  |
 
 ## CS Construction and health and safety
@@ -280,8 +280,8 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | FD01 | Native Revit Model | Produced (DRAFT) | S | `10_LOD400_Models/NLD-DC-001.rvt` | LOD 300 |
 | FD02 | IFC4 Model | Produced (DRAFT) | S | `18_Final_Delivery/IFC` | georeferenced |
 | FD03 | DWG Drawing Package | Partial |  | `07_Civil_Engineering/T17b_Vehicle_Tracking_Base.dwg` | VT drawing only; sheets as PDF |
-| FD04 | PDF Drawing Package | Produced (DRAFT) | S | `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_DRAWING_REGISTER.md` | PF-01..06 P01 |
-| FD05 | Consolidated Engineering Calculation Package | Produced (DRAFT) | S | `18_Final_Delivery/GitHub_Delivery/NLD-DC-001_FINAL_CALCULATION_INDEX.md` |  |
+| FD04 | PDF Drawing Package | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/NLD-DC-001_DRAWING_REGISTER.md` | PF-01..06 P01 |
+| FD05 | Consolidated Engineering Calculation Package | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/NLD-DC-001_FINAL_CALCULATION_INDEX.md` |  |
 | FD06 | Technical Specification Package | Not produced |  | — |  |
 | FD07 | Final Document Register | Produced (DRAFT) | S | — | this document |
 | FD08 | As-Built Drawings | Not applicable at this stage |  | — | not built |
