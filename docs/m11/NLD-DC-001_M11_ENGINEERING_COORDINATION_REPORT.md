@@ -25,6 +25,7 @@ Written 2026-11-29 06:19, updated 11:21 (Europe/London: Navisworks run, M11-C1 o
 | run_20261129_054913 | COMMITTED | 6 | 0 | 0 / 0 | JL3 with 3 mm placing gap → 0 rebar clashes |
 | run_20261129_080005 | COMMITTED | 2 | 0 | 0 / 0 | M11-C1 option A: pit 4/5 bases trimmed at F5 (BASE2); 0 genuine, 0 unclassified pairs |
 | run_20261129_104939 | COMMITTED | 0 | 0 | 0 / 0 | IFC georeference options: IfcProjectedCRS + IfcMapConversion in IFC 104949 |
+
 Model saved 29/11/2026 10:51:21 (earlier saves 05:50:48, 08:01:40) (`10_LOD400_Models/NLD-DC-001.rvt`, 11.1 MB). IFC `18_Final_Delivery/IFC/NLD-DC-001_DRAFT_20261129_054923.ifc`. Code backups `20_Project_Backups/code_before_M11_20261129`, `code_before_M11b_20261129`.
 
 ## 2. P1 critical defects
@@ -36,6 +37,7 @@ File: `07_Civil_Engineering/M11_P1_Pond_Uplift_Mitigation_DRAFT.md`.
 | A pressure-relief underdrain | gravel + pipe under the liner to the outfall chamber (22.9) | continuous groundwater discharge about 1.8 l/s in SPZ 3 (consent); blockage gives a sudden liner lift | rejected |
 | **B ballasted liner** | **0.8 m compacted site soil over a geomembrane at 22.20; floor 23.00, TWL 23.40, bank 23.70 unchanged** | **about 1 800 m³ more dig and fill (from the T19 surplus); build in summer (formation above July water 21.5)** | **selected (preliminary)** |
 | C sealed tank | geocellular tank under the apron | loses the open-pond SuDS and treatment; confined-space maintenance | rejected |
+
 Uplift (EN 1997-1 UPL: 0.9 stabilising, 1.0 destabilising): 12.96 / 12.75 kPa = **1.02 at γ 18**, 1.07 at γ 19. Monitoring alone (previous option D) is superseded: it does not cure a failure; winter standpipes remain as verification. Inlet/outlet chamber flotation at 23.5 **[TBC]**.
 
 ### 2.2 Footing top mat through the pocket voids (M10-B5)
@@ -55,6 +57,7 @@ File: `05_Structural_Design/Calcs/M11_P2_Structural_Checks_DRAFT.md` (scripts `M
 | Base moment 259 kNm vs M_Rd 799 kNm (γ_c 1.2, γ_s 1.0) | | 0.32 |
 | Shear 345 kN (β-route 144 vs 268; links 345 vs 633) | | 0.54 |
 | **Footing sliding** (friction 243 + passive 92 / 184 kN) | | **1.03 half passive / 0.81 full passive** |
+
 **Barrier decision:** the columns need no guards for FL3. The footing passes only with full passive resistance, so **guards are recommended on aisle columns and required for FL4 or heavier**. The FL4–FL6 table is in the results file.
 ### 3.2 Canopy UB 305 x 165 x 40 uplift LTB
 M_b,Rd 87 kNm (C1 1.13) / 78 kNm (C1 1.0) vs 54 kNm → **0.62 / 0.69 OK**. This agrees with HC07 Part 2.
@@ -131,6 +134,7 @@ Clashes are classified with `19_Automation_Logs/navisworks_M11/M11_navis_classif
 | Review (low) | rebar/rebar of different hosts touching (beam bars v adjacent links, column links v starters) | 103 | **2 mm** (placing tolerance) |
 | **Genuine M11-C2** | external pavements (CV-WEST-LVL, CV-EAST-STRIP) over pads F1, F2, F8, F9 | 12 | 0.40 m |
 | **Genuine M11-C3** | slotted joint tie XTJ2 through the REI 30 wall head on grid 5 | 6 | 0.10 m |
+
 **Fixed in the model (run 111553, 0 failed, 0/0 warnings, saved 11:20:57):**
 - The 9.6 m gable side rails sat inside the gable beam depth (10 rail/beam + 10 rail/rebar clashes). Rails above the beam soffit on the W/E gables are omitted (`envelope.py`).
 - The HGV apron overlapped the west yard wall stem by 300 mm (3 clashes). The apron now starts at the wall face (CV-APRON40B, `config.PAVEMENTS`).
@@ -169,6 +173,7 @@ Full table: `01_Project_Management/M11_scoring_results.md` (script `M11_scoring.
 | Computational and self verification (mean V) | — | 17.1% |
 | Site-specific evidence | 2/10 | 2/10 (20%) |
 | Independent professional assurance | 0% | 0% |
+
 Alternative verification routes investigated:
 - civil: independent stage-storage (reproduces T21), D8 flow paths;
 - drainage: blocked-outlet and half-drain checks;

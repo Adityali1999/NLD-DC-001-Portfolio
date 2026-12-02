@@ -38,6 +38,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | Shared / checked | Private GitHub repository `BIM-Automation-Workspace` (branches per milestone, merged by pull request) |
 | Published | Public GitHub repository `NLD-DC-001-Portfolio` (and its website) |
 | Archive | `20_Project_Backups` (code and model before each revision) |
+
 Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILES_MANIFEST.md`. Licensed standards are never uploaded.
 
 ## 5. Naming and revisions (BM08)
@@ -68,6 +69,7 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 | Model → visualisation | Revit → Datasmith → Twinmotion | .udatasmith, .tm | On demand |
 | Structure → analysis | Hand data → Robot (COM) | .rtd | SA02, M11-P2 |
 | Project → repositories | Local → GitHub | Git (branch + PR) | Each milestone |
+
 The deliverables themselves are listed in FD07 (master document register) and the repository index.
 
 ## 8. Quality checks on information

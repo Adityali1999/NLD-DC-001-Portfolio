@@ -46,6 +46,7 @@ Nearest logs (already read in T05, **[NEAR]**):
 | OUNDLE 2 | 500 m S | 28.9 | Second Terrace gravel 0.9–5.2 m+ | Not struck |
 | OUNDLE 11 | 600 m SW | 21.3 | Gravel 1.6–3.7; **Upper Lias Clay, firm, blue-grey** from 3.7 m | 19.7 m AOD |
 | Barnwell 13 | 1.06 km S | 20.1 | Alluvial clay to 2.3; gravel to 5.2; **Upper Lias Clay, firm** from 5.2 m | 17.8 m AOD |
+
 Laboratory data available publicly: **particle grading only** (1974 MA holes: fines 3–7%). No public SPT, c_u, plasticity, sulfate or CBR results were found within 2 km.
 
 ## 3. Is the Upper Lias Clay ground model supported?
@@ -56,6 +57,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | BGS 1:50k map (D3), repeated in MOLA 2022 and the PWS FRA | Terrace gravel over **Stamford Member** (sandstone/siltstone) or Rutland Formation | Interpretive; boundary ±25–50 m; MOLA and PWS quote the map, not new boreholes |
 | MOLA 2022 excavation (200 m SSE) | Granular natural (sand with pebbles) from 0.95 m; ground 28 m OD (higher terrace) | Confirms the **granular upper layer** **[NEAR]** |
 | PWS GI 2022 (about 1–1.5 km W) | "Cohesive" subsoil, no groundwater | Cohesive material can be near surface locally **[NEAR]** |
+
 **Conclusion:** the **two-layer form (terrace sand and gravel over Jurassic) is supported**. The **lower layer's identity is unresolved**: the nearest observations say Upper Lias Clay, the map says Stamford Member. Clay is the more cautious assumption for bearing and settlement, so **design model A (T05) stays the right preliminary basis**. It remains [INFER], not [SITE].
 
 ## 4. Groundwater and flooding
@@ -68,6 +70,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | Groundwater monitoring | **None within 13 km** (D7) | — |
 | Design groundwater (DBR P30) | 22.5 m AOD (winter 22.0–23.0) | [ASSUME] |
 | Flood zone | Zone 1 at the footprint (D6); no Section 19 events in the Oundle area in 2024 (D14) | [SITE map] |
+
 **Correction (2026-11-29, correction 1):** the Lilford record (24.16 m AOD) is 4.5 km upstream; the river falls towards the site. T04 (EA flood extents on LiDAR) puts the **1% AEP level at the site reach at about 21.2 m AOD** (design flood level 22.0, conservative). River floods therefore cannot raise the gravel water under the site (ground 24.5) to 23.5. Groundwater under the terrace is driven by recharge: summer 21.5 + seasonal 1.5 m = **23.0 m AOD upper level, as already checked in T06 Part 2** (pond base 23.00 OK; dock key 0.10 m below it: temporary dewatering). The 23.5 case in §7 is kept only as an extreme bound.
 
 ## 5. Rainfall, drainage, traffic and environment
@@ -105,6 +108,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | c_u 35 / 75 kPa | 0.54 | 34.0 | 1/1114 | 1/339 |
 | Gravel φ' 30° | 0.78 | 34.0 | 1/1114 | 1/339 |
 | **All adverse together** | **0.85** | **53.4 (over 50)** | 1/746 | 1/257 |
+
 Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay compressibility**, the one parameter no public source measures; only the combined-adverse case exceeds 50 mm. Frame distortion stays within 1/500 in every case. The office/warehouse pair is across the movement joint, so the joint must take the differential settlement (as T06 already states); with soft clay it reaches 1/251.
 
 ## 8. Comparison with DBR P30 and recommended corrections (none applied)
@@ -151,5 +155,6 @@ Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay co
 | 3 | Settlement range | **Done**: DBR row (17 to 34 mm design, up to 53 mm combined adverse) |
 | 4 | A605 flows | **Done**: T16 addendum |
 | 5 | Bedrock conflict and neighbouring housing | **Done**: DBR rows (§5 table and site section) |
+
 Also found: `config.SITE_LAT/LON` is the old site point (470 m SW). It affects only the Revit sun/site location (not the IFC, which uses BNG). The EA gauge distances in §1 were measured from it (error ≤ 0.5 km, no conclusion changes). Not changed in the model [follow-up].
 

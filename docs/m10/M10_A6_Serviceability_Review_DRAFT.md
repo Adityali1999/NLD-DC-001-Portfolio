@@ -55,6 +55,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 | Drainage connections at the building line | 30 to 53 mm building settlement vs external drains | **Needs flexible joints or rocker pipes at every building exit** (pads settle; external drains do not) |
 | Dock levellers and dock wall | Floor slab near line F about 24–30 mm vs dock wall (lightly loaded) | **Pit cast with the dock wall; slab-to-pit joint with a sliding dowel or cover plate**; leveller lip tolerance by supplier |
 | Floor slab (racking) | 16.6 mm over 34.5 m = 1/2074 long-wave | OK for long-wave tilt; floor flatness classes by TR34 (not held) |
+
 **Conclusion:** no foundation redesign is justified. The combined-adverse case exceeds the total-settlement guide by 3.4 mm at one pad, with all five parameters adverse at once. The movements require **detailing measures** (joint slip capacity, flexible drain connections, partition heads, dock pit joint), recorded in the DBR. Clay compressibility must be measured (oedometer tests) before final design.
 
 ## 3. Ground model scenarios (preliminary model kept: gravel over Upper Lias Clay)
