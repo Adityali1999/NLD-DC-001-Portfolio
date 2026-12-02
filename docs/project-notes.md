@@ -2,6 +2,8 @@
 title: NLD-DC-001 Industrial Distribution Centre
 ---
 
+[Project presentation](./) · [Technical Library](library.html)
+
 > **DRAFT — PORTFOLIO DESIGN — NOT FOR CONSTRUCTION.** Graduate civil and structural engineering portfolio project (UK). Fictional client, real site east of Oundle, Northamptonshire. Preliminary design at **LOD 300**, self-checked and cross-checked by software; **no independent engineering review, no ground investigation.**
 
 ![Exterior](assets/images/Cover_Exterior.png)
@@ -68,8 +70,8 @@ title: NLD-DC-001 Industrial Distribution Centre
 - **Stability without bracing:** cantilever precast columns share gable wind through steel head ties; checked by hand, by an own plane-frame solver with P-Delta, and in Robot Structural Analysis 2026.
 - **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); laps and anchorage (beam bars re-detailed into the columns); slotted robustness tie across the movement joint; pond ballast specification tightened after an alternative uplift check.
 - **Automated BIM:** Revit 2026 model built and revised by a pyRevit / Revit API pipeline with a commit gate (0 failures, 0 warnings), run logs, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
-- **Coordination beyond "zero warnings":** Revit-API clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified).
-- **Swept paths:** Autodesk Vehicle Tracking (FTA 2016 artic): access verified; a failing corner fixed with an 8 m kerb radius. Reverse docking still to verify.
+- **Coordination beyond "zero warnings":** Revit-API clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified in that run). A re-run on the latest IFC remains outstanding.
+- **Swept paths:** Autodesk Vehicle Tracking (FTA 2016 artic): inbound access and forward apron runs completed. The corner was revised to an 8 m kerb radius. Reverse docking and outbound tracking remain outstanding.
 
 ![Structural framework](assets/images/Structural_framework.png)
 ![Foundations and reinforcement](assets/images/Foundations_and_reinforcement.png)
