@@ -44,6 +44,7 @@ Every item is a preliminary calculation by Aditya with AI-assisted scripting: **
 | T19 | Earthworks | T19_earthworks.py | FFL 25.30; surplus about 3 000 m³ | Calculated |
 | T20 | Pavements | T20_pavement_calc.py | 250 mm URC yard; 200 mm fire route | Calculated |
 | T21 | Surface water and SuDS | T21_drainage_calc.py, T21_network_calc.py | 5 l/s; pond 760 m³; interceptor | Strategy (FEH, network model open) |
+| T22 | Surface-water network layout, inverts, cover, footing clearance, long sections | T22_drainage_design.py | R DN450 1 in 150 (193 l/s, capacity 263); 0 failures; 3 links protected | Self-checked; modelled in Revit; FEH22 and hydraulic model open |
 
 ## C. Fire (`16_Health_Safety_and_Compliance`)
 

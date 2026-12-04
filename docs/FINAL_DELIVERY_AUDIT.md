@@ -1,6 +1,8 @@
 # Industrial Distribution Centre (NLD-DC-001): final delivery audit (Rev 8)
 Audit 2026-11-28 18:10 (Europe/London). Read-only: the engineering model was not modified during this audit. Auditor: Claude (AI assistant that also built the automation and drafted the calculations): **not independent**. Portfolio project, fictional client, real location (east Oundle). **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION.** Target LOD 300.
 
+
+> **Update 03/12/2026:** two limitations below are now closed. The surface-water network is designed (T22: layout, inverts, cover, footing clearance, long sections; 0 failures, 3 short links protected) and modelled in Revit/IFC, and the 54 pocket footings now have real pocket voids cut in the model (rebar unchanged). Rainfall is still assumed (FEH22 needed) and there is still no independent review.
 ## 1. Progress summary (Rev 6 → now)
 Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated + 0.25 Verified (renormalised where a term is n/a). Figures below are **plain means of the workstream table**. Note: the Rev 6 (47%) and Rev 7 (52%) headlines used a weighting that cannot be reproduced from those documents; their plain means were 44.8% and 50.9%. Like-for-like plain means are given.
 
