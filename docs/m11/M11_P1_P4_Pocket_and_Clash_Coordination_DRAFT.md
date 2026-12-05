@@ -32,7 +32,7 @@ Cause of the last 144: the JL links sat exactly r1 + r2 = 14 mm from the inner h
 | Class (run 054913) | Pairs | Status |
 |---|---|---|
 | Column stub through ground slab (isolation joint) | 66 | Intentional |
-| **Pad top modelled at FFL vs warehouse/office/dock slab (M11-L1)** | 61 | **Modelling limitation**: real pad top at the slab soffit (−0.20). Revit moves footings with their columns (CLAUDE.md 28/11/2026), so the pads cannot be lowered. Effect: about 54 x 3.5 x 3.5 x 0.2 ≈ 132 m³ double-counted concrete in model quantities. BBS unaffected. |
+| **Pad top modelled at FFL vs warehouse/office/dock slab (M11-L1)** | 61 | **Modelling limitation**: real pad top at the slab soffit (−0.20). Revit moves footings with their columns (project log 28/11/2026), so the pads cannot be lowered. Effect: about 54 x 3.5 x 3.5 x 0.2 ≈ 132 m³ double-counted concrete in model quantities. BBS unaffected. |
 | Embedded stub in its pocket footing | 60 | Intentional |
 | Envelope on frame; office/gatehouse frame joints; tie placeholders; pavements on formation | 75 | Intentional |
 | Bollard base cast into footing | 15 | Intentional |

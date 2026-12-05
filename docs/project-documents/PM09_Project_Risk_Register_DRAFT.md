@@ -16,5 +16,5 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project, DRAFT. 
 | R11 | Model and calculations drift apart | Many revisions (D1–D1w) | 2 | 3 | 6 | M13 consistency matrix re-run each revision | Designer |
 | R12 | Portfolio read as construction-ready | Public repository | 2 | 4 | 8 | DRAFT / LOD 300 / not for construction on every page | Aditya |
 | R13 | Licensed standards published by mistake | BSI PDFs held locally | 1 | 4 | 4 | Never uploaded; sync excludes them; clause references only | Aditya |
-| R14 | Automation loses model data | Revit rolls transactions back silently | 2 | 4 | 8 | Commit gate, TransactionStatus checks, backups per revision | Designer |
+| R14 | Model script loses model data | Revit rolls transactions back silently | 2 | 4 | 8 | Commit gate, TransactionStatus checks, backups per revision | Designer |
 | R15 | Forklift class higher than FL3 | Operator not known | 2 | 3 | 6 | Guards recommended; FL4+ table in M11-P2 | Operator (X12) |

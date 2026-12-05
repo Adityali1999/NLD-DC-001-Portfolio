@@ -18,6 +18,6 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). England, Approved Document
 | O | Overheating | Not applicable | Residential only |
 | P | Electrical safety | Not applicable | Dwellings only |
 | Q | Security | Not applicable | Dwellings only |
-| R | Physical infrastructure for broadband | Not addressed | — |
+| R | Physical infrastructure for broadband | Not addressed | – |
 | S | Infrastructure for charging electric vehicles | Partial | 9 EV-ready bays and a charger (D1v); edition to confirm (X13) |
 | Regulation 7 | Materials and workmanship | Partial | Concrete specs (DBR, T13b: 50% GGBS) |

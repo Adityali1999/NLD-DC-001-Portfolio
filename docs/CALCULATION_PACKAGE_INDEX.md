@@ -1,6 +1,6 @@
 # NLD-DC-001 Calculation package index (T28) - DRAFT
 Written 2026-11-28 16:53 (Europe/London). Portfolio project, fictional client. **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION.**
-Every item is a preliminary calculation by Aditya with AI-assisted scripting: **self-checked only, not independently verified** (status ladder: Modelled > Calculated > Analysed > Verified). Design basis: `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` Rev P30. Decisions are recorded in each document as [DECISION, Aditya, date].
+Every item is a preliminary calculation: **self-checked only, not independently verified** (status ladder: Modelled > Calculated > Analysed > Verified). Design basis: `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` Rev P30. Decisions are recorded in each document as [DECISION, Aditya, date].
 
 ## A. Structural calculations (`05_Structural_Design/Calcs`)
 

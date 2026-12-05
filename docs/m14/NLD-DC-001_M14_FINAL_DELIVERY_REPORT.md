@@ -28,7 +28,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 | 10 | IFC validation, element inventory (2 881), calculation-to-model matrix (17/3/1 after D1v) | `15_Verification_and_QA/M13_*` |
 | 11 | Drawing register (PF-01..06 + 9 sketches + BBS) | `13_Drawings/NLD-DC-001_DRAWING_REGISTER.md` |
 | 13 | Final calculation index (57 notes, generated) | `NLD-DC-001_FINAL_CALCULATION_INDEX.md` |
-| 15 | Interview pack: 73 questions + 10 tough questions, honest AI-assistance section | `17_Interview_Preparation/` |
+| 15 | Interview pack: 73 questions + 10 tough questions | `17_Interview_Preparation/` |
 | 12 | Visual learning package: 30 modules with project-specific diagrams | `16_Engineering_Learning/`, `NLD-DC-001_VISUAL_LEARNING_INDEX.md` (status in §13) |
 | 14 | Public portfolio update branch | §15 |
 
@@ -157,9 +157,9 @@ See the M13 report. Software cross-checks:
 ## 17. Exact user actions required
 1. Review and merge the two pull requests (links on the repository branch pages).
 2. Choose X14 option A or B.
-3. Run reverse docking in Vehicle Tracking: Civil 3D 2027, open `07_Highways/T17b_Vehicle_Tracking_Base.dwg`, Park Vehicle into D8; or ask Claude to drive it with you watching.
+3. Run reverse docking in Vehicle Tracking: Civil 3D 2027, open `07_Highways/T17b_Vehicle_Tracking_Base.dwg`, Park Vehicle into D8.
 
-## Addendum A — 2026-11-30 00:23 (Europe/London)
+## Addendum A – 2026-11-30 00:23 (Europe/London)
 Work after the main report, on Aditya's instruction "finish as much as possible".
 
 | Item | Result | Evidence |

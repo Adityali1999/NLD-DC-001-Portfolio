@@ -11,7 +11,7 @@ Evidence classes used below: **[SITE]** measured at the project footprint · **[
 | D1 | BGS borehole index (GeoIndex Onshore, layer 0) | https://map.bgs.ac.uk/arcgis/rest/services/GeoIndex_Onshore/boreholes/MapServer/0 (queried live, `UKPD_bgs_rings.py`) | Index updated 2013; records 1891 to 2023 | 10 x 10 km box | Positions ±10 m (some ±100 m) | BGS © UKRI; index free to view, scans free for non-commercial use with attribution | Many logs are 1974 mineral-assessment percussion holes ≤ 9 m; confidential holes not shown | Borehole density and nearest logs (§2) |
 | D2 | BGS borehole scans OUNDLE 10, 11, 2, Barnwell 13, Ashton Mill, Oundle School (well) | BGS (downloaded 28/11/2026 with Aditya's permission, T05) | 1937 to 1974 | 140 m to 1.1 km | Descriptive logs, grading for MA holes | As D1 | No SPT, no c_u, no lab strength | Strata and water strikes (§2) |
 | D3 | BGS DiGMapGB-50 geology, sheet E171 | BGS WMS (T05) | Current | Site | Boundaries ±25 to 50 m | OGL (BGS 1:50k) | Interpretive map | Bedrock identity conflict (§3) |
-| D4 | BGS SI-report index | GeoIndex layer 3 | — | 5 km tile only | Tile-level | Index free; reports held by BGS | Report contents not public online; copies may carry a fee | Biggin Grange, Oundle Substation, Oundle Mill reports exist (§2) |
+| D4 | BGS SI-report index | GeoIndex layer 3 | – | 5 km tile only | Tile-level | Index free; reports held by BGS | Report contents not public online; copies may carry a fee | Biggin Grange, Oundle Substation, Oundle Mill reports exist (§2) |
 | D5 | EA LiDAR DTM 1 m (T03) | EA Defra Survey Data Download | Composite 2020-22 [per T03] | Site | ±0.15 m vertical typical | OGL v3 | Bare-earth model | **[SITE]** ground levels 24.5 to 25.2 m AOD under the warehouse (T19) |
 | D6 | EA Flood Map for Planning (T04) | EA | Current | Site | Model-based | OGL v3 | Rivers and sea only | Footprint Flood Zone 1 **[SITE map]** |
 | D7 | EA Hydrology API, groundwater stations | https://environment.data.gov.uk/hydrology/id/stations?observedProperty=groundwaterLevel (`UKPD_ea_dft_query.py`) | Live 29/11/2026 | 25 km | Station-based | OGL v3 | **Nearest station 13.2 km (Sutton, different aquifer setting)** | No local groundwater monitoring exists (§4) |
@@ -21,8 +21,8 @@ Evidence classes used below: **[SITE]** measured at the project footprint · **[
 | D11 | MOLA archaeological excavation, land off St Christopher's Drive (report 22/051) | https://her.northamptonshire.gov.uk/... (Northamptonshire HER) | Fieldwork Mar–Apr 2022, final issue 06/01/2023 | TL 04823 87822, **about 200 m SSE** | Excavation records | © MOLA; quoted for research | Archaeological, not geotechnical | Natural "loose, friable light brown-yellow sand with pebbles" at **c. 0.95 m bgl**; ground about 28.0 m OD; **western half formerly quarried** **[NEAR]** |
 | D12 | Committee report 19/01355/OUT, land between St Christopher's Drive and A605 Oundle Bypass | https://northnorthants.moderngov.co.uk/documents/s9690/Annex%20B1.pdf | March 2020 | Adjoining land (about 200 m SSE) | Planning record | © NNC; quoted | No GI data in the report | Phase I contamination: **ground gas from historic infilled land (possible landfill)**; outline consent for up to 65 dwellings + 65 extra-care units **[NEAR]** |
 | D13 | Flood Risk Assessment, Prince William School extension (Couch Consulting, P03 10/11/2023) | https://docs.planning.org.uk/20240109/190/S6Y1HNGOGJJ00/tmwbes0vhzbduu9c.pdf | GI by Geosphere Environmental, January 2022 | Herne Road, Oundle, **about 1 to 1.5 km W [distance estimated from the address]** | Summarises the GI | © authors; quoted | Full GI report not published with the FRA | "Cohesive" subsoil; made ground to about 1 m; **groundwater not encountered**; infiltration **0.0315 m/h (8.7 x 10⁻⁶ m/s)** outside the building area only; FEH rainfall, +25% climate change **[NEAR]** |
-| D14 | NNC flood investigation reports 2024 | https://www.northnorthants.gov.uk/flooding/flood-investigation-reports/2024-flood-investigation-reports | 2024 | District | Section 19 reports | © NNC | — | **No Oundle, Ashton, Barnwell, Cotterstock, Polebrook or Stoke Doyle event listed** |
-| D15 | EA SPZ, permitted landfill (T05) | EA WFS | Current | 2 km | — | OGL v3 | Historic landfill layer not reached | Site in **SPZ 3**; no permitted landfill within 2 km |
+| D14 | NNC flood investigation reports 2024 | https://www.northnorthants.gov.uk/flooding/flood-investigation-reports/2024-flood-investigation-reports | 2024 | District | Section 19 reports | © NNC | – | **No Oundle, Ashton, Barnwell, Cotterstock, Polebrook or Stoke Doyle event listed** |
+| D15 | EA SPZ, permitted landfill (T05) | EA WFS | Current | 2 km | – | OGL v3 | Historic landfill layer not reached | Site in **SPZ 3**; no permitted landfill within 2 km |
 | D16 | Peikko HPKM column shoe, Technical Manual (ETA-18/0037) | https://www.peikko.com/products/product/hpkm-column-shoe/ | Manual 05/2014 | Product | Manufacturer | © Peikko | Alternative to pockets, not adopted | Bolted precast column base option |
 | D17 | Kingspan KS1000 RW roof panel design guide and load-span tables | https://damcdn.kingspan.com/assets/product/public/original/ASS_1270553.pdf ; .../ASS_1346007.pdf | Current | Product | Manufacturer | © Kingspan | Supplier design | Purlin spacing / roof panel spans (HC14) |
 
@@ -67,7 +67,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | Water in the gravel | 21.5 m AOD at OUNDLE 10 (July 1974); 19.7 and 17.8 at lower holes | [NEAR] |
 | Seasonal range | 1930s wells: about 1.5 m (T05) | [NEAR] |
 | River Nene (controls the gravel water) | Lilford 4.2 km upstream: typical 22.1–23.1 m AOD, **record 24.16 m AOD (27/11/2024)** | [NEAR] |
-| Groundwater monitoring | **None within 13 km** (D7) | — |
+| Groundwater monitoring | **None within 13 km** (D7) | – |
 | Design groundwater (DBR P30) | 22.5 m AOD (winter 22.0–23.0) | [ASSUME] |
 | Flood zone | Zone 1 at the footprint (D6); no Section 19 events in the Oundle area in 2024 (D14) | [SITE map] |
 
@@ -77,7 +77,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 
 | Topic | Finding | Class | Use |
 |---|---|---|---|
-| Design rainfall | FEH depth-duration-frequency data is licensed (paid): **not purchased**. EA gauge E2544 (1.9 km) has records, not design statistics | — | T21 keeps assumed FEH values; PWS FRA (D13) confirms FEH + 25% climate change is the local practice |
+| Design rainfall | FEH depth-duration-frequency data is licensed (paid): **not purchased**. EA gauge E2544 (1.9 km) has records, not design statistics | – | T21 keeps assumed FEH values; PWS FRA (D13) confirms FEH + 25% climate change is the local practice |
 | Infiltration | 8.7 x 10⁻⁶ m/s only in part of the PWS site; "no potential" in its cohesive area; site in SPZ 3 | [NEAR] | Supports T21: **no infiltration**, lined pond, 5 l/s outfall |
 | A605 traffic | AADF 21 381, HGV 11% (2023) | [NEAR] | Junction capacity (T16) and the access-road pavement; site HGVs add about 5–10% [ASSUME] |
 | Ground gas / infilled land | Possible landfill / infilled quarry on the adjoining St Christopher's Drive land (D11, D12) | [NEAR] | **New hazard**: gas risk assessment (CIRIA C665 / BS 8485) and historical-map check before design |
@@ -89,10 +89,10 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | Stratum | Top (m AOD) | Thickness | Basis | Characteristic values (preliminary) |
 |---|---|---|---|---|
 | Topsoil / made ground | 24.5–25.2 (LiDAR) | 0.3–1.2 m | [SITE] levels; [NEAR] made ground 1.2 m at OUNDLE 10 | Strip; check for infill near the south boundary |
-| Alluvial clay (local, north) | — | 0–0.8 m | [NEAR] OUNDLE 10 | Remove |
+| Alluvial clay (local, north) | – | 0–0.8 m | [NEAR] OUNDLE 10 | Remove |
 | River Terrace sand and gravel | about 24.0 | **2 to 4 m (range 1.0–4.5)** | [NEAR] 4 logs + MOLA | φ'k 33° (sensitivity 30°); γ 19/20; fines 3–7% [NEAR lab grading] |
 | Upper Lias Clay (or Stamford Member) | **21.0 (range 20.0–22.45)** | Tens of m | [NEAR] 3 logs; map conflict | c_u,k 50 kPa at top (range 35–75); m_v as T06 (x0.7 to x1.5) |
-| Groundwater | **22.5 design (range 21.5–23.5)** | — | [NEAR] strikes + river record | Check buoyancy at 23.5 |
+| Groundwater | **22.5 design (range 21.5–23.5)** | – | [NEAR] strikes + river record | Check buoyancy at 23.5 |
 
 ## 7. Sensitivity of the current foundations (T06 model re-run, `UKPD_ground_sensitivity.py`; T06 files unchanged)
 
@@ -132,14 +132,14 @@ Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay co
 | Task | Can it be completed now? | Using |
 |---|---|---|
 | Confirm the two-layer ground model form | **Yes (desk level)** | D1, D2, D11 |
-| Resolve clay vs Stamford Member at the footprint | No: needs site boreholes | — |
+| Resolve clay vs Stamford Member at the footprint | No: needs site boreholes | – |
 | Settlement range for the DBR | **Yes** | §7 |
 | Flood-peak groundwater check (pond uplift, dock key) | **Done**: not governing (§4 correction) | D8 + T04 + T06 Part 2 |
 | Ground-gas preliminary risk statement | **Partly**: hazard identified; needs historical maps (NLS free viewer) and monitoring | D11, D12 |
 | Drainage strategy (no infiltration, 5 l/s) | **Yes**, confirmed | D13, D15 |
-| FEH-based drainage network model | No: FEH licence needed (paid, approval required) | — |
+| FEH-based drainage network model | No: FEH licence needed (paid, approval required) | – |
 | A605 junction capacity (PICADY) | Partly: flows available; software and turning counts not | D10 |
-| Sulfate class, c_u, m_v, SPT, CBR | No: GI and lab testing | — |
+| Sulfate class, c_u, m_v, SPT, CBR | No: GI and lab testing | – |
 | Supplier items (panels, column shoes) | Partly: public manufacturer data | D16, D17 |
 | BGS SI reports (3 in the tile) | No: request from BGS, possible fee, needs approval | D4 |
 

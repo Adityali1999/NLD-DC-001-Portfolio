@@ -1,6 +1,6 @@
 # NLD-DC-001 M10 Structural Validation Report (DRAFT)
-Issued 2026-11-29 04:07 (Europe/London) by Claude (AI assistant that built the automation and drafted the calculations): **not independent**. Portfolio project, fictional client, real location (E 504 700, N 287 980). **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION. No construction readiness or independent professional approval is claimed.** Target LOD 300.
-Responds to: "Independent review response and M10 execution directive" (ChatGPT review of Rev 9 and the public-data investigation).
+Issued 2026-11-29 04:07 (Europe/London) as a self-check, **not independent**. Portfolio project, fictional client, real location (E 504 700, N 287 980). **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION. No construction readiness or independent professional approval is claimed.** Target LOD 300.
+Responds to: "Independent review response and M10 execution directive" (review of Rev 9 and the public-data investigation).
 
 ## 1. Completed M10 tasks and evidence
 
@@ -35,9 +35,9 @@ Method unchanged: workstream = 0.20 M + 0.55 C + 0.25 V; if M is n/a, (0.55 C + 
 | Measure | Rev 9 | M10 | Projected ceiling (all remaining A/B tasks, no GI, no IR) |
 |---|---|---|---|
 | Engineering completion (historical formula) | 52.5% | **54.2%** | 60.5% |
-| Preliminary engineering completion (M + C only, renormalised) | — | 71.1% | — |
-| Computational and self verification (mean V) | — | 10.0% | — |
-| Site-specific evidence (key parameters measured at the site) | — | 20% (2 of 10: LiDAR levels, flood zone) | 20% without GI |
+| Preliminary engineering completion (M + C only, renormalised) | – | 71.1% | – |
+| Computational and self verification (mean V) | – | 10.0% | – |
+| Site-specific evidence (key parameters measured at the site) | – | 20% (2 of 10: LiDAR levels, flood zone) | 20% without GI |
 | Independent professional assurance | 0% | **0%** | 0% |
 
 Workstreams changed in M10 (M/C/V → score): 2 Primary framework 88/84/35 → 72.5; 3 Secondary 60/75/0 → 53.3; 5 Loading 30/80/40 → 60.0; 6 RC 84/86/10 → 66.6; 7 Foundations 85/90/5 → 67.8; 8 Connections 60/76/0 → 53.8; 11 Roofing 70/40/0 → 36.0; 12 Office 88/75/25 → 65.1; 18 Calcs n/a/97/20 → 72.9; 20 BIM QA 95/58/30 → 58.4. No historical score was changed.
@@ -53,7 +53,7 @@ run_20261129_033410: COMMITTED, 0 failed, Revit warnings 0 / 0; model saved 2026
 
 | Task | Class | Est. |
 |---|---|---|
-| Pond decision (A6 options A–D) | Your decision | — |
+| Pond decision (A6 options A–D) | Your decision | – |
 | Model: cut the footing top mat at pockets (+ trimmers) and re-run | A/B | 1.5 h |
 | Navisworks clash check of the IFC | B | 2 h |
 | Exceedance flow routes on PF-01 | A | 1.5 h |

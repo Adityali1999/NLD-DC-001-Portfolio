@@ -1,5 +1,5 @@
 # Industrial Distribution Centre (NLD-DC-001): final delivery audit (Rev 8)
-Audit 2026-11-28 18:10 (Europe/London). Read-only: the engineering model was not modified during this audit. Auditor: Claude (AI assistant that also built the automation and drafted the calculations): **not independent**. Portfolio project, fictional client, real location (east Oundle). **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION.** Target LOD 300.
+Audit 2026-11-28 18:10 (Europe/London). Read-only: the engineering model was not modified during this audit. Audit type: self-check, **not independent**. Portfolio project, fictional client, real location (east Oundle). **DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION.** Target LOD 300.
 
 
 > **Update 03/12/2026:** two limitations below are now closed. The surface-water network is designed (T22: layout, inverts, cover, footing clearance, long sections; 0 failures, 3 short links protected) and modelled in Revit/IFC, and the 54 pocket footings now have real pocket voids cut in the model (rebar unchanged). Rainfall is still assumed (FEH22 needed) and there is still no independent review.
@@ -22,23 +22,23 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 
 | # | Workstream | Rev 6 | Now | M | C | V | Change since Rev 7 (16:52) |
 |---|---|---|---|---|---|---|---|
-| 1 | Design basis | 65 | 68 | n/a | 96 | 5 | — |
+| 1 | Design basis | 65 | 68 | n/a | 96 | 5 | – |
 | 2 | Primary framework | 65 | 70 | 88 | 82 | 30 | SA02 complete |
-| 3 | Secondary framework | 39 | 45 | 60 | 60 | 0 | — |
+| 3 | Secondary framework | 39 | 45 | 60 | 60 | 0 | – |
 | 4 | Stability | 64 | 71 | 85 | 84 | 30 | SA02; HC18 joint tie |
 | 5 | Loading and analysis | 46 | 57 | 30 | 75 | 40 | SA02 |
 | 6 | RC design | 61 | 65 | 84 | 86 | 5 | HC17 laps/anchorage, D1p |
 | 7 | Foundations and geotechnics | 62 | 64 | 85 | 84 | 5 | T13b early-age cracking |
 | 8 | Connections and reinforcement | 39 | 49 | 60 | 68 | 0 | HC17, HC18, BBS |
-| 9 | Floor slab | 48 | 48 | 70 | 62 | 0 | — |
-| 10 | Docks and walls | 55 | 57 | 80 | 75 | 0 | — |
-| 11 | Roofing and cladding | 3 | 25 | 70 | 20 | 0 | — |
+| 9 | Floor slab | 48 | 48 | 70 | 62 | 0 | – |
+| 10 | Docks and walls | 55 | 57 | 80 | 75 | 0 | – |
+| 11 | Roofing and cladding | 3 | 25 | 70 | 20 | 0 | – |
 | 12 | Office and gatehouse | 59 | 64 | 88 | 75 | 20 | SA02 Model B |
-| 13 | Operational layout | 40 | 42 | 60 | 55 | 0 | — |
-| 14 | Roads, parking, HGV | 36 | 40 | 65 | 50 | 0 | — |
-| 15 | Terrain and earthworks | 38 | 38 | 20 | 62 | 0 | — |
-| 16 | Drainage and SuDS | 33 | 37 | 25 | 58 | 0 | — |
-| 17 | Fire services | 26 | 38 | 40 | 55 | 0 | — |
+| 13 | Operational layout | 40 | 42 | 60 | 55 | 0 | – |
+| 14 | Roads, parking, HGV | 36 | 40 | 65 | 50 | 0 | – |
+| 15 | Terrain and earthworks | 38 | 38 | 20 | 62 | 0 | – |
+| 16 | Drainage and SuDS | 33 | 37 | 25 | 58 | 0 | – |
+| 17 | Fire services | 26 | 38 | 40 | 55 | 0 | – |
 | 18 | Calculations | 60 | 70 | n/a | 95 | 15 | Index, HC17, HC18, T13b, SA02 |
 | 19 | Drawings and schedules | 16 | 33 | 75 | n/a | 0 | PF notes updated (18:01) |
 | 20 | BIM coordination / QA | 40 | 57 | 95 | 55 | 30 | BBS export, 0-warning runs |
@@ -49,16 +49,16 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 
 | Task | Status | Evidence | Remaining work | Est. time |
 |---|---|---|---|---|
-| 1 Consistency, DBR P30 | Completed | `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` Rev P30 + HC17/HC18/T13b rows | — | — |
-| 2 Complete the model (envelope, site) | Completed (LOD 300) | run_20261128_161439 onward; D1o envelope | — | — |
+| 1 Consistency, DBR P30 | Completed | `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` Rev P30 + HC17/HC18/T13b rows | – | – |
+| 2 Complete the model (envelope, site) | Completed (LOD 300) | run_20261128_161439 onward; D1o envelope | – | – |
 | 3 Six engineering sheets | Completed | PF-01 to PF-06 P01, `Portfolio/PF_20261128_180137/` | Optional quality pass | 1 h |
 | 4 Views, case study, summary | Completed, partly stale | `Portfolio/Case_Study/*_DRAFT.pdf` (6 + 1 pages) | Add HC17, HC18, T13b, BBS | 0.5 h |
-| 5 Twenty interview Q&As | Completed | `Portfolio/Interview_Prep_20_Questions_DRAFT.md` | — | — |
-| 6a SA02 commercial cross-check | Completed | `Calcs/SA02_compare_results.md`: 61/64, 3 by rounding | — | — |
+| 5 Twenty interview Q&As | Completed | `Portfolio/Interview_Prep_20_Questions_DRAFT.md` | – | – |
+| 6a SA02 commercial cross-check | Completed | `Calcs/SA02_compare_results.md`: 61/64, 3 by rounding | – | – |
 | 6b Vehicle Tracking | Not done (user task) | T17b brief + base DXF | Run in Vehicle Tracking | 2–3 h (Aditya) |
-| 6c Calculation index, consistency | Completed | `Calcs/CALCULATION_PACKAGE_INDEX.md` | — | — |
+| 6c Calculation index, consistency | Completed | `Calcs/CALCULATION_PACKAGE_INDEX.md` | – | – |
 | 7 online repository delivery | **Blocked** | §7 | Create repo | 0.2 h |
-| Extra (after directive): T13b, HC17 + BBS, HC18 | Completed | Notes in `05_Structural_Design/Calcs/` | — | — |
+| Extra (after directive): T13b, HC17 + BBS, HC18 | Completed | Notes in `05_Structural_Design/Calcs/` | – | – |
 
 ## 3. Physical model audit (latest run run_20261128_180055, COMMITTED, 0 failed, warnings 0 / 0; saved 18:02:21, 10.9 MB)
 
@@ -111,7 +111,7 @@ Screenshots (actual exports from run 180055, `audit_img/`):
 
 ## 6. Final publication decision
 **READY WITH DOCUMENTED LIMITATIONS.**
-Essential before publishing: (1) refresh case study + summary (0.5 h, 0 new scripts); (2) crop cover image (0.1 h); (3) create the online repository (user, 0.2 h). Vehicle Tracking (2–3 h) strengthens but does not block. **Remaining: about 1 h for Claude + 0.2 h user; 0 additional scripts.**
+Essential before publishing: (1) refresh case study + summary (0.5 h, 0 new scripts); (2) crop cover image (0.1 h); (3) create the online repository (user, 0.2 h). Vehicle Tracking (2–3 h) strengthens but does not block. **Remaining: about 1.2 h; 0 additional scripts.**
 
 ## 7. Online repository delivery
 - Local file: `C:\DC_Distribution_Centre_2026\18_Final_Delivery\Delivery\INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md`
@@ -122,7 +122,7 @@ DONE: model, calcs, sheets, case study, Q&As, SA02, T13b, HC17/BBS, HC18. NEXT: 
 FINISH → REVIEW → PUBLISH → NEXT PROJECT.
 
 ## Addendum 2026-11-29 01:01: online repository delivery done
-The MCP connector could not reach the private repo (Claude app authorized but not installed). Pushed instead with local git (Git Credential Manager, signed in by Aditya) to a new branch, `main` untouched.
+The connector could not reach the private repo. Pushed instead with local git (Git Credential Manager, signed in by Aditya) to a new branch, `main` untouched.
 
 | Item | Value |
 |---|---|

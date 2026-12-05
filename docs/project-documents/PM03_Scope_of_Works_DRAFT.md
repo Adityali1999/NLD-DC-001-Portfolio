@@ -2,7 +2,7 @@
 NLD-DC-001 Industrial Distribution Centre. Written 2026-12-01 20:20 (Europe/London). **Portfolio project: fictional client, real site east of Oundle. DRAFT, LOD 300, not for construction, no independent review.**
 
 ## 1. Purpose
-Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a distribution centre as a professional portfolio, using real public site data, reproducible calculations and an automated Revit model, and publish it honestly with its limits.
+Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a distribution centre as a professional portfolio, using real public site data, reproducible calculations and a Revit model, and publish it honestly with its limits.
 
 ## 2. Development
 
@@ -24,7 +24,7 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 | Structural (precast RC, RC, secondary steel) | MEP services design (power, lighting, HVAC, water, sanitary) |
 | Geotechnical desk study and preliminary foundations | Ground investigation (external, X1) |
 | Civil: levels, earthworks, pavements, drainage strategy, access, parking | Hydraulic network model with licensed rainfall (X4) |
-| BIM: Revit 2026 model, IFC4 georeferenced, clash checks (Revit API + Navisworks) | Supplier designs: precast connections, cladding, purlins, levellers, sprinklers (X8) |
+| BIM: Revit 2026 model, IFC4 georeferenced, clash checks (Revit + Navisworks) | Supplier designs: precast connections, cladding, purlins, levellers, sprinklers (X8) |
 | Swept paths (Vehicle Tracking, forward runs) | Reverse docking swept paths (X7, needs the user at the software) |
 | Outline fire strategy | Fire engineer / Building Control approval (X10) |
 | Portfolio publication (online repository, case study, learning package) | Construction stage documents (method statements, ITPs, H&S file) |

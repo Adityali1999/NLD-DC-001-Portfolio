@@ -11,7 +11,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Describ
 
 | Control | How | Evidence |
 |---|---|---|
-| Model change control | One master script; commit gate (all phases OK, 0 failed, no new warnings) or rollback | `19_Automation_Logs/run_*.md` |
+| Model change control | Commit gate (all phases OK, 0 failed, no new warnings) or rollback | `19_Automation_Logs/run_*.md` |
 | Revision control | `config.DESIGN_REV` (D1 … D1w); code and model backed up before each revision | `20_Project_Backups/` |
 | Calculation checking | Self-check, alternative calculation (A), software cross-check (C); independent (I) = none | M13 verification register |
 | Model–calculation consistency | Matrix re-run after each revision | M13 consistency matrix (18/3/1) |

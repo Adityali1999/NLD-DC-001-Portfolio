@@ -17,5 +17,5 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). One list of everything sti
 | O12 | Ground slab expected to crack locally at rack legs near joints (M13b) | Design note | Slab supplier | Fibre data, base plates | Open |
 | O13 | Twinmotion 4K renders, cover and video not produced (export must be started at the PC) | Portfolio | Aditya | Phase J | Open: 11 viewpoints saved |
 | O14 | Drawings not produced: per-member reinforcement details, drainage long sections, road/junction design, fabrication | Documentation | Designer | DR series | Open (see FD07) |
-| O15 | MEP design (all services) | Out of scope | — | — | Not planned |
+| O15 | MEP design (all services) | Out of scope | – | – | Not planned |
 | O16 | Pull requests `dc-d1w-m13b` (private) and `d1w-m13b-update` (public) not merged | Publication | Aditya | Repositories | Open at writing |

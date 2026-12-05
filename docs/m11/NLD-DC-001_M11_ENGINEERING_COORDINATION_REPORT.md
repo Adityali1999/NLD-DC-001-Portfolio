@@ -8,13 +8,13 @@ Written 2026-11-29 06:19, updated 11:21 (Europe/London: Navisworks run, M11-C1 o
 | P1 pond uplift | Options A/B/C compared; **B ballasted liner selected** (0.8 m soil over geomembrane at 22.20; 1.02 at γ 18) | Confirmed 29/11/2026 10:46 (choice delegated by Aditya); chamber flotation TBC |
 | P1 pocket footing rebar | Top mat cut clear of the voids in the model; hoops lowered; **0 bars in voids, 0 rebar clashes**; trimming, anchorage, cover, spacing, load path checked | Hoop/link touch points below the EC2 clear-spacing rule (tied, normal practice) |
 | P2 forklift impact | FL3 F = 345 kN: column 0.32 bending, 0.54 shear; **footing sliding 1.03 (half passive) / 0.81 (full passive)** | Forklift class assumed; guards recommended |
-| P2 canopy uplift LTB | Cross-check of HC07: 0.62 (C1 1.13), 0.69 (C1 1.0) | — |
+| P2 canopy uplift LTB | Cross-check of HC07: 0.62 (C1 1.13), 0.69 (C1 1.0) | – |
 | P2 office slab plate | Robot plate models A (rigid supports) and B (flexible beams), both mesh-converged; 19% explained; **H10 @ 250 OK: hogging 0.96 (A), sagging 0.71 (B)** | Beams modelled without T-flange (B is the softest bound) |
 | P3 terrain / georeferencing | EA LiDAR 5 m DTM in the model (TR-EXIST mesh); lat/lon corrected; **BNG→WGS84 independent check within 1 m; IFC site placement at E 504 700 N 287 980, 25.30 m AOD** | Proposed grading not surfaced; vertical datum (ODN) named in the CRS description only |
 | P3 drainage | Pond stage-storage reproduces 760 m³; 1%+40% peak 23.39 (0.31 m freeboard); blocked outlet 24 h 23.59 (no overtopping); half-drain 17.7 h; free outfall in the design river flood; exceedance paths traced | Rainfall depths still assumed (FEH22 needed) |
 | P3 drawings / VT | Sketch drawing M11-C01; Vehicle Tracking: 2 forward swept paths run (access OK; corner T17c-1 found and resolved) | Reverse docking at D8 and outbound not verified |
 | P4 coordination | Fresh IFC; Revit-API clash checks: 0 unclassified pairs; **1 genuine clash (pits 4/5 vs F5) resolved by option A** (decision Aditya, run 080005); 1 documented limitation (pads at FFL) | Navisworks run (5.1): 2 538 clashes, 0 unclassified; 2 placeholder errors fixed; C2/C3 design notes; F5 step not modelled (L1) |
-| P5 scoring | **Engineering 54.2% → 57.9%** (ceiling 62.4%); verification 17.1%; site evidence 20%; independent assurance 0% | — |
+| P5 scoring | **Engineering 54.2% → 57.9%** (ceiling 62.4%); verification 17.1%; site evidence 20%; independent assurance 0% | – |
 
 ## 1. Model runs (evidence)
 
@@ -169,8 +169,8 @@ Full table: `01_Project_Management/M11_scoring_results.md` (script `M11_scoring.
 |---|---|---|
 | **Engineering completion (mean 1–20)** | 54.2% | **57.9%** |
 | Projected ceiling (all A/B tasks, no GI, no review) | 60.5% | 62.4% |
-| Preliminary completion (M + C only) | — | 73.6% |
-| Computational and self verification (mean V) | — | 17.1% |
+| Preliminary completion (M + C only) | – | 73.6% |
+| Computational and self verification (mean V) | – | 17.1% |
 | Site-specific evidence | 2/10 | 2/10 (20%) |
 | Independent professional assurance | 0% | 0% |
 

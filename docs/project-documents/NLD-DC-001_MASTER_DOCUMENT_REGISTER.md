@@ -53,12 +53,12 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | SI02 | Topographical Survey Report | Partial | S | `04_Site_and_Geotechnical/T03_Site_Levels_DRAFT.md` | LiDAR desk study, no survey |
 | SI03 | Geotechnical Desk Study | Produced (DRAFT) | S | `04_Site_and_Geotechnical/T05_Geotechnical_Desk_Study_DRAFT.md`<br>`04_Site_and_Geotechnical/UK_PUBLIC_DATA_SITE_INVESTIGATION.md` |  |
 | SI04 | Ground Investigation Specification | Produced (DRAFT) | S | `04_Site_and_Geotechnical/M11_Preliminary_GI_Specification_DRAFT.md` | preliminary |
-| SI05 | Ground Investigation Factual Report | Blocked (external) |  | — | needs a GI (X1) |
-| SI06 | Geotechnical Interpretative Report | Blocked (external) |  | — | needs a GI (X1) |
+| SI05 | Ground Investigation Factual Report | Blocked (external) |  | – | needs a GI (X1) |
+| SI06 | Geotechnical Interpretative Report | Blocked (external) |  | – | needs a GI (X1) |
 | SI07 | Geotechnical Design Report | Partial | S | `04_Site_and_Geotechnical/T06_Foundations_Settlement_DRAFT.md` | preliminary, inferred ground |
 | SI08 | Flood Risk Assessment | Partial | S | `04_Site_and_Geotechnical/T04_Flood_Risk_FFL_DRAFT.md` | FFL and flood levels; not a full FRA |
 | SI09 | Groundwater Assessment | Partial | S | `04_Site_and_Geotechnical/T06_Foundations_Settlement_DRAFT.md`<br>`04_Site_and_Geotechnical/M10_A6_Serviceability_Review_DRAFT.md` |  |
-| SI10 | Underground Utilities Survey | Blocked (external) |  | — | survey needed |
+| SI10 | Underground Utilities Survey | Blocked (external) |  | – | survey needed |
 | SI11 | Planning Constraints Report | Partial |  | `04_Site_and_Geotechnical/UK_PUBLIC_DATA_SITE_INVESTIGATION.md` |  |
 | SI12 | Environmental Constraints Assessment | Partial |  | `04_Site_and_Geotechnical/UK_PUBLIC_DATA_SITE_INVESTIGATION.md` |  |
 | SI13 | Transport Assessment | Partial |  | `04_Site_and_Geotechnical/T16_Site_Layout_DRAFT.md`<br>`07_Civil_Engineering/M12_Highways_and_Circulation_Review_DRAFT.md` | AADF only; TRICS licensed (X6) |
@@ -71,7 +71,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | BM01 | Exchange Information Requirements | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §1 |
 | BM02 | BIM Execution Plan | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | new 01/12 |
 | BM03 | Master Information Delivery Plan | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §7 + FD07 |
-| BM04 | Task Information Delivery Plan | Not applicable at this stage |  | — | single task team; covered by BM03 |
+| BM04 | Task Information Delivery Plan | Not applicable at this stage |  | – | single task team; covered by BM03 |
 | BM05 | Level of Information Need Matrix | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §3 |
 | BM06 | BIM Responsibility Matrix | Produced (DRAFT) | S | `01_Project_Management/PM11_Responsibility_Matrix_DRAFT.md` | in PM11 |
 | BM07 | Common Data Environment Protocol | Produced (DRAFT) | S | `03_BIM_Information_Management/BM02_BIM_Execution_Plan_DRAFT.md` | BEP §4 |
@@ -115,7 +115,7 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | ST26 | Structural Robustness Assessment | Partial | S | `05_Structural_Design/Calcs/HC06_Head_Ties_and_Tie_Plates_DRAFT.md`<br>`05_Structural_Design/Calcs/HC18_Slotted_Joint_Tie_DRAFT.md` |  |
 | ST27 | Structural Analysis Report | Produced (DRAFT) | S | `05_Structural_Design/Calcs/SA01_Frame_Analysis_DRAFT.md` | SA01 |
 | ST28 | Robot Structural Analysis Verification Report | Produced (DRAFT) | S | `05_Structural_Design/Calcs/SA02_compare_results.md`<br>`05_Structural_Design/Calcs/M10_B8_Robot_Crosscheck_DRAFT.md` | SA02 |
-| ST29 | Independent Structural Design Check | Blocked (external) |  | — | external (X3) |
+| ST29 | Independent Structural Design Check | Blocked (external) |  | – | external (X3) |
 
 ## CE Civil engineering
 
@@ -127,17 +127,17 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | CE04 | Cut and Fill Schedule | Partial | S | `04_Site_and_Geotechnical/T19_Earthworks_DRAFT.md`<br>`07_Civil_Engineering/M12_earthworks_sections_results.md` |  |
 | CE05 | Highway Access Design Report | Partial | S | `04_Site_and_Geotechnical/T16_Site_Layout_DRAFT.md`<br>`07_Civil_Engineering/M12_Highways_and_Circulation_Review_DRAFT.md` | no junction design |
 | CE06 | HGV Swept Path Analysis | Partial | S | `04_Site_and_Geotechnical/T17_Swept_Paths_DRAFT.md`<br>`07_Civil_Engineering/M11_T17c_Swept_Path_Results_DRAFT.md` | forward runs only |
-| CE07 | Reverse Docking Assessment | Blocked (external) | S | — | needs Aditya at Vehicle Tracking (X7) |
+| CE07 | Reverse Docking Assessment | Blocked (external) | S | – | needs Aditya at Vehicle Tracking (X7) |
 | CE08 | Pavement Design Report | Produced (DRAFT) | S | `07_Civil_Engineering/T20_Pavement_Design_DRAFT.md` | T20 |
 | CE09 | Car Parking Design Report | Produced (DRAFT) | S | `07_Civil_Engineering/M12_Highways_and_Circulation_Review_DRAFT.md` | M12 + D1v/D1w |
 | CE10 | Surface Water Drainage Strategy | Produced (DRAFT) | S | `07_Civil_Engineering/T21_Surface_Water_Drainage_DRAFT.md` | T21 |
-| CE11 | Hydraulic Network Modelling Report | Blocked (external) |  | — | licensed rainfall + software (X4) |
+| CE11 | Hydraulic Network Modelling Report | Blocked (external) |  | – | licensed rainfall + software (X4) |
 | CE12 | Attenuation Pond Calculations | Produced (DRAFT) | S | `07_Civil_Engineering/M11_P3_exceedance_pond_results.md` | preliminary rainfall |
 | CE13 | Pond Groundwater Uplift Calculations | Produced (DRAFT) | S | `07_Civil_Engineering/M11_P1_Pond_Uplift_Mitigation_DRAFT.md`<br>`05_Structural_Design/Calcs/M13b_alternative_checks_results.md` |  |
 | CE14 | SuDS Design and Maintenance Report | Partial |  | `07_Civil_Engineering/T21_Surface_Water_Drainage_DRAFT.md` | no maintenance plan |
-| CE15 | Foul Water Drainage Design | Not produced |  | — | not designed |
+| CE15 | Foul Water Drainage Design | Not produced |  | – | not designed |
 | CE16 | Drainage Outfall and Discharge Assessment | Partial |  | `07_Civil_Engineering/T21_Surface_Water_Drainage_DRAFT.md` | 5 l/s assumed (X5) |
-| CE17 | External Works Specification | Not produced |  | — |  |
+| CE17 | External Works Specification | Not produced |  | – |  |
 
 ## AR Architectural and operational
 
@@ -147,73 +147,73 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | AR02 | Warehouse Operational Layout Report | Partial | S | `02_Client_Requirements/Operational_Brief_DRAFT.md` |  |
 | AR03 | Loading Dock Design Specification | Produced (DRAFT) | S | `05_Structural_Design/Calcs/T15_Docks_and_Dock_Wall_DRAFT.md` | T15 |
 | AR04 | Warehouse Storage and Racking Layout | Partial |  | `05_Structural_Design/Calcs/HC12_Ground_Slab_TR34_DRAFT.md` | racking loads; no layout drawing |
-| AR05 | Office Accommodation Schedule | Not produced |  | — | internal layout not designed |
+| AR05 | Office Accommodation Schedule | Not produced |  | – | internal layout not designed |
 | AR06 | Accessibility Assessment | Partial |  | `07_Civil_Engineering/M12_Highways_and_Circulation_Review_DRAFT.md` | external only |
 | AR07 | Roofing and Cladding Specification | Partial | S | `05_Structural_Design/Calcs/M10_B2_Purlins_Rails_Panels_DRAFT.md`<br>`05_Structural_Design/Calcs/M11_B2R_Side_Rails_and_Roof_Zones_DRAFT.md` | supplier (X8) |
 | AR08 | Door and Opening Schedule | Produced (DRAFT) | S | `18_Final_Delivery/Schedules/AR08_Door_and_Opening_Schedule_DRAFT.csv` | from the model (phase 6f) |
-| AR09 | Building Envelope Performance Report | Blocked (external) |  | — | Part L/SBEM (X9) |
+| AR09 | Building Envelope Performance Report | Blocked (external) |  | – | Part L/SBEM (X9) |
 | AR10 | Building Regulations Compliance Matrix | Produced (DRAFT) | S | `16_Health_Safety_and_Compliance/AR10_Building_Regulations_Compliance_Matrix_DRAFT.md` | new 01/12 |
 
 ## ME MEP and fire
 
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
-| ME01 | MEP Design Basis Report | Not applicable at this stage |  | — | MEP out of scope |
-| ME02 | Electrical Load Assessment | Not applicable at this stage |  | — | MEP out of scope |
-| ME03 | Electrical Distribution Design | Not applicable at this stage |  | — | MEP out of scope |
-| ME04 | Lighting Design Calculations | Not applicable at this stage |  | — | MEP out of scope |
-| ME05 | Emergency Lighting Design | Not applicable at this stage |  | — | MEP out of scope |
-| ME06 | HVAC Design Calculations | Not applicable at this stage |  | — | MEP out of scope |
-| ME07 | Ventilation Design Report | Not applicable at this stage |  | — | MEP out of scope |
-| ME08 | Domestic Water Services Design | Not applicable at this stage |  | — | MEP out of scope |
-| ME09 | Sanitary Services Design | Not applicable at this stage |  | — | MEP out of scope |
+| ME01 | MEP Design Basis Report | Not applicable at this stage |  | – | MEP out of scope |
+| ME02 | Electrical Load Assessment | Not applicable at this stage |  | – | MEP out of scope |
+| ME03 | Electrical Distribution Design | Not applicable at this stage |  | – | MEP out of scope |
+| ME04 | Lighting Design Calculations | Not applicable at this stage |  | – | MEP out of scope |
+| ME05 | Emergency Lighting Design | Not applicable at this stage |  | – | MEP out of scope |
+| ME06 | HVAC Design Calculations | Not applicable at this stage |  | – | MEP out of scope |
+| ME07 | Ventilation Design Report | Not applicable at this stage |  | – | MEP out of scope |
+| ME08 | Domestic Water Services Design | Not applicable at this stage |  | – | MEP out of scope |
+| ME09 | Sanitary Services Design | Not applicable at this stage |  | – | MEP out of scope |
 | ME10 | Fire Strategy Report | Partial | S | `16_Health_Safety_and_Compliance/T14_Outline_Fire_Strategy_DRAFT.md` | outline T14 |
 | ME11 | Fire Compartmentation Report | Partial | S | `16_Health_Safety_and_Compliance/T14_Outline_Fire_Strategy_DRAFT.md` | T14 §3 |
 | ME12 | Fire Escape Assessment | Partial | S | `16_Health_Safety_and_Compliance/T14_Outline_Fire_Strategy_DRAFT.md` | T14 §2 |
-| ME13 | Sprinkler Hydraulic Calculations | Blocked (external) |  | — | sprinkler designer (X8) |
+| ME13 | Sprinkler Hydraulic Calculations | Blocked (external) |  | – | sprinkler designer (X8) |
 | ME14 | Fire Hydrant and Appliance Access Report | Partial | S | `16_Health_Safety_and_Compliance/T14_Outline_Fire_Strategy_DRAFT.md` | T14 Part 2 |
-| ME15 | Fire Alarm Design | Not applicable at this stage |  | — | MEP out of scope |
-| ME16 | MEP Equipment Schedule | Not applicable at this stage |  | — | MEP out of scope |
+| ME15 | Fire Alarm Design | Not applicable at this stage |  | – | MEP out of scope |
+| ME16 | MEP Equipment Schedule | Not applicable at this stage |  | – | MEP out of scope |
 
 ## DR Engineering drawings
 
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
-| DR01 | Site Location Plan | Not produced |  | — |  |
-| DR02 | Site General Arrangement | Produced (DRAFT) | S | — | PF-01 |
+| DR01 | Site Location Plan | Not produced |  | – |  |
+| DR02 | Site General Arrangement | Produced (DRAFT) | S | – | PF-01 |
 | DR03 | Topographical and Existing Levels Plan | Partial |  | `04_Site_and_Geotechnical/M11_Ground_Profile_DRAFT.png` | sketch |
 | DR04 | Proposed Grading Plan | Partial | S | `07_Civil_Engineering/M11-C01_levels_grading_drainage_DRAFT.png` | sketch M11-C01 |
 | DR05 | Earthworks Sections | Produced (DRAFT) | S | `07_Civil_Engineering/M12_Earthworks_Sections_DRAFT.png` | sketch M12-S01 |
-| DR06 | Highway Access Layout | Not produced |  | — | no junction design |
+| DR06 | Highway Access Layout | Not produced |  | – | no junction design |
 | DR07 | HGV Swept Path Drawings | Partial | S | `07_Civil_Engineering/T17b_Vehicle_Tracking_Base.dwg` | VT drawing, forward runs |
-| DR08 | Parking and Road Marking Layout | Partial |  | — | markings in the model, PF-01 |
-| DR09 | Surface Water Drainage Layout | Partial | S | — | indicative on PF-01 |
-| DR10 | Drainage Longitudinal Sections | Not produced |  | — |  |
-| DR11 | Attenuation Pond Details | Not produced |  | — |  |
-| DR12 | Foundation General Arrangement | Produced (DRAFT) | S | — | PF-02 |
-| DR13 | Pocket Foundation Reinforcement Details | Partial | S | — | PF-05 notes |
-| DR14 | Combined Joint Foundation Details | Partial | S | — | PF-05 |
-| DR15 | Warehouse Column Layout | Partial |  | — | PF-02/PF-03 |
-| DR16 | Warehouse Roof Framing Plan | Produced (DRAFT) | S | — | PF-03 |
-| DR17 | Precast Column Reinforcement Details | Not produced |  | — | rebar modelled, no detail sheet |
-| DR18 | Precast Beam Reinforcement Details | Not produced |  | — | rebar modelled, no detail sheet |
+| DR08 | Parking and Road Marking Layout | Partial |  | – | markings in the model, PF-01 |
+| DR09 | Surface Water Drainage Layout | Partial | S | – | indicative on PF-01 |
+| DR10 | Drainage Longitudinal Sections | Not produced |  | – |  |
+| DR11 | Attenuation Pond Details | Not produced |  | – |  |
+| DR12 | Foundation General Arrangement | Produced (DRAFT) | S | – | PF-02 |
+| DR13 | Pocket Foundation Reinforcement Details | Partial | S | – | PF-05 notes |
+| DR14 | Combined Joint Foundation Details | Partial | S | – | PF-05 |
+| DR15 | Warehouse Column Layout | Partial |  | – | PF-02/PF-03 |
+| DR16 | Warehouse Roof Framing Plan | Produced (DRAFT) | S | – | PF-03 |
+| DR17 | Precast Column Reinforcement Details | Not produced |  | – | rebar modelled, no detail sheet |
+| DR18 | Precast Beam Reinforcement Details | Not produced |  | – | rebar modelled, no detail sheet |
 | DR19 | Beam-to-Column Connection Details | Partial | S | `05_Structural_Design/Calcs/M10_B4_bearing_detail.png` | sketch |
 | DR20 | Steel Head Tie Details | Partial |  | `05_Structural_Design/Calcs/M10_B4_head_tie_detail.png` | sketch |
 | DR21 | Movement Joint Details | Partial | S | `05_Structural_Design/Calcs/HC18_slotted_joint_tie_detail.png` | PF-05 + HC18 sketch |
 | DR22 | Canopy Framing and Connection Details | Partial |  | `05_Structural_Design/Calcs/HC19_canopy_holding_down_detail.png` | PF-06 + sketch |
-| DR23 | Ground Slab and Joint Layout | Not produced |  | — |  |
-| DR24 | Loading Dock and Retaining Wall Details | Produced (DRAFT) | S | — | PF-06 |
-| DR25 | Office Foundation Layout | Partial |  | — | PF-02 |
-| DR26 | Office Structural Framing Plans | Not produced |  | — | model views only |
-| DR27 | Office Reinforcement Details | Not produced |  | — |  |
-| DR28 | Gatehouse Structural Drawings | Not produced |  | — |  |
-| DR29 | Architectural Floor Plans | Not produced |  | — |  |
-| DR30 | Building Elevations | Produced (DRAFT) | S | — | PF-04 |
-| DR31 | Building Cross Sections | Partial | S | — | PF-04 |
-| DR32 | Roofing and Cladding Layout | Not produced |  | — |  |
-| DR33 | Fire Compartmentation Plan | Not produced |  | — | described in T14 |
-| DR34 | Fire Escape and Access Plan | Not produced |  | — | described in T14 |
-| DR35 | MEP Coordination Drawings | Not applicable at this stage |  | — | MEP out of scope |
+| DR23 | Ground Slab and Joint Layout | Not produced |  | – |  |
+| DR24 | Loading Dock and Retaining Wall Details | Produced (DRAFT) | S | – | PF-06 |
+| DR25 | Office Foundation Layout | Partial |  | – | PF-02 |
+| DR26 | Office Structural Framing Plans | Not produced |  | – | model views only |
+| DR27 | Office Reinforcement Details | Not produced |  | – |  |
+| DR28 | Gatehouse Structural Drawings | Not produced |  | – |  |
+| DR29 | Architectural Floor Plans | Not produced |  | – |  |
+| DR30 | Building Elevations | Produced (DRAFT) | S | – | PF-04 |
+| DR31 | Building Cross Sections | Partial | S | – | PF-04 |
+| DR32 | Roofing and Cladding Layout | Not produced |  | – |  |
+| DR33 | Fire Compartmentation Plan | Not produced |  | – | described in T14 |
+| DR34 | Fire Escape and Access Plan | Not produced |  | – | described in T14 |
+| DR35 | MEP Coordination Drawings | Not applicable at this stage |  | – | MEP out of scope |
 
 ## FB Fabrication and material schedules
 
@@ -227,10 +227,10 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | FB06 | Reinforcement Specification | Partial |  | `05_Structural_Design/NLD-DC-001_Design_Basis_Report_DRAFT.md` | DBR |
 | FB07 | Structural Steel Schedule | Partial | S | `18_Final_Delivery/Schedules/FB07_Steel_Placeholder_Schedule_DRAFT.csv` | placeholders; mass for true sections only |
 | FB08 | Connection and Bolt Schedule | Produced (DRAFT) | S | `11_Fabrication_and_Reinforcement/FB08_Connection_and_Bolt_Schedule_DRAFT.md` | new 01/12 |
-| FB09 | Precast Fabrication Drawings | Blocked (external) |  | — | precast supplier (X8) |
+| FB09 | Precast Fabrication Drawings | Blocked (external) |  | – | precast supplier (X8) |
 | FB10 | Precast Lifting and Handling Plan | Partial |  | `05_Structural_Design/Calcs/HC11_Precast_Lifting_DRAFT.md` | HC11 inserts |
 | FB11 | Precast Erection Sequence | Partial |  | `18_Final_Delivery/Engineering_Learning_Package/28_Construction_Sequencing/README.md` | learning outline only |
-| FB12 | Bill of Quantities | Not produced |  | — | no pricing |
+| FB12 | Bill of Quantities | Not produced |  | – | no pricing |
 | FB13 | Material Quantity Take-off | Produced (DRAFT) | S | `18_Final_Delivery/Schedules/FB13_Quantity_Takeoff_DRAFT.csv` | from the model |
 | FB14 | Supplier Technical Submittal Register | Partial |  | `18_Final_Delivery/Delivery/External_Requirements/NLD-DC-001_EXTERNAL_REQUIREMENTS_REGISTER.md` | X8 list |
 
@@ -248,30 +248,30 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | QA08 | Revit Model Health Report | Produced (DRAFT) | S | `19_Automation_Logs` | run logs: 0/0 warnings |
 | QA09 | IFC Export Validation Report | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/M13_IFC_Validation_Report.md` |  |
 | QA10 | Engineering Design Review Report | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md` | self-review audits |
-| QA11 | Independent Design Check Report | Blocked (external) |  | — | external (X3) |
+| QA11 | Independent Design Check Report | Blocked (external) |  | – | external (X3) |
 | QA12 | Outstanding Issues Register | Produced (DRAFT) | S | `15_QA_QC_and_Inspection/QA12_Outstanding_Issues_Register_DRAFT.md` | new 01/12 |
 | QA13 | Final Delivery Audit | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/INDUSTRIAL_DISTRIBUTION_CENTRE_FINAL_DELIVERY_AUDIT.md` |  |
-| QA14 | Design Acceptance Checklist | Not produced |  | — |  |
+| QA14 | Design Acceptance Checklist | Not produced |  | – |  |
 
 ## CS Construction and health and safety
 
 | ID | Document | Status | S | Evidence | Note |
 |---|---|---|---|---|---|
 | CS01 | CDM Design Risk Register | Produced (DRAFT) | S | `16_Health_Safety_and_Compliance/CS01_CDM_Designer_Risk_Register_DRAFT.md` | new 01/12 |
-| CS02 | Pre-Construction Information | Not applicable at this stage |  | — | construction stage |
-| CS03 | Construction Phase Plan | Not applicable at this stage |  | — | construction stage |
-| CS04 | Construction Programme | Not applicable at this stage |  | — | construction stage |
-| CS05 | Construction Logistics Plan | Not applicable at this stage |  | — | construction stage |
-| CS06 | Temporary Works Register | Not applicable at this stage |  | — | construction stage |
-| CS07 | Excavation Method Statement | Not applicable at this stage |  | — | construction stage |
-| CS08 | Foundation Construction Method Statement | Not applicable at this stage |  | — | construction stage |
-| CS09 | Precast Erection Method Statement | Not applicable at this stage |  | — | construction stage |
-| CS10 | Lifting Plan | Not applicable at this stage |  | — | construction stage |
-| CS11 | Inspection and Test Plans | Not applicable at this stage |  | — | construction stage |
-| CS12 | Concrete Testing Plan | Not applicable at this stage |  | — | construction stage |
-| CS13 | Request for Information Register | Not applicable at this stage |  | — | construction stage |
-| CS14 | Non-Conformance Register | Not applicable at this stage |  | — | construction stage |
-| CS15 | Construction Health and Safety File | Not applicable at this stage |  | — | construction stage |
+| CS02 | Pre-Construction Information | Not applicable at this stage |  | – | construction stage |
+| CS03 | Construction Phase Plan | Not applicable at this stage |  | – | construction stage |
+| CS04 | Construction Programme | Not applicable at this stage |  | – | construction stage |
+| CS05 | Construction Logistics Plan | Not applicable at this stage |  | – | construction stage |
+| CS06 | Temporary Works Register | Not applicable at this stage |  | – | construction stage |
+| CS07 | Excavation Method Statement | Not applicable at this stage |  | – | construction stage |
+| CS08 | Foundation Construction Method Statement | Not applicable at this stage |  | – | construction stage |
+| CS09 | Precast Erection Method Statement | Not applicable at this stage |  | – | construction stage |
+| CS10 | Lifting Plan | Not applicable at this stage |  | – | construction stage |
+| CS11 | Inspection and Test Plans | Not applicable at this stage |  | – | construction stage |
+| CS12 | Concrete Testing Plan | Not applicable at this stage |  | – | construction stage |
+| CS13 | Request for Information Register | Not applicable at this stage |  | – | construction stage |
+| CS14 | Non-Conformance Register | Not applicable at this stage |  | – | construction stage |
+| CS15 | Construction Health and Safety File | Not applicable at this stage |  | – | construction stage |
 
 ## FD Final delivery and handover
 
@@ -282,15 +282,15 @@ Shortlist completion (Produced = 1, Partial = 0.5): **87%** of 124 items. All it
 | FD03 | DWG Drawing Package | Partial |  | `07_Civil_Engineering/T17b_Vehicle_Tracking_Base.dwg` | VT drawing only; sheets as PDF |
 | FD04 | PDF Drawing Package | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/NLD-DC-001_DRAWING_REGISTER.md` | PF-01..06 P01 |
 | FD05 | Consolidated Engineering Calculation Package | Produced (DRAFT) | S | `18_Final_Delivery/Delivery/NLD-DC-001_FINAL_CALCULATION_INDEX.md` |  |
-| FD06 | Technical Specification Package | Not produced |  | — |  |
-| FD07 | Final Document Register | Produced (DRAFT) | S | — | this document |
-| FD08 | As-Built Drawings | Not applicable at this stage |  | — | not built |
-| FD09 | Asset Information Model | Not applicable at this stage |  | — | not built |
-| FD10 | Operation and Maintenance Manuals | Not applicable at this stage |  | — | not built |
-| FD11 | Commissioning Records | Not applicable at this stage |  | — | not built |
+| FD06 | Technical Specification Package | Not produced |  | – |  |
+| FD07 | Final Document Register | Produced (DRAFT) | S | – | this document |
+| FD08 | As-Built Drawings | Not applicable at this stage |  | – | not built |
+| FD09 | Asset Information Model | Not applicable at this stage |  | – | not built |
+| FD10 | Operation and Maintenance Manuals | Not applicable at this stage |  | – | not built |
+| FD11 | Commissioning Records | Not applicable at this stage |  | – | not built |
 | FD12 | Portfolio Case Study | Produced (DRAFT) | S | `18_Final_Delivery/Public_Portfolio_Repo/docs/NLD-DC-001_Case_Study_DRAFT.pdf` |  |
 | FD13 | One-Page Project Summary | Produced (DRAFT) | S | `18_Final_Delivery/Public_Portfolio_Repo/docs/NLD-DC-001_One_Page_Summary_DRAFT.pdf` |  |
-| FD14 | Engineering Presentation | Not produced | S | — | website (portfolio) in progress |
+| FD14 | Engineering Presentation | Not produced | S | – | website (portfolio) in progress |
 | FD15 | Interview Preparation Document | Produced (DRAFT) | S | `18_Final_Delivery/Interview_Preparation` | 73 + 10 questions |
 
 Status definitions: Produced = a DRAFT document exists for the item; Partial = the content exists inside another document or covers only part of the item; Blocked = needs a party, data or licence outside the project (external requirements register X1–X15); Not applicable = construction, handover or MEP stages outside this preliminary portfolio design.

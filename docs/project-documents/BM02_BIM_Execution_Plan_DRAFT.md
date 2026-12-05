@@ -10,10 +10,10 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | Quantities (indicative) | Concrete, steel placeholder, rebar mass | CSV schedules (phase 6f), BBS (phase 6d) |
 | Georeferenced exchange | Real-world coordinates | IFC4 with IfcMapConversion, EPSG:27700 (BM10) |
 
-## 2. Authoring and automation (BM11)
+## 2. Model authoring (BM11)
 - Authoring tool: Revit 2026, template `Structural Analysis-DefaultGBRENU.rte`.
-- All model content is created by one pyRevit master script (`21_Automation_Code/DC_Master.extension`), phases 1–6f, with an automatic commit gate: commit only if every phase passes, 0 failures and no new warnings; otherwise roll back. Every run writes `19_Automation_Logs/run_<stamp>.md`.
-- Every scripted element carries a mark `DC-AUTO:<mark>` (instance comments). Marks are the key between model, IFC, clash reports and schedules (`id_marks_latest.csv`).
+- Every model change passes a commit gate: commit only if every check passes, 0 failures and no new warnings; otherwise roll back. Every run writes `19_Automation_Logs/run_<stamp>.md`.
+- Every model element carries a unique mark (instance comments). Marks are the key between model, IFC, clash reports and schedules (`id_marks_latest.csv`).
 - DirectShape is used for placeholders without families (connections, envelope, steel); names never contain ':' or ';'.
 - Design revisions D1 … D1w are controlled by `config.DESIGN_REV`; deletions by mark pattern in `revise.py`.
 
@@ -28,7 +28,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | Envelope, secondary steel | Placeholder solids, true zones | Section label (Metsec / SHS / UB) | M10-B2, M11-B2R |
 | External works, pavements, pond | Slabs with true levels and falls | Pavement class (HD 250 / FR 200 / LD 150) | T20, T21, M11-P1 |
 | Terrain | EA LiDAR mesh (TR-EXIST) | Source and resolution | T03 |
-| MEP | Not modelled | — | Out of scope |
+| MEP | Not modelled | – | Out of scope |
 
 ## 4. Common data environment (BM07)
 
@@ -45,14 +45,14 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 
 | Item | Convention | Example |
 |---|---|---|
-| Project code | NLD-DC-001 | — |
+| Project code | NLD-DC-001 | – |
 | Calculations | `<series><nn>_<Title>_DRAFT.md`; series HC (hand check), T (technical note), SA (structural analysis), M1x (milestone work) | `HC03_Warehouse_Pocket_Footing_DRAFT.md` |
 | Drawings | `PF-0n` sheets, revision P01 (preliminary) | PF-03 Framing GA |
-| Model exports | `NLD-DC-001_DRAFT_<yyyymmdd_hhmmss>.ifc` | — |
-| Run logs | `run_<yyyymmdd_hhmmss>.md` | — |
+| Model exports | `NLD-DC-001_DRAFT_<yyyymmdd_hhmmss>.ifc` | – |
+| Run logs | `run_<yyyymmdd_hhmmss>.md` | – |
 | Element marks | Discipline prefix + grid | `COL-A1`, `FTG-C5`, `BM-1A-B`, `CV-APRON40B` |
 | Document IDs (register) | PM, SI, BM, ST, CE, AR, ME, DR, FB, QA, CS, FD + number | `BM02` |
-| Status words | DRAFT on every document; no "approved", "issued for construction" | — |
+| Status words | DRAFT on every document; no "approved", "issued for construction" | – |
 
 ## 6. Federation and coordination (BM09)
 - Single authoring model (structure, civil, envelope placeholders) exported to IFC4 each run.

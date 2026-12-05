@@ -16,6 +16,6 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio exercise in the 
 | D11 | Maintenance of roof and gutters | Maintenance | Single-storey roof with eaves gutters | I | Safe roof access system to design |
 | D12 | Pond: drowning risk, silt removal | Use / maintenance | 1 in 4 banks, shallow 0.4 m TWL depth | R | Fencing/signage; maintenance plan |
 | D13 | Contaminated or gassing ground (former gravel pit 0.3–0.5 km S) | Construction | Ground gas monitoring in the GI specification | I | GI results; protection measures if needed |
-| D14 | Buried services along the A605 | Construction | — | I | Utilities survey before works (not done) |
+| D14 | Buried services along the A605 | Construction | – | I | Utilities survey before works (not done) |
 
 Status: preliminary; to be reviewed by a principal designer on a real appointment.

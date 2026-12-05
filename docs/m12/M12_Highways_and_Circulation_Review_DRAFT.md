@@ -11,7 +11,7 @@ Inputs:
 |---|---|---|---|
 | Single access from the A605 opposite the yard (L1), about 50 m road into the apron, 10 m wide, 1 in 25 | Modelled (CV-ACCESS2) | T16, T19 | Junction form (priority/ghost island), visibility splays and the stopping sight distance are not designed. **Junction capacity is not claimed**: AADF 21 839 is a link flow, and turning flows are unmeasured (T16) |
 | Road level 22.2–22.6 m AOD vs design flood 22.0 | Recorded | T16, T04 | Safe access in the FRA [CHECK] |
-| Road/apron inner corner (x 80, y 72) | **Resolved:** 8 m kerb radius / taper (about 3.3 m clearance), CV-ACCESS-NE-TAPER | M11-T17c | — |
+| Road/apron inner corner (x 80, y 72) | **Resolved:** 8 m kerb radius / taper (about 3.3 m clearance), CV-ACCESS-NE-TAPER | M11-T17c | – |
 
 ## 2. HGV circulation and docking (Vehicle Tracking, FTA 2016 articulated vehicle)
 

@@ -1,5 +1,5 @@
 # M13 calculation-to-model consistency matrix (DRAFT)
-Generated 2026-11-30 00:22 by 15_QA_QC_and_Inspection/M13_model_qa.py. Model values read from lib/dc/config.py (the master script builds the model from it) and the latest IFC.
+Generated 2026-11-30 00:22 by 15_QA_QC_and_Inspection/M13_model_qa.py. Model values read from lib/dc/config.py and the latest IFC.
 
 | Component | Calc | Calculation value | Model value | Status | Note |
 |---|---|---|---|---|---|

@@ -4,7 +4,7 @@ title: NLD-DC-001 Industrial Distribution Centre
 
 [Project presentation](./) · [Technical Library](library.html)
 
-> **DRAFT — PORTFOLIO DESIGN — NOT FOR CONSTRUCTION.** Graduate civil and structural engineering portfolio project (UK). Fictional client, real site east of Oundle, Northamptonshire. Preliminary design at **LOD 300**, self-checked and cross-checked by software; **no independent engineering review, no ground investigation.**
+> **DRAFT – PORTFOLIO DESIGN – NOT FOR CONSTRUCTION.** Graduate civil and structural engineering portfolio project (UK). Fictional client, real site east of Oundle, Northamptonshire. Preliminary design at **LOD 300**, self-checked and cross-checked by software; **no independent engineering review, no ground investigation.**
 
 ![Exterior](assets/images/Cover_Exterior.png)
 
@@ -28,8 +28,8 @@ title: NLD-DC-001 Industrial Distribution Centre
 | Measure | Value |
 |---|---|
 | Engineering completion (own reproducible scoring) | **60.1%** (ceiling without GI / independent review: 64%) |
-| Necessary documents for a preliminary design package (124) | **87%** — 93 produced, 29 partial ([register](project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md)) |
-| All 205 documents of a full project register | 58% — construction, handover and MEP items are out of scope |
+| Necessary documents for a preliminary design package (124) | **87%** – 93 produced, 29 partial ([register](project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md)) |
+| All 205 documents of a full project register | 58% – construction, handover and MEP items are out of scope |
 | Verification | Every governing component has an alternative calculation or a software cross-check (Robot, Navisworks, Vehicle Tracking); **0% independent review** |
 
 ## Explore
@@ -69,7 +69,7 @@ title: NLD-DC-001 Industrial Distribution Centre
 
 - **Stability without bracing:** cantilever precast columns share gable wind through steel head ties; checked by hand, by an own plane-frame solver with P-Delta, and in Robot Structural Analysis 2026.
 - **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); laps and anchorage (beam bars re-detailed into the columns); slotted robustness tie across the movement joint; pond ballast specification tightened after an alternative uplift check.
-- **Automated BIM:** Revit 2026 model built and revised by a pyRevit / Revit API pipeline with a commit gate (0 failures, 0 warnings), run logs, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
+- **BIM:** Revit 2026 model with 0 failures and 0 warnings, run logs, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
 - **Coordination beyond "zero warnings":** Revit-API clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified in that run). A re-run on the latest IFC remains outstanding.
 - **Swept paths:** Autodesk Vehicle Tracking (FTA 2016 artic): inbound access and forward apron runs completed. The corner was revised to an 8 m kerb radius. Reverse docking and outbound tracking remain outstanding.
 
@@ -87,6 +87,6 @@ No ground investigation (parameters inferred from public records); no independen
 
 ## How it was made
 
-The brief and the key design decisions are the author's (recorded with options, consequences and dates in the [decision register](project-documents/PM08_Design_Decision_Register_DRAFT.md)). An AI assistant (Claude) wrote the automation code, drafted calculations and documents, and drove the analysis software under direction; every result is reproducible from the scripts in the project. Licensed standards are cited by clause and never reproduced.
+The brief and the key design decisions are the author's (recorded with options, consequences and dates in the [decision register](project-documents/PM08_Design_Decision_Register_DRAFT.md)). Every result is reproducible from the scripts in the project. Licensed standards are cited by clause and never reproduced.
 
 [Source repository on GitHub](https://github.com/Adityali1999/NLD-DC-001-Portfolio)

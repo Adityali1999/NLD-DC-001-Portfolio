@@ -10,7 +10,7 @@ Mechanisms that could produce it despite the low river level at the site reach (
 |---|---|---|---|---|
 | Pocket footing formation | 23.45 | 0.45 m above | **0.05 m below** | Excavations reach water: sump pumping in gravel; formation protection (blinding the same day) |
 | Dock wall base / key | 23.40 / 22.90 | key 0.10 m below | base 0.10, key 0.60 m below | Sliding C2 0.55 → **0.62 (OK)**; water behind the wall needs a drainage layer and weep outlets (HC13) |
-| Bearing (all pads) | — | 0.54 | **0.59 (OK)** | — |
+| Bearing (all pads) | – | 0.54 | **0.59 (OK)** | – |
 | Pond base (option C) | 23.00 | at base | **0.5 m above base** | Unlined: all storage lost (917 m³, 127%). Lined: liner uplift **fails** without ballast |
 | Access road formation near the A605 | 21.6–22.7 | below | below | Subgrade drainage (already noted in T06 Part 2) |
 

@@ -10,7 +10,7 @@ Note: the first run gave fixed-end results (136 kNm = wL²/24) because the suppo
 | U3 sagging moment (27.0 kN/m) | 408.4 kNm | 408 kNm | +0.1% | OK |
 | U3 end shear | 148.5 kN | 149 kN | −0.3% | OK |
 | U4 reversal moment (−4.7 kN/m) | −71.1 kNm | −71 kNm | +0.1% | OK |
-| G elastic mid-span deflection, gross section, E 35 GPa | 2.0 mm (L/5 400) | span/depth check | — | Gross uncracked only; HC01 relies on span/depth (cracking and creep would increase it) |
+| G elastic mid-span deflection, gross section, E 35 GPa | 2.0 mm (L/5 400) | span/depth check | – | Gross uncracked only; HC01 relies on span/depth (cracking and creep would increase it) |
 
 Expected agreement: same statically determinate model, so the check confirms arithmetic and loading only.
 
