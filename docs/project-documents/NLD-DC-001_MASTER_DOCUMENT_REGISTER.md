@@ -1,5 +1,5 @@
 # NLD-DC-001 Master document register (FD07, DRAFT)
-Generated 2026-12-02 04:37 by `01_Project_Management/make_project_documents.py`. Each of the 205 items of the proposed requirements register is checked against an evidence file in the project; a 'Produced' status whose file is missing is automatically downgraded. **Portfolio project, LOD 300, not for construction, no independent review.** Shortlist (S) = the documents a preliminary-design portfolio package needs; construction, handover and MEP items are recorded but not planned.
+Generated 2026-12-02 04:37 by `01_Project_Management/make_project_documents.py`. Each of the 205 items of the proposed requirements register is checked against an evidence file in the project; a 'Produced' status whose file is missing is downgraded. **Portfolio project, LOD 300, not for construction, no independent review.** Shortlist (S) = the documents a preliminary-design portfolio package needs; construction, handover and MEP items are recorded but not planned.
 
 ## Summary
 

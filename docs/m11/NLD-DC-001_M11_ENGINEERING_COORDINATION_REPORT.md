@@ -177,7 +177,7 @@ Full table: `01_Project_Management/M11_scoring_results.md` (script `M11_scoring.
 Alternative verification routes investigated:
 - civil: independent stage-storage (reproduces T21), D8 flow paths;
 - drainage: blocked-outlet and half-drain checks;
-- drawings: automated consistency, since the VT base DXF and the clash phase are generated from the same `config.py` as the model.
+- drawings: consistent by construction, since the VT base DXF and the clash phase are generated from the same `config.py` as the model.
 
 These raise V without independent assurance; they are self-checks.
 
