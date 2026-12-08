@@ -3,25 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} · {% endif %}NLD-DC-001 · Aditya Lingawar</title>
-<meta name="description" content="{{ site.description }}">
-<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v=4">
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}NLD-DC-001 | Aditya Lingawar</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta name="author" content="Aditya Lingawar">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aditya Lingawar">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="{% if page.title %}{{ page.title | escape }} | {% endif %}NLD-DC-001 | Aditya Lingawar">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="https://adityalingawar.com/NLD-DC-001-Portfolio/assets/images/renders/Image8.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111418">
+<link rel="icon" href="{{ '/' | relative_url }}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/' | relative_url }}assets/css/site.css?v=13">
 </head>
-<body class="doc">
-<header class="nav scrolled">
-  <a class="brand" href="{{ '/' | relative_url }}"><span class="mono">DC</span> NLD-DC-001</a>
-  <nav>
-    <a href="{{ '/' | relative_url }}#overview">Overview</a>
-    <a href="{{ '/project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.html' | relative_url }}">Documents</a>
-    <a href="{{ '/CALCULATION_PACKAGE_INDEX.html' | relative_url }}">Calculations</a>
-    <a href="{{ '/drawings/NLD-DC-001_PF_Drawings_P01.pdf' | relative_url }}">Drawings</a>
-    <a class="btn-small" href="https://adityalingawar.com/">Aditya Lingawar</a>
-  </nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="https://adityalingawar.com/"><b>Aditya Lingawar</b><span>Graduate Civil Engineer · GMICE</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Main"><a href="https://adityalingawar.com/#projects">Projects</a><a href="https://adityalingawar.com/#about">About</a><a href="https://adityalingawar.com/#experience">Experience</a><a href="https://adityalingawar.com/#contact">Contact</a></nav>
+  </div>
 </header>
-<div class="draft-bar">DRAFT portfolio design · LOD 300 · not for construction · not independently verified</div>
-<main class="wrap doc-body">
+<div class="proj-bar"><div class="wrap">
+  <a class="proj-id" href="{{ '/' | relative_url }}">NLD-DC-001 <span>Industrial Distribution Centre</span></a>
+  <nav class="proj-nav" aria-label="Project"><a href="{{ '/' | relative_url }}#overview">Overview</a><a href="{{ '/' | relative_url }}#design">Design</a><a href="{{ '/' | relative_url }}#gallery">Gallery</a><a href="{{ '/' | relative_url }}#evidence">Evidence</a><a href="{{ '/' | relative_url }}#documents">Documents</a><a href="{{ '/' | relative_url }}library.html">Library</a></nav>
+</div></div>
+<main id="main">
+<div class="wrap">
+  <article class="doc md">
+    <p class="crumbs"><a href="{{ '/' | relative_url }}">NLD-DC-001</a> / <a href="{{ '/' | relative_url }}library.html">Library</a> / {{ page.title | escape }}</p>
 {{ content }}
+  </article>
+</div>
 </main>
-<footer class="foot">NLD-DC-001 by <a href="https://adityalingawar.com/">Aditya Lingawar</a>, Graduate Civil Engineer</footer>
+<div class="draft-line"><div class="wrap">Draft portfolio study · LOD 300 · self-checked only · not independently verified · not for construction</div></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <b>Aditya Lingawar BEng (Hons) GMICE</b>
+        <p>Graduate Civil Engineer, United Kingdom.<br>Personal professional portfolio of academic and independent design studies.<br>Design studies only – not engineering advice and not for construction.</p>
+      </div>
+      <div>
+        <b>Portfolio</b>
+        <ul><li><a href="https://adityalingawar.com/#projects">Projects</a></li><li><a href="https://adityalingawar.com/#about">About</a></li><li><a href="https://adityalingawar.com/#experience">Experience</a></li><li><a href="https://adityalingawar.com/#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <b>Contact</b>
+        <ul><li><a href="mailto:adityalingawar26@gmail.com">adityalingawar26@gmail.com</a></li><li>United Kingdom</li></ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Aditya Lingawar. All rights reserved. Third-party maps, imagery and data are credited where shown.</span>
+      <nav class="legal-links" aria-label="Legal"><a href="https://adityalingawar.com/terms.html">Terms of use</a><a href="https://adityalingawar.com/privacy.html">Privacy notice</a><a href="https://adityalingawar.com/cookies.html">Cookie policy</a><a href="https://adityalingawar.com/accessibility.html">Accessibility statement</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="{{ '/' | relative_url }}assets/js/site.js?v=13"></script>
 </body>
 </html>
