@@ -6,7 +6,7 @@
 | Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Generated 2026-12-02 04:37 by make project documents: every [ASSUMED], [TBC] and [CHECK] tag in the project documents, with its context. Also covers PM05 (engineering inputs): each assumption names the input it stands in for. Consolidated earlier register: M10 F Verification and Assumptions Register.
+Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and [CHECK] tag in the project documents, with its context. Also covers PM05 (engineering inputs): each assumption names the input it stands in for. Consolidated earlier register: M10 F Verification and Assumptions Register.
 
 | # | File | Statement (up to the tag) | Continues |
 |---|---|---|---|
@@ -244,20 +244,24 @@ Generated 2026-12-02 04:37 by make project documents: every [ASSUMED], [TBC] and
 | 232 | `T21_Surface_Water_Drainage_DRAFT.md` | 1 300 m³ of extra cut: the surplus rises from about 1 100 to about 2 400 m³ (in place); used in landscape bunds round the pond and the site edges on Flood Zone 1 ground [TBC] | / |
 | 233 | `T21_Surface_Water_Drainage_DRAFT.md` | Modified Rational Method, Cv 0.95, Colebrook-White ks 0.6 mm; intensities 1-in-2 60 mm/h, 1-in-30 130 mm/h [ASSUMED placeholders] | . Pipes sized to carry the 1-in-30 flow within full-bore cap |
 | 234 | `T21_Surface_Water_Drainage_DRAFT.md` | gravity); lowering the pond (base below the design flood level, outfall locked in river floods). Slot-drain hydraulic capacity and load class to the supplier's tables [TBC] | . |
-| 235 | `QA01_Project_Quality_Plan_DRAFT.md` | / Assumptions / Marked [ASSUMED] | / [TBC] / [CHECK] in every document / PM07 assumptions regi |
-| 236 | `QA01_Project_Quality_Plan_DRAFT.md` | / Assumptions / Marked [ASSUMED] / [TBC] | / [CHECK] in every document / PM07 assumptions register / |
-| 237 | `QA01_Project_Quality_Plan_DRAFT.md` | / Assumptions / Marked [ASSUMED] / [TBC] / [CHECK] | in every document / PM07 assumptions register / |
-| 238 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Detection and alarm / Para 1.7 refers to BS 5839-1 Table A1 (not held) / [ASSUMED] | Category M throughout, with automatic detection L3 in the |
-| 239 | `T14_Outline_Fire_Strategy_DRAFT.md` | ties at the joint, 30 min; option B: grid 4 and 7 columns, 60 min). Precast 600 x 600 C40/50 columns with 40 mm cover exceed the EN 1992-1-2 tabulated minima for R60 [CHECK EN 1992-1-2] | . Steel ties at a compartment wall: protect or detail the wa |
-| 240 | `T14_Outline_Fire_Strategy_DRAFT.md` | 40 mm cover exceed the EN 1992-1-2 tabulated minima for R60 [CHECK EN 1992-1-2]. Steel ties at a compartment wall: protect or detail the wall to stand independently [TBC] | / |
-| 241 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Office frame and first floor / Table B2 office, unsprinklered, top floor up to 5 m: 30 min / RC frame and slab (DBR §7): far above the R30 tabulated minima [CHECK EN 1992-1-2] | / |
-| 242 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Reach-truck battery charging / Good practice: enclose in fire-resisting construction [ASSUMED 30 min, insurer] | / Enclosure in the dock office zone [TBC] / |
-| 243 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Reach-truck battery charging / Good practice: enclose in fire-resisting construction [ASSUMED 30 min, insurer] / Enclosure in the dock office zone [TBC] | / |
-| 244 | `T14_Outline_Fire_Strategy_DRAFT.md` | occupier, so no notional boundary is needed (13.5c). Recommended anyway: the warehouse south wall facing the office (x 0 to 25) built as a fire-resisting wall, 30 min [ASSUMED good practice] | / |
-| 245 | `T14_Outline_Fire_Strategy_DRAFT.md` | kerbs, gateways 3.1 m, clearance 3.7 m, 12.5 t / Access road 10 m (incl. verges), HGV pavement (T20), canopy soffit 6.0 m: OK. Gatehouse barrier: opening ≥ 3.1 m [CHECK at T18] | / |
-| 246 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Para 16.8: compartment > 280 m² and > 100 m from an existing hydrant: provide hydrants within 90 m of an entrance and ≤ 90 m apart / Existing hydrants unknown (A605) [CHECK water company] | . Provide 2 private hydrants: one at the apron east entr |
-| 247 | `T14_Outline_Fire_Strategy_DRAFT.md` | / T21 / Sprinkler test water and fire-fighting run-off containment (yard interceptor, pond) [TBC] | / |
-| 248 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Sprinkler pump house and tank / Inlet accessible to a pump appliance (18 m, by analogy with fire main inlets) [ASSUMED] | / Pump house x 88 to 94, y 30 to 36 (east of the warehouse) |
-| 249 | `T14_Outline_Fire_Strategy_DRAFT.md` | free-edge stress ratio 1.08 (fails), 0.81 at doweled joints. 175 mm: 0.84 / 0.63. 200 mm: 0.68 / 0.51. Permeable blocks under 12.5 t: Interpave guidance not held [CHECK] | / |
+| 235 | `T22_drainage_design_results.md` | s on T21 (strategy, pond option C) and M11-P1 (pond liner and ballast). Rainfall 1-in-30 130 mm/h and 1-in-2 60 mm/h, Cv 0.95, Colebrook-White ks 0.6 mm: [ASSUMED placeholders; FEH22 and a network model with pond tailwater needed] | . |
+| 236 | `T22_drainage_design_results.md` | Proposed verge levels (-0.30 m beside the building, -0.90 m at R4) and the interceptor position are [ASSUMED] | : the proposed grading is not surfaced (M11). |
+| 237 | `T22_drainage_design_results.md` | - Interceptor body base about 21.70 m AOD, below upper groundwater 23.50 m AOD: flotation to be checked with the supplier (anchor slab or ballast surround) [CHECK] | |
+| 238 | `T22_drainage_design_results.md` | test), watertight precast chambers with sealed joints, channel and outlet box with a sealed base, and a flotation check of every chamber and the interceptor at GW 23.50 [CHECK] | ; groundwater monitoring in the GI (O01) may lower this |
+| 239 | `QA01_Project_Quality_Plan_DRAFT.md` | / Assumptions / Marked [ASSUMED] | / [TBC] / [CHECK] in every document / PM07 assumptions regi |
+| 240 | `QA01_Project_Quality_Plan_DRAFT.md` | / Assumptions / Marked [ASSUMED] / [TBC] | / [CHECK] in every document / PM07 assumptions register / |
+| 241 | `QA01_Project_Quality_Plan_DRAFT.md` | / Assumptions / Marked [ASSUMED] / [TBC] / [CHECK] | in every document / PM07 assumptions register / |
+| 242 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Detection and alarm / Para 1.7 refers to BS 5839-1 Table A1 (not held) / [ASSUMED] | Category M throughout, with automatic detection L3 in the |
+| 243 | `T14_Outline_Fire_Strategy_DRAFT.md` | ties at the joint, 30 min; option B: grid 4 and 7 columns, 60 min). Precast 600 x 600 C40/50 columns with 40 mm cover exceed the EN 1992-1-2 tabulated minima for R60 [CHECK EN 1992-1-2] | . Steel ties at a compartment wall: protect or detail the wa |
+| 244 | `T14_Outline_Fire_Strategy_DRAFT.md` | 40 mm cover exceed the EN 1992-1-2 tabulated minima for R60 [CHECK EN 1992-1-2]. Steel ties at a compartment wall: protect or detail the wall to stand independently [TBC] | / |
+| 245 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Office frame and first floor / Table B2 office, unsprinklered, top floor up to 5 m: 30 min / RC frame and slab (DBR §7): far above the R30 tabulated minima [CHECK EN 1992-1-2] | / |
+| 246 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Reach-truck battery charging / Good practice: enclose in fire-resisting construction [ASSUMED 30 min, insurer] | / Enclosure in the dock office zone [TBC] / |
+| 247 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Reach-truck battery charging / Good practice: enclose in fire-resisting construction [ASSUMED 30 min, insurer] / Enclosure in the dock office zone [TBC] | / |
+| 248 | `T14_Outline_Fire_Strategy_DRAFT.md` | occupier, so no notional boundary is needed (13.5c). Recommended anyway: the warehouse south wall facing the office (x 0 to 25) built as a fire-resisting wall, 30 min [ASSUMED good practice] | / |
+| 249 | `T14_Outline_Fire_Strategy_DRAFT.md` | kerbs, gateways 3.1 m, clearance 3.7 m, 12.5 t / Access road 10 m (incl. verges), HGV pavement (T20), canopy soffit 6.0 m: OK. Gatehouse barrier: opening ≥ 3.1 m [CHECK at T18] | / |
+| 250 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Para 16.8: compartment > 280 m² and > 100 m from an existing hydrant: provide hydrants within 90 m of an entrance and ≤ 90 m apart / Existing hydrants unknown (A605) [CHECK water company] | . Provide 2 private hydrants: one at the apron east entr |
+| 251 | `T14_Outline_Fire_Strategy_DRAFT.md` | / T21 / Sprinkler test water and fire-fighting run-off containment (yard interceptor, pond) [TBC] | / |
+| 252 | `T14_Outline_Fire_Strategy_DRAFT.md` | / Sprinkler pump house and tank / Inlet accessible to a pump appliance (18 m, by analogy with fire main inlets) [ASSUMED] | / Pump house x 88 to 94, y 30 to 36 (east of the warehouse) |
+| 253 | `T14_Outline_Fire_Strategy_DRAFT.md` | free-edge stress ratio 1.08 (fails), 0.81 at doweled joints. 175 mm: 0.84 / 0.63. 200 mm: 0.68 / 0.51. Permeable blocks under 12.5 t: Interpave guidance not held [CHECK] | / |
 
-Total tags: 249 in 51 files.
+Total tags: 253 in 52 files.

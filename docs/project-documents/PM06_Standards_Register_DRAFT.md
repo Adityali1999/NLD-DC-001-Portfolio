@@ -6,7 +6,7 @@
 | Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Generated 2026-12-02 04:37 by make project documents from the standards actually cited in the project documents. **Licensed texts are held privately for reading only; they are cited by clause and never reproduced or uploaded.** Where a document says a standard is not held, its use is marked [CHECK] there.
+Generated 2026-12-08 22:22 by make project documents from the standards actually cited in the project documents. **Licensed texts are held privately for reading only; they are cited by clause and never reproduced or uploaded.** Where a document says a standard is not held, its use is marked [CHECK] there.
 
 | Standard / guidance | Subject | Cited in (files) | Number of files |
 |---|---|---|---|
@@ -53,6 +53,7 @@ Generated 2026-12-02 04:37 by make project documents from the standards actually
 | BS EN 13369 | | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | 1 |
 | BS EN 13670 | | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | 1 |
 | BS EN 14509 | Sandwich panels | `M10_B2_Purlins_Rails_Panels_DRAFT.md` | 1 |
+| BS EN 1610 | | `T22_drainage_design_results.md` | 1 |
 | BS EN 17412-1 | | `Client_Requirements_Register.md` | 1 |
 | BS EN 1991-1-5 | Thermal actions | `HC15_Thermal_Movement_DRAFT.md` | 1 |
 | BS EN 1996 | Masonry (cited as not used) | `HC09_Gatehouse_DRAFT.md` | 1 |
@@ -66,4 +67,4 @@ Generated 2026-12-02 04:37 by make project documents from the standards actually
 | PD 6688-1-4 | UK background to EN 1991-1-4 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | 1 |
 | TR66 | External in-situ concrete paving | `T20_Pavement_Design_DRAFT.md` | 1 |
 
-Total distinct references: 55.
+Total distinct references: 56.
