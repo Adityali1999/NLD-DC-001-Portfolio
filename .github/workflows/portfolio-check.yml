@@ -17,5 +17,5 @@ jobs:
         with:
           source: ./docs
           destination: ./_site
-      - run: node --check _site/assets/editorial.js
+      - run: node --check _site/assets/js/site.js
       - run: python3 scripts/check_portfolio.py _site
