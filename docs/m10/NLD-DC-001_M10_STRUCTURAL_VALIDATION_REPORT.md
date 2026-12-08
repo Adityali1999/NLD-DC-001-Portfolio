@@ -36,27 +36,13 @@ Responds to: "Independent review response and M10 execution directive" (review o
 ## 3. Calculation and model changes
 Calculations: new M10 notes and scripts as §1; DBR rows (groundwater adverse, detailing requirements); calculation index row. **Model: no change in M10** (last checkpoint unchanged). Model fixes proposed for M11: cut the footing top mat at pockets.
 
-## 4. Progress scores (reproducible)
-Method unchanged: workstream = 0.20 M + 0.55 C + 0.25 V; if M is n/a, (0.55 C + 0.25 V)/0.80; if C is n/a, (0.20 M + 0.25 V)/0.45. Engineering = mean of workstreams 1–20. Script: M10 scoring; full table: M10 scoring results.
-
-| Measure | Rev 9 | M10 | Projected ceiling (all remaining A/B tasks, no GI, no IR) |
-|---|---|---|---|
-| Engineering completion (historical formula) | 52.5% | **54.2%** | 60.5% |
-| Preliminary engineering completion (M + C only, renormalised) | – | 71.1% | – |
-| Computational and self verification (mean V) | – | 10.0% | – |
-| Site-specific evidence (key parameters measured at the site) | – | 20% (2 of 10: LiDAR levels, flood zone) | 20% without GI |
-| Independent professional assurance | 0% | **0%** | 0% |
-
-Workstreams changed in M10 (M/C/V → score): 2 Primary framework 88/84/35 → 72.5; 3 Secondary 60/75/0 → 53.3; 5 Loading 30/80/40 → 60.0; 6 RC 84/86/10 → 66.6; 7 Foundations 85/90/5 → 67.8; 8 Connections 60/76/0 → 53.8; 11 Roofing 70/40/0 → 36.0; 12 Office 88/75/25 → 65.1; 18 Calcs n/a/97/20 → 72.9; 20 BIM QA 95/58/30 → 58.4. No historical score was changed.
-**Verification ceiling justification:** V is graded 0 (none), about 20 (self-check by a second method), 30 to 45 (cross-check of governing members in commercial software), 60+ only with independent professional review, 100 independently verified and approved. Without IR, analysed structural workstreams can reach 35 to 45; civil, drainage, fire and drawings only about 0 to 10 (no software cross-check available). The resulting average is about 30, hence the 82.5% bound (M = C = 100, V = 30) and the 60.5% workstream-level projection.
-
-## 5. Remaining limitations
+## 4. Remaining limitations
 No GI; no independent review; FEH, TR34, EN 1993-1-3/1-8, EN 1992-4, CIRIA C665 not held; supplier designs outstanding; Vehicle Tracking outstanding (you); pond decision pending (23.5 adverse case); exceedance routes undefined; pocket top-mat conflict in the model; forklift impact and canopy uplift LTB unchecked; `config.SITE_LAT/LON` is the old site point (Revit sun only).
 
-## 6. Latest verified checkpoint
+## 5. Latest verified checkpoint
 model issue 29/11/2026: issued, 0 failed, Revit warnings 0 / 0; model saved 2026-11-29 03:35 (10.9 MB); IFC `issued IFC model`. Unchanged in M10.
 
-## 7. Outstanding tasks for M11 (proposal, not started)
+## 6. Outstanding tasks for M11 (proposal, not started)
 
 | Task | Class | Est. |
 |---|---|---|

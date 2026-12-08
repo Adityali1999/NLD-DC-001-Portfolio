@@ -13,7 +13,7 @@ These items **cannot** be closed inside the project with existing software, free
 |---|---|---|---|---|---|
 | X1 | Ground investigation (boreholes, SPT, lab, gas, sulfate) | No site data; nearest public log 105 m away | GI contractor to M11 Preliminary GI Specification | Two-layer inferred model A; adverse scenarios (GW 23.5, settlement to 53.4 mm) | Foundations, pond, docks, concrete class, pavements |
 | X2 | Winter groundwater monitoring | Needs a season of standpipe readings | GI standpipes, October–April | 23.5 m AOD adverse retained; pond ballast B designed for it | Pond, dock key, formations, dewatering |
-| X3 | Independent professional review (chartered engineer) | No independent engineer has reviewed the work | Engage a checker (Category 1 / 2 check) | Self-checks, alternative calculations, Robot / Navisworks / Vehicle Tracking cross-checks (M13 register) | All design; independent assurance score 0% |
+| X3 | Independent professional review (chartered engineer) | No independent engineer has reviewed the work | Engage a checker (Category 1 / 2 check) | Self-checks, alternative calculations, Robot / Navisworks / Vehicle Tracking cross-checks (M13 register) | All design; no independent review yet |
 | X4 | FEH22 rainfall depths | Licensed data (FEH Web Service) | Purchase/licence (not permitted under the no-purchase rule) | Placeholder depth–duration values, flagged | Pond volume, network |
 | X5 | LLFA / EA consents (discharge rate, outfall, main river permit) | Regulators | Pre-application | 5 l/s assumed; flap valve | Drainage strategy |
 | X6 | Junction capacity and turning counts at the A605 | Unmeasured turning flows; TRICS is licensed | Traffic survey + TRICS licence | AADF link flows only; capacity not claimed | Highways |

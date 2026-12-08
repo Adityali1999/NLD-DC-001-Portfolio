@@ -22,7 +22,6 @@ Portfolio project, fictional client, real site east of Oundle. **DRAFT - NOT FOR
 | P3 drainage | Pond stage-storage reproduces 760 m³; 1%+40% peak 23.39 (0.31 m freeboard); blocked outlet 24 h 23.59 (no overtopping); half-drain 17.7 h; free outfall in the design river flood; exceedance paths traced | Rainfall depths still assumed (FEH22 needed) |
 | P3 drawings / VT | Sketch drawing M11-C01; Vehicle Tracking: 2 forward swept paths run (access OK; corner T17c-1 found and resolved) | Reverse docking at D8 and outbound not verified |
 | P4 coordination | Fresh IFC; in-model clash checks: 0 unclassified pairs; **1 genuine clash (pits 4/5 vs F5) resolved by option A** (decision Aditya, model update); 1 documented limitation (pads at FFL) | Navisworks run (5.1): 2 538 clashes, 0 unclassified; 2 placeholder errors fixed; C2/C3 design notes; F5 step not modelled (L1) |
-| P5 scoring | **Engineering 54.2% → 57.9%** (ceiling 62.4%); verification 17.1%; site evidence 20%; independent assurance 0% | – |
 
 ## 2. Model runs (evidence)
 
@@ -153,43 +152,7 @@ Clashes are classified with M11 navis classify. It uses a Revit element-id → D
 
 **What Navisworks found that the in-model check had missed:** C2, C3, the rail and apron errors, and 103 near-contacts between bars of different hosts (the API check covered only pocket footings).
 
-## 7. P5 scoring (method unchanged: 0.20 M + 0.55 C + 0.25 V; renormalised for n/a; engineering = mean of workstreams 1–20)
-Full table: M11 scoring results (script M11 scoring).
-
-| # | Workstream | M10 % | M11 % | Change evidence |
-|---|---|---|---|---|
-| 2 | Primary framework | 72.6 | 74.4 | forklift, canopy LTB |
-| 5 | Loading and analysis | 60.0 | 63.6 | accidental action, plate model |
-| 6 | RC design | 66.6 | 72.2 | plate models A + B vs HC04, trimming |
-| 7 | Foundations | 67.8 | 68.3 | sliding under impact |
-| 8 | Connections and reinforcement | 53.8 | 59.5 | pocket rebar corrected, 0 clashes |
-| 10 | Docks and retaining walls | 57.2 | 59.6 | pit/F5 clash resolved (option A) |
-| 14 | Roads, parking, HGV | 42.2 | 46.5 | Vehicle Tracking swept paths (2 runs), corner T17c-1 |
-| 12 | Office and gatehouse | 65.1 | 70.0 | plate models A + B |
-| 15 | Terrain and earthworks | 38.1 | 48.7 | LiDAR mesh in model, exceedance |
-| 16 | Drainage and SuDS | 38.0 | 48.2 | uplift mitigation, freeboard, half-drain |
-| 18 | Calculations | 72.9 | 76.1 | M11 calcs |
-| 19 | Drawings | 33.3 | 37.0 | M11-C01 sketch |
-| 20 | BIM coordination | 58.4 | 76.2 In-model + Navisworks clash runs, georef, IfcMapConversion |
-| | Other 7 workstreams | unchanged | unchanged | |
-
-| Measure | M10 | M11 |
-|---|---|---|
-| **Engineering completion (mean 1–20)** | 54.2% | **57.9%** |
-| Projected ceiling (all A/B tasks, no GI, no review) | 60.5% | 62.4% |
-| Preliminary completion (M + C only) | – | 73.6% |
-| Computational and self verification (mean V) | – | 17.1% |
-| Site-specific evidence | 2/10 | 2/10 (20%) |
-| Independent professional assurance | 0% | 0% |
-
-Alternative verification routes investigated:
-- civil: independent stage-storage (reproduces T21), D8 flow paths;
-- drainage: blocked-outlet and half-drain checks;
-- drawings: consistent by construction, since the VT base DXF and the clash check are generated from the same config as the model.
-
-These raise V without independent assurance; they are self-checks.
-
-## 8. Decisions for Aditya
+## 7. Decisions for Aditya
 
 | # | Decision | Options | Recommended |
 |---|---|---|---|
@@ -197,7 +160,7 @@ These raise V without independent assurance; they are self-checks.
 | D2 | Pits 4/5 vs F5 (M11-C1) | A step F5 / B move docks / C narrow F5 | **A: decided 29/11/2026 and done** |
 | D3 | Forklift class and guards | FL3 no guards (sliding 0.81 needs full passive) / guards on aisle columns | **Guards on aisle columns** |
 
-## 9. Remaining gaps (truthful)
+## 8. Remaining gaps (truthful)
 - No GI, FEH rainfall, operator forklift data, or independent review.
 - F5 step not modelled (Revit footing family has no recess); pad tops at FFL (L1) stay a documented limitation.
 - Vehicle Tracking: reverse docking, outbound and fire-appliance runs not done; Proposed-grading surface and a Civil 3D drainage network model not done.

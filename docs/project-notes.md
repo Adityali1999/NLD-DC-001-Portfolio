@@ -34,7 +34,6 @@ title: NLD-DC-001 Industrial Distribution Centre
 
 | Measure | Value |
 |---|---|
-| Engineering completion (own reproducible scoring) | **60.1%** (ceiling without GI / independent review: 64%) |
 | Necessary documents for a preliminary design package (124) | **87%** – 93 produced, 29 partial ([register](project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md)) |
 | All 205 documents of a full project register | 58% – construction, handover and MEP items are out of scope |
 | Verification | Every governing component has an alternative calculation or a software cross-check (Robot, Navisworks, Vehicle Tracking); **0% independent review** |

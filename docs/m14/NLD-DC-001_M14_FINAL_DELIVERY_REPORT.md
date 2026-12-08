@@ -24,8 +24,7 @@
 | 11 | Drawing register (PF-01..06 + 9 sketches + BBS) | NLD-DC-001 DRAWING REGISTER |
 | 13 | Final calculation index (57 notes, generated) | `NLD-DC-001_FINAL_CALCULATION_INDEX.md` |
 | 15 | Interview pack: 73 questions + 10 tough questions | the project records |
-| 12 | Visual learning package: 30 modules with project-specific diagrams | the project records, `NLD-DC-001_VISUAL_LEARNING_INDEX.md` (status in §13) |
-| 14 | Public portfolio update branch | §15 |
+| 12 | Visual learning package: 30 modules with project-specific diagrams | Visual learning index |
 
 ## 2. Partially completed
 - **Navisworks clash work:** done in M11, but its classified results are not yet re-run on the latest IFC. In-model clash checks run on every model update (0 genuine / 0 unclassified at model update).
@@ -105,29 +104,14 @@ See the M13 report. Software cross-checks:
 - Navisworks (2 538 clashes, 0 unclassified);
 - Vehicle Tracking (forward runs).
 
-## 10. Final scoring table
-M14 scoring results.
-
-| Measure | Value |
-|---|---|
-| Engineering | 59.6% |
-| Model (mean M) | 68.7% |
-| Calculations (mean C) | 75.8% |
-| Verification (mean V) | 20.1% |
-| Drawings | 79% |
-| Site evidence | 20% |
-| Independent assurance | 0% |
-| Interview | 100% of target |
-| Portfolio publication readiness | update branch prepared (§15); main changes only on merge |
-
-## 11. Deliverable inventory
+## 10. Deliverable inventory
 - **Index:** `MASTER_DELIVERABLE_INDEX.md` (generated from the repository).
 - **Learning package:** 30 module folders; READMEs completed by the end of the block (see `NLD-DC-001_VISUAL_LEARNING_INDEX.md` for per-module status).
 
-## 12. Remaining external requirements
+## 11. Remaining external requirements
 NLD-DC-001 EXTERNAL REQUIREMENTS REGISTER (X1–X15).
 
-## 13. Recommended next actions
+## 12. Recommended next actions
 2. **Decide on the footing level correction (X14).** The options are:
  - **A:** leave it as a documented limitation;
  - **B:** a model revision to lower the pads 350 mm, with rebar/pocket/stub rebuild.
@@ -145,6 +129,5 @@ Work completed after the main report.
 | Verification register | 0 self-check-only rows (was 3); all rows have an alternative calculation or a software cross-check; still 0 independent | M13 register |
 | D1w pedestrian routes | Drivers' walkway apron → gatehouse (CV-WALK-DRV1/2); 2 m footway A605 → car park on the side away from HGVs (CV-FOOT-ACC/RD). model issue 30/11/2026 issued, 4 created, 0 failed, 0/0 warnings, no clash pairs for review; 4 LD 150 slabs in IFC 002041; saved 00:21:51 | run log, clash report |
 | Consistency matrix | 22 rows: 18 match, 3 documented mismatch, 1 partial | M13 matrix |
-| Scores | Engineering **60.1%** (was 59.6%), ceiling 64.0%, preliminary 75.1%, mean M 69.3%, mean C 76.1%, mean V 21.1%, independent 0% | M14 scoring results |
 
 Still open: X14 footing level (default kept: documented limitation, option A), reverse docking swept path (needs Aditya at Vehicle Tracking), Navisworks re-run on the latest IFC, and the external items X1–X15.

@@ -10,49 +10,7 @@ Audit 2026-11-28 18:10 (Europe/London). Read-only: the engineering model was not
 
 
 > **Update 03/12/2026:** two limitations below are now closed. The surface-water network is designed (T22: layout, inverts, cover, footing clearance, long sections; 0 failures, 3 short links protected) and modelled in Revit/IFC, and the 54 pocket footings now have real pocket voids cut in the model (rebar unchanged). Rainfall is still assumed (FEH22 needed) and there is still no independent review.
-## 1. Progress summary (Rev 6 → now)
-Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated + 0.25 Verified (renormalised where a term is n/a). Figures below are **plain means of the workstream table**. Note: the Rev 6 (47%) and Rev 7 (52%) headlines used a weighting that cannot be reproduced from those documents; their plain means were 44.8% and 50.9%. Like-for-like plain means are given.
-
-| Measure | Rev 6 | Now | Basis |
-|---|---|---|---|
-| Overall engineering design (workstreams 1–20) | 45% (headline 47%) | **52%** | Table §1a |
-| Structural engineering (2, 3, 4, 5, 6, 8, 9, 10, 12) | 53% | **58%** | |
-| Civil engineering (14, 15, 16) | 36% | **38%** | |
-| Geotechnical engineering (7) | 62% | **64%** | T05, T06, T13b |
-| Physical model (mean M) | 51% | **66%** | LOD 300 target |
-| Engineering verification (mean V) | 3% | **8%** | Self-checks + Robot cross-check; no independent review |
-| Engineering drawings (19) | 16% | **33%** | 6 PF sheets P01 |
-| Portfolio publication readiness | 63% | **about 90%** | §5 |
-| Interview readiness (22) | 50% | **62%** | 20 Q&As |
-
-### 1a. Workstream table (now)
-
-| # | Workstream | Rev 6 | Now | M | C | V | Change since Rev 7 (16:52) |
-|---|---|---|---|---|---|---|---|
-| 1 | Design basis | 65 | 68 | n/a | 96 | 5 | – |
-| 2 | Primary framework | 65 | 70 | 88 | 82 | 30 | SA02 complete |
-| 3 | Secondary framework | 39 | 45 | 60 | 60 | 0 | – |
-| 4 | Stability | 64 | 71 | 85 | 84 | 30 | SA02; HC18 joint tie |
-| 5 | Loading and analysis | 46 | 57 | 30 | 75 | 40 | SA02 |
-| 6 | RC design | 61 | 65 | 84 | 86 | 5 | HC17 laps/anchorage, D1p |
-| 7 | Foundations and geotechnics | 62 | 64 | 85 | 84 | 5 | T13b early-age cracking |
-| 8 | Connections and reinforcement | 39 | 49 | 60 | 68 | 0 | HC17, HC18, BBS |
-| 9 | Floor slab | 48 | 48 | 70 | 62 | 0 | – |
-| 10 | Docks and walls | 55 | 57 | 80 | 75 | 0 | – |
-| 11 | Roofing and cladding | 3 | 25 | 70 | 20 | 0 | – |
-| 12 | Office and gatehouse | 59 | 64 | 88 | 75 | 20 | SA02 Model B |
-| 13 | Operational layout | 40 | 42 | 60 | 55 | 0 | – |
-| 14 | Roads, parking, HGV | 36 | 40 | 65 | 50 | 0 | – |
-| 15 | Terrain and earthworks | 38 | 38 | 20 | 62 | 0 | – |
-| 16 | Drainage and SuDS | 33 | 37 | 25 | 58 | 0 | – |
-| 17 | Fire services | 26 | 38 | 40 | 55 | 0 | – |
-| 18 | Calculations | 60 | 70 | n/a | 95 | 15 | Index, HC17, HC18, T13b, SA02 |
-| 19 | Drawings and schedules | 16 | 33 | 75 | n/a | 0 | PF notes updated (18:01) |
-| 20 | BIM coordination / QA | 40 | 57 | 95 | 55 | 30 | BBS export, 0-warning runs |
-| 21 | Portfolio presentation | 41 | 58 | n/a | 85 | 0 | Case study not yet refreshed |
-| 22 | Interview readiness | 50 | 62 | n/a | 90 | 0 | Q6/Q20 updated |
-
-## 2. Execution results (final execution directive, Phases 1–7)
+## 1. Execution results (final execution directive, Phases 1–7)
 
 | Task | Status | Evidence | Remaining work | Est. time |
 |---|---|---|---|---|
@@ -64,10 +22,9 @@ Method (unchanged since Rev 2): workstream % = 0.20 Modelled + 0.55 Calculated +
 | 6a SA02 commercial cross-check | Completed | `Calcs/SA02_compare_results.md`: 61/64, 3 by rounding | – | – |
 | 6b Vehicle Tracking | Not done (user task) | T17b brief + base DXF | Run in Vehicle Tracking | 2–3 h (Aditya) |
 | 6c Calculation index, consistency | Completed | `Calcs/CALCULATION_PACKAGE_INDEX.md` | – | – |
-| 7 online repository delivery | **Blocked** | §7 | Create repo | 0.2 h |
 | Extra (after directive): T13b, HC17 + BBS, HC18 | Completed | Notes in the project records | – | – |
 
-## 3. Physical model audit (model issue 28/11/2026, issued, 0 failed, warnings 0 / 0; saved 18:02:21, 10.9 MB)
+## 2. Physical model audit (model issue 28/11/2026, issued, 0 failed, warnings 0 / 0; saved 18:02:21, 10.9 MB)
 
 | Element | Status |
 |---|---|
@@ -90,7 +47,7 @@ Screenshots (actual exports from model update, `audit_img/`):
 ![Foundations](audit_img/Foundations_and_reinforcement.png)
 ![Loading area](audit_img/Loading_dock_and_HGV_yard.png)
 
-## 4. Engineering and documentation audit
+## 3. Engineering and documentation audit
 
 | Item | Finding |
 |---|---|
