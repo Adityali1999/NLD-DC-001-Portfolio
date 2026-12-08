@@ -13,7 +13,7 @@ Written 2026-11-29 06:19, updated 11:21 (Europe/London: Navisworks run, M11-C1 o
 | P3 terrain / georeferencing | EA LiDAR 5 m DTM in the model (TR-EXIST mesh); lat/lon corrected; **BNG→WGS84 independent check within 1 m; IFC site placement at E 504 700 N 287 980, 25.30 m AOD** | Proposed grading not surfaced; vertical datum (ODN) named in the CRS description only |
 | P3 drainage | Pond stage-storage reproduces 760 m³; 1%+40% peak 23.39 (0.31 m freeboard); blocked outlet 24 h 23.59 (no overtopping); half-drain 17.7 h; free outfall in the design river flood; exceedance paths traced | Rainfall depths still assumed (FEH22 needed) |
 | P3 drawings / VT | Sketch drawing M11-C01; Vehicle Tracking: 2 forward swept paths run (access OK; corner T17c-1 found and resolved) | Reverse docking at D8 and outbound not verified |
-| P4 coordination | Fresh IFC; Revit-API clash checks: 0 unclassified pairs; **1 genuine clash (pits 4/5 vs F5) resolved by option A** (decision Aditya, run 080005); 1 documented limitation (pads at FFL) | Navisworks run (5.1): 2 538 clashes, 0 unclassified; 2 placeholder errors fixed; C2/C3 design notes; F5 step not modelled (L1) |
+| P4 coordination | Fresh IFC; in-model clash checks: 0 unclassified pairs; **1 genuine clash (pits 4/5 vs F5) resolved by option A** (decision Aditya, run 080005); 1 documented limitation (pads at FFL) | Navisworks run (5.1): 2 538 clashes, 0 unclassified; 2 placeholder errors fixed; C2/C3 design notes; F5 step not modelled (L1) |
 | P5 scoring | **Engineering 54.2% → 57.9%** (ceiling 62.4%); verification 17.1%; site evidence 20%; independent assurance 0% | – |
 
 ## 1. Model runs (evidence)
@@ -143,7 +143,7 @@ Clashes are classified with `19_Automation_Logs/navisworks_M11/M11_navis_classif
 - **C2:** pads under external pavements need their tops at ≤ −0.75 (below pavement plus sub-base), about 0.55 m lower than the internal pads. This adds column length below FFL; it is not modelled because of L1.
 - **C3:** fire-stopped penetration (intumescent collar or board) where XTJ2 crosses the REI 30 blockwork head [supplier TBC].
 
-**What Navisworks found that the Revit-API check had missed:** C2, C3, the rail and apron errors, and 103 near-contacts between bars of different hosts (the API check covered only pocket footings).
+**What Navisworks found that the in-model check had missed:** C2, C3, the rail and apron errors, and 103 near-contacts between bars of different hosts (the API check covered only pocket footings).
 
 ## 6. P5 scoring (method unchanged: 0.20 M + 0.55 C + 0.25 V; renormalised for n/a; engineering = mean of workstreams 1–20)
 Full table: `01_Project_Management/M11_scoring_results.md` (script `M11_scoring.py`).
@@ -162,7 +162,7 @@ Full table: `01_Project_Management/M11_scoring_results.md` (script `M11_scoring.
 | 16 | Drainage and SuDS | 38.0 | 48.2 | uplift mitigation, freeboard, half-drain |
 | 18 | Calculations | 72.9 | 76.1 | M11 calcs |
 | 19 | Drawings | 33.3 | 37.0 | M11-C01 sketch |
-| 20 | BIM coordination | 58.4 | 76.2 | Revit-API + Navisworks clash runs, georef, IfcMapConversion |
+| 20 | BIM coordination | 58.4 | 76.2 In-model + Navisworks clash runs, georef, IfcMapConversion |
 | | Other 7 workstreams | unchanged | unchanged | |
 
 | Measure | M10 | M11 |

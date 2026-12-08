@@ -19,7 +19,7 @@
 | 17 | Essential services (fire) | 40/55/0 | 38.2 | 40/55/0 | 38.2 | 45/58/0 | 40.9 |  |
 | 18 | Engineering calculations | n/a/97/20 | 72.9 | n/a/98/28 | 76.1 | n/a/99/35 | 79.0 | M11 calcs added |
 | 19 | Drawings and schedules | 75/n/a/0 | 33.3 | 77/n/a/5 | 37.0 | 88/n/a/10 | 44.7 | P3 levels/grading/drainage sketch M11-C01 |
-| 20 | BIM coordination and QA/QC | 95/58/30 | 58.4 | 97/76/60 | 76.2 | 98/80/60 | 78.6 | P4 Revit-API + Navisworks clash runs (2 538, 0 unclassified, 2 fixes); P3 BNG + IfcMapConversion |
+| 20 | BIM coordination and QA/QC | 95/58/30 | 58.4 | 97/76/60 | 76.2 | 98/80/60 | 78.6 | P4 in-model + Navisworks clash runs (2 538, 0 unclassified, 2 fixes); P3 BNG + IfcMapConversion |
 | 21 | Portfolio presentation | n/a/92/0 | 63.2 | n/a/92/0 | 63.2 | n/a/95/0 | 65.3 |  |
 | 22 | Interview readiness | n/a/90/0 | 61.9 | n/a/90/0 | 61.9 | n/a/95/0 | 65.3 |  |
 

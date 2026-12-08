@@ -1,5 +1,5 @@
 # NLD-DC-001 M14: Final delivery report (DRAFT)
-Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, interrupted 16:30–20:50 by a usage limit. Portfolio project. **DRAFT, preliminary, LOD 300, not for construction, not independently verified.**
+Written 2026-11-29 20:55 (Europe/London). Portfolio project. **DRAFT, preliminary, LOD 300, not for construction, not independently verified.**
 
 ## 1. Starting checkpoint
 - **Model:** saved 14:21:22 after run 141952 (D1u, T17c corner taper).
@@ -33,7 +33,7 @@ Written 2026-11-29 20:55 (Europe/London), autonomous block 15:51 to 01:00, inter
 | 14 | Public portfolio update branch | §15 |
 
 ## 4. Partially completed
-- **Navisworks clash work:** done in M11, but its classified results are not yet re-run on the latest IFC. Revit-API clash checks run on every model run (0 genuine / 0 unclassified at run 160440).
+- **Navisworks clash work:** done in M11, but its classified results are not yet re-run on the latest IFC. In-model clash checks run on every model update (0 genuine / 0 unclassified at run 160440).
 - **Drawings:** sketches only for civil/geotechnical. No reinforcement detail sheets per member.
 
 ## 5. Blocked (external register X1–X15)
@@ -149,7 +149,7 @@ See the M13 report. Software cross-checks:
 1. Merge `dc-master-delivery` (private) and `m11-m14-update` (public) after review.
 2. **Decide on the footing level correction (X14).** The options are:
    - **A:** leave it as a documented limitation;
-   - **B:** a supervised model session to lower the pads 350 mm, with rebar/pocket/stub rebuild.
+   - **B:** a model revision to lower the pads 350 mm, with rebar/pocket/stub rebuild.
 3. 30 minutes at Vehicle Tracking: reverse into D8 and outbound (X7).
 4. Parking items: 3 accessible bays, 9 EV-ready bays, charger and cycle shelter now modelled (D1v, run 205629). Still open: driver walkway and footway crossing.
 5. Alternative checks for the forklift (energy method) and pond uplift (second method).

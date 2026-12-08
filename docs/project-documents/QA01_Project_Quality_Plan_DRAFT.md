@@ -16,7 +16,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Describ
 | Calculation checking | Self-check, alternative calculation (A), software cross-check (C); independent (I) = none | M13 verification register |
 | Model–calculation consistency | Matrix re-run after each revision | M13 consistency matrix (18/3/1) |
 | Model health | Revit warnings 0/0 required; IFC validation | Run logs; M13 IFC validation |
-| Coordination | Revit-API checks every run; Navisworks on the IFC | Clash reports; M11 report |
+| Coordination In-model checks every run; Navisworks on the IFC | Clash reports; M11 report |
 | Decisions | Options with consequences; Aditya decides; recorded as [DECISION] | PM08 decision register |
 | Assumptions | Marked [ASSUMED] / [TBC] / [CHECK] in every document | PM07 assumptions register |
 | Publication | Private repo first (branch + PR, merged by Aditya), public subset after a personal-data scan | Git history |

@@ -6,7 +6,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | Purpose | Information needed | Format |
 |---|---|---|
 | Portfolio demonstration of a coordinated preliminary design | Federated structural/civil model, drawings, calculations, verification evidence | RVT, IFC4, PDF, MD |
-| Coordination | Clash-free primary structure, documented clash classes | IFC4 → Navisworks; Revit-API checks every run |
+| Coordination | Clash-free primary structure, documented clash classes | IFC4 → Navisworks; in-model checks every run |
 | Quantities (indicative) | Concrete, steel placeholder, rebar mass | CSV schedules (phase 6f), BBS (phase 6d) |
 | Georeferenced exchange | Real-world coordinates | IFC4 with IfcMapConversion, EPSG:27700 (BM10) |
 
@@ -56,7 +56,7 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 
 ## 6. Federation and coordination (BM09)
 - Single authoring model (structure, civil, envelope placeholders) exported to IFC4 each run.
-- Coordination: Revit-API checks every run (pocket voids, rebar segment clashes, classified solid intersections, phase 6e) and Navisworks Clash Detective on the IFC (M11: 2 538 hard clashes, all classified, 0 unclassified).
+In-model checks every run (pocket voids, rebar segment clashes, classified solid intersections, phase 6e) and Navisworks Clash Detective on the IFC (M11: 2 538 hard clashes, all classified, 0 unclassified).
 - Vehicle Tracking (Civil 3D 2027) on a DXF/DWG base exported from the layout (T17b).
 
 ## 7. Information exchanges and delivery plan (BM03, BM14)

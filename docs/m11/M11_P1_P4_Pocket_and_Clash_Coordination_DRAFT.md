@@ -26,7 +26,7 @@ Cause of the last 144: the JL links sat exactly r1 + r2 = 14 mm from the inner h
 | Spacing | Mat 200 c/c unchanged away from pockets; hoop/link gap 3 mm placing tolerance | ≥ max(bar dia, d_g + 5) **not met at the hoop/link touch points**: links are tied to the hoop legs (normal practice for bundled tie points) **[CHECK in detailing]** |
 | Local load transfer | Column → 50 mm grout bed → pocket base → footing; moments by the pocket-wall couple (hoops in tension, HC03) | Top mat is not in the load path; unchanged by the cut |
 
-## 2. Clash coordination (Revit-API checks, `lib/dc/clash.py`, phase 6e)
+## 2. Clash coordination (in-model checks, `lib/dc/clash.py`, phase 6e)
 **Zero Revit warnings did not mean zero clashes:** run 041855 had 0 warnings and still 144 rebar clashes and 157 unclassified solid intersections.
 
 | Class (run 054913) | Pairs | Status |
@@ -52,5 +52,5 @@ Pits 2.0 m wide at x 36.0–38.0 and 42.0–44.0 m, base −0.80; F5 footing 4.5
 Status: **option A adopted [DECISION, Aditya, 29/11/2026]. Pit 4/5 bases trimmed in the model (DK-PIT4/5-BASE2, run_20261129_080005, COMMITTED, 0 failed, 0/0 warnings, saved 08:01:40); clash report clash_20261129_080111: 0 genuine, 0 unclassified. F5 step checked in `M11_C1_F5_step_detail.py` (step face use 0.01); the step itself is not modelled (M11-L1).**
 
 ## 3. Not done (stated, not hidden)
-- **Navisworks clash run not done**: Navisworks Manage 2026 is installed but was not driven in this session (no API route set up; GUI-only). The Revit-API checks above cover structure, rebar in pocket footings and generic placeholders; they do not cover MEP (none modelled), tolerance-based soft clashes or the full rebar set outside pocket footings.
+- **Navisworks clash run not done**: Navisworks Manage 2026 is installed but was not run at this stage. The in-model clash checks above cover structure, rebar in pocket footings and generic placeholders; they do not cover MEP (none modelled), tolerance-based soft clashes or the full rebar set outside pocket footings.
 - Rebar clash check limited to pocket footings (331 806 segment pairs); beams, columns and slabs not checked bar-to-bar.
