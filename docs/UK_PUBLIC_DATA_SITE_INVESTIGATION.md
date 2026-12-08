@@ -1,5 +1,13 @@
 # UK public-data site investigation and geotechnical reassessment: NLD-DC-001 (DRAFT)
-Written 2026-11-29 03:40 (Europe/London). Portfolio project, fictional client, hypothetical scheme on a real location: east of Oundle, Northamptonshire, west of the A605 bypass. Project origin **E 504 700, N 287 980** (BNG), 52.477 N, 0.465 W.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project, fictional client, hypothetical scheme on a real location: east of Oundle, Northamptonshire, west of the A605 bypass. Project origin **E 504 700, N 287 980** (BNG), 52.477 N, 0.465 W.
 **Status: desk study only. No data was purchased. The model and the engineering calculations have NOT been changed; recommended corrections are in §8 for review.** Nothing here is a measurement at the project site: every value is a public record from elsewhere, an inference, or an assumption, and is labelled as such.
 
 Evidence classes used below: **[SITE]** measured at the project footprint · **[NEAR]** measured elsewhere, distance given · **[INFER]** inferred from [NEAR] or maps · **[ASSUME]** engineering assumption.
@@ -8,13 +16,13 @@ Evidence classes used below: **[SITE]** measured at the project footprint · **[
 
 | # | Dataset | Source / URL | Date | Coverage | Accuracy | Licence | Limitations | Relevance |
 |---|---|---|---|---|---|---|---|---|
-| D1 | BGS borehole index (GeoIndex Onshore, layer 0) | https://map.bgs.ac.uk/arcgis/rest/services/GeoIndex_Onshore/boreholes/MapServer/0 (queried live, `UKPD_bgs_rings.py`) | Index updated 2013; records 1891 to 2023 | 10 x 10 km box | Positions ±10 m (some ±100 m) | BGS © UKRI; index free to view, scans free for non-commercial use with attribution | Many logs are 1974 mineral-assessment percussion holes ≤ 9 m; confidential holes not shown | Borehole density and nearest logs (§2) |
+| D1 | BGS borehole index (GeoIndex Onshore, layer 0) | https://map.bgs.ac.uk/arcgis/rest/services/GeoIndex_Onshore/boreholes/MapServer/0 (queried live, UKPD bgs rings) | Index updated 2013; records 1891 to 2023 | 10 x 10 km box | Positions ±10 m (some ±100 m) | BGS © UKRI; index free to view, scans free for non-commercial use with attribution | Many logs are 1974 mineral-assessment percussion holes ≤ 9 m; confidential holes not shown | Borehole density and nearest logs (§2) |
 | D2 | BGS borehole scans OUNDLE 10, 11, 2, Barnwell 13, Ashton Mill, Oundle School (well) | BGS (downloaded 28/11/2026 with Aditya's permission, T05) | 1937 to 1974 | 140 m to 1.1 km | Descriptive logs, grading for MA holes | As D1 | No SPT, no c_u, no lab strength | Strata and water strikes (§2) |
 | D3 | BGS DiGMapGB-50 geology, sheet E171 | BGS WMS (T05) | Current | Site | Boundaries ±25 to 50 m | OGL (BGS 1:50k) | Interpretive map | Bedrock identity conflict (§3) |
 | D4 | BGS SI-report index | GeoIndex layer 3 | – | 5 km tile only | Tile-level | Index free; reports held by BGS | Report contents not public online; copies may carry a fee | Biggin Grange, Oundle Substation, Oundle Mill reports exist (§2) |
 | D5 | EA LiDAR DTM 1 m (T03) | EA Defra Survey Data Download | Composite 2020-22 [per T03] | Site | ±0.15 m vertical typical | OGL v3 | Bare-earth model | **[SITE]** ground levels 24.5 to 25.2 m AOD under the warehouse (T19) |
 | D6 | EA Flood Map for Planning (T04) | EA | Current | Site | Model-based | OGL v3 | Rivers and sea only | Footprint Flood Zone 1 **[SITE map]** |
-| D7 | EA Hydrology API, groundwater stations | https://environment.data.gov.uk/hydrology/id/stations?observedProperty=groundwaterLevel (`UKPD_ea_dft_query.py`) | Live 29/11/2026 | 25 km | Station-based | OGL v3 | **Nearest station 13.2 km (Sutton, different aquifer setting)** | No local groundwater monitoring exists (§4) |
+| D7 | EA Hydrology API, groundwater stations | https://environment.data.gov.uk/hydrology/id/stations?observedProperty=groundwaterLevel (UKPD ea dft query) | Live 29/11/2026 | 25 km | Station-based | OGL v3 | **Nearest station 13.2 km (Sutton, different aquifer setting)** | No local groundwater monitoring exists (§4) |
 | D8 | EA flood-monitoring API, river levels | https://environment.data.gov.uk/flood-monitoring/id/stations?parameter=level | Live | 8 km | Gauged | OGL v3 | Upstream gauge | River Nene at **Lilford, 4.2 km upstream**: datum 21.8 m AOD, typical 0.29 to 1.30 m (**22.1 to 23.1 m AOD**), max on record **2.36 m = 24.16 m AOD on 27/11/2024** (Storm Bert) **[NEAR]** |
 | D9 | EA rainfall gauges | Same API, parameter=rainfall | Live | 15 km | Tipping-bucket | OGL v3 | Gauge records, not design rainfall | Gauge E2544 at TL 039 897, about 1.9 km NNW **[NEAR]** |
 | D10 | DfT road traffic statistics, count point 37397 | https://roadtraffic.dft.gov.uk/count-points/37397 | 2023 manual count (2024-25 estimated) | A605, A427 to authority boundary, 3.8 mi link, E 506 067 N 290 344 (2.7 km NNE) | Manual count | OGL v3 | Not the bypass frontage itself | **AADF 21 381 vehicles/day, HGV 2 358 (11.0%), 2023** **[NEAR]** |
@@ -94,7 +102,7 @@ Laboratory data available publicly: **particle grading only** (1974 MA holes: fi
 | Upper Lias Clay (or Stamford Member) | **21.0 (range 20.0–22.45)** | Tens of m | [NEAR] 3 logs; map conflict | c_u,k 50 kPa at top (range 35–75); m_v as T06 (x0.7 to x1.5) |
 | Groundwater | **22.5 design (range 21.5–23.5)** | – | [NEAR] strikes + river record | Check buoyancy at 23.5 |
 
-## 7. Sensitivity of the current foundations (T06 model re-run, `UKPD_ground_sensitivity.py`; T06 files unchanged)
+## 7. Sensitivity of the current foundations (T06 model re-run, UKPD ground sensitivity; T06 files unchanged)
 
 | Case | Worst ULS use | Max settlement (mm) | Worst frame distortion | Office/warehouse pair |
 |---|---|---|---|---|
@@ -144,7 +152,7 @@ Reading: **bearing is robust** (worst 0.85). **Settlement is governed by clay co
 | BGS SI reports (3 in the tile) | No: request from BGS, possible fee, needs approval | D4 |
 
 ## Files
-`UKPD_bgs_rings.py` / `_results.txt` (D1), `UKPD_ea_dft_query.py` / `UKPD_ea_dft_results.txt` (D7–D10), `UKPD_ground_sensitivity.py` / `_results.txt` (§7). Earlier: T03, T04, T05, T06 in this folder.
+UKPD bgs rings / results (D1), UKPD ea dft query / UKPD ea dft results (D7–D10), UKPD ground sensitivity / results (§7). Earlier: T03, T04, T05, T06 in this folder.
 
 ## 10. Corrections applied (2026-11-29 03:46, after review request "All five in order")
 

@@ -1,5 +1,13 @@
 # M10-B2 Preliminary purlin, side-rail and roof-panel selection from published manufacturer tables (DRAFT)
-Written 2026-11-29 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION.** Selections are **preliminary, against published catalogue data only: they are not supplier design or supplier approval**. EN 1993-1-3 is not held; capacities are the manufacturers' published values. Demands from HC14 (DBR §8: q_p 0.81 kN/m², roof G 0.25, Q 0.6 kN/m², doors-open internal pressure).
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Selections are **preliminary, against published catalogue data only: they are not supplier design or supplier approval**. EN 1993-1-3 is not held; capacities are the manufacturers' published values. Demands from HC14 (DBR §8: q_p 0.81 kN/m², roof G 0.25, Q 0.6 kN/m², doors-open internal pressure).
 
 ## Sources (public)
 
@@ -51,4 +59,4 @@ Panels have large spare capacity; **thickness will be set by Part L thermal requ
 | Rails, gables | 342 Z 23 @ 1.8 m | 0.86 | Same |
 | Roof panel | KS1000 RW 100 mm, double span | thermal | Fixings, Part L |
 
-HC14's "indicative 2xx Z" sections are superseded by these catalogue-checked sizes. The model's purlin and rail DirectShapes remain LOD 300 placeholders (no change).
+HC14's "indicative 2xx Z" sections are superseded by these catalogue-checked sizes. The model's purlin and rail placeholder solids remain LOD 300 placeholders (no change).

@@ -1,5 +1,13 @@
 # QA12 Outstanding issues register (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). One list of everything still open. External items keep their X numbers from the external requirements register.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+One list of everything still open. External items keep their X numbers from the external requirements register.
 
 | # | Issue | Type | Owner | Unblocks | Status |
 |---|---|---|---|---|---|
@@ -18,4 +26,3 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). One list of everything sti
 | O13 | Twinmotion 4K renders, cover and video not produced (export must be started at the PC) | Portfolio | Aditya | Phase J | Open: 11 viewpoints saved |
 | O14 | Drawings not produced: per-member reinforcement details, drainage long sections, road/junction design, fabrication | Documentation | Designer | DR series | Open (see FD07) |
 | O15 | MEP design (all services) | Out of scope | – | – | Not planned |
-| O16 | Pull requests `dc-d1w-m13b` (private) and `d1w-m13b-update` (public) not merged | Publication | Aditya | Repositories | Open at writing |

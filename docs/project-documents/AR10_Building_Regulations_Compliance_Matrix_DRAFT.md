@@ -1,5 +1,13 @@
 # AR10 Building Regulations compliance matrix (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). England, Approved Documents as the route. Status words: **Addressed** (project document exists), **Partial**, **Not addressed**, **External** (needs a specialist or approval). Nothing here is a compliance certificate.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+England, Approved Documents as the route. Status words: **Addressed** (project document exists), **Partial**, **Not addressed**, **External** (needs a specialist or approval). Nothing here is a compliance certificate.
 
 | Part | Requirement | Status | Evidence / gap |
 |---|---|---|---|

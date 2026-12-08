@@ -1,5 +1,13 @@
 # PM09 Project risk register (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project, DRAFT. Scoring: likelihood (L) and impact (I) 1–5, score = L x I. Risks are design and delivery risks for this preliminary design, not a construction risk register (see CS01 for designer CDM risks).
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project, DRAFT. Scoring: likelihood (L) and impact (I) 1–5, score = L x I. Risks are design and delivery risks for this preliminary design, not a construction risk register (see CS01 for designer CDM risks).
 
 | # | Risk | Cause / evidence | L | I | Score | Mitigation in the project | Residual owner |
 |---|---|---|---|---|---|---|---|

@@ -1,8 +1,14 @@
 # NLD-DC-001 Drawing and sketch register (DRAFT)
-Written 2026-11-29 20:52 (Europe/London).
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
 Every sheet and sketch is marked as DRAFT and not for construction:
-- the Revit sheets carry the stamp "DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION" (`lib/dc/drawings.py` STAMP) and revision P01;
+- the Revit sheets carry the stamp "DRAFT - PORTFOLIO DESIGN - NOT FOR CONSTRUCTION" (drawing stamp) and revision P01;
 - the sketches carry a DRAFT / not-for-construction footer.
 
 Paths are relative to `projects/industrial-distribution-centre/` in the private repository.
@@ -11,35 +17,35 @@ Paths are relative to `projects/industrial-distribution-centre/` in the private 
 
 | No. | Title | Rev | Source | Files |
 |---|---|---|---|---|
-| PF-01 | Site general arrangement and drainage strategy | P01 | Model views; drainage is indicative linework from T21 | `13_Drawings/NLD-DC-001 - Sheet - PF-01 - Site GA and drainage.png`, combined PDF |
-| PF-02 | Foundation general arrangement | P01 | Model | `13_Drawings/...PF-02 - Foundation GA.png` |
-| PF-03 | Structural framing general arrangement | P01 | Model | `13_Drawings/...PF-03 - Framing GA.png` |
-| PF-04 | Building elevations and sections | P01 | Model | `13_Drawings/...PF-04 - Elevations and sections.png` |
-| PF-05 | Pocket footing and movement joint details (HC03, HC16, HC18 notes) | P01 | Model + note fixes | `13_Drawings/...PF-05 - Pocket and joint details.png` |
-| PF-06 | Loading dock, retaining wall and canopy base details (HC13, HC19) | P01 | Model + note fixes | `13_Drawings/...PF-06 - Dock and wall details.png` |
-| Set | Combined drawings PDF | P01 | `drawings.export_portfolio` | `13_Drawings/NLD-DC-001_PF_Drawings_P01.pdf` |
+| PF-01 | Site general arrangement and drainage strategy | P01 | Model views; drainage is indicative linework from T21 | NLD-DC-001 - Sheet - PF-01 - Site GA and drainage, combined PDF |
+| PF-02 | Foundation general arrangement | P01 | Model | PF-02 - Foundation GA |
+| PF-03 | Structural framing general arrangement | P01 | Model | PF-03 - Framing GA |
+| PF-04 | Building elevations and sections | P01 | Model | PF-04 - Elevations and sections |
+| PF-05 | Pocket footing and movement joint details (HC03, HC16, HC18 notes) | P01 | Model + note fixes | PF-05 - Pocket and joint details |
+| PF-06 | Loading dock, retaining wall and canopy base details (HC13, HC19) | P01 | Model + note fixes | PF-06 - Dock and wall details |
+| Set | Combined drawings PDF | P01 | `drawings.export_portfolio` | NLD-DC-001 PF Drawings P01 |
 
 ## B. Engineering sketches (script-generated SVG/PNG from calculation values)
 
 | Ref | Content | Discipline | Files |
 |---|---|---|---|
-| M11-C01 | Levels, grading, drainage and exceedance plan | Civil / drainage | `08_Drainage_and_SuDS/M11-C01_levels_grading_drainage_DRAFT.png` |
-| M12-S01 | Earthworks sections A-A, B-B, C-C (existing vs proposed) | Earthworks | `06_Civil_Engineering/M12_Earthworks_Sections_DRAFT.png` |
-| M11-G01 | Inferred ground profile vs foundation levels | Geotechnical | `04_Site_and_Geotechnical/M11_Ground_Profile_DRAFT.png` |
-| M11-S01 | Governing member force diagrams (BMD/SFD/axial/deflection) | Structural | `05_Structural_Engineering/M11_P2_force_diagrams.png` |
-| M11-D2 | F5 footing step under leveller pits 4/5 | Structural | `05_Structural_Engineering/M11_C1_F5_step_detail.png` |
-| HC18 | Slotted robustness tie at the grid-5 joint | Connections | `05_Structural_Engineering/HC18_slotted_joint_tie_detail.png` |
-| HC19 | Canopy holding-down detail | Connections | `05_Structural_Engineering/HC19_canopy_holding_down_detail.png` |
-| M10-B4a/b | Beam bearing and head tie details | Connections | `05_Structural_Engineering/M10_B4_bearing_detail.png`, `M10_B4_head_tie_detail.png` |
-| T17c | Vehicle Tracking drawing (base + paths + swept paths runs 1–2, R8 kerb) | Highways | `07_Highways/T17b_Vehicle_Tracking_Base.dwg` (Civil 3D 2027, Education licence) and `.dxf` |
+| M11-C01 | Levels, grading, drainage and exceedance plan | Civil / drainage | M11-C01 levels grading drainage |
+| M12-S01 | Earthworks sections A-A, B-B, C-C (existing vs proposed) | Earthworks | M12 Earthworks Sections |
+| M11-G01 | Inferred ground profile vs foundation levels | Geotechnical | M11 Ground Profile |
+| M11-S01 | Governing member force diagrams (BMD/SFD/axial/deflection) | Structural | M11 P2 force diagrams |
+| M11-D2 | F5 footing step under leveller pits 4/5 | Structural | M11 C1 F5 step detail |
+| HC18 | Slotted robustness tie at the grid-5 joint | Connections | HC18 slotted joint tie detail |
+| HC19 | Canopy holding-down detail | Connections | HC19 canopy holding down detail |
+| M10-B4a/b | Beam bearing and head tie details | Connections | M10 B4 bearing detail, `M10_B4_head_tie_detail.png` |
+| T17c | Vehicle Tracking drawing (base + paths + swept paths runs 1–2, R8 kerb) | Highways | T17b Vehicle Tracking Base (Civil 3D 2027, Education licence) and `.dxf` |
 
 ## C. Schedules
 
 | Ref | Content | Files |
 |---|---|---|
-| BBS | Bar bending schedule in BS 8666 format from the model rebar (not checked, not for fabrication) | `14_Schedules/NLD-DC-001_BBS_DRAFT_*.csv`, summary `.md` |
-| Model schedules | Revit schedules on the docs phase | in `10_BIM_Models/NLD-DC-001.rvt` |
-| Member / element inventory | 2 877 marked elements | `15_Verification_and_QA/M13_Model_Element_Inventory.md` |
+| BBS | Bar bending schedule in BS 8666 format from the model rebar (not checked, not for fabrication) | NLD-DC-001 BBS, summary `.md` |
+| Model schedules | Revit schedules on the docs phase | in NLD-DC-001 model |
+| Member / element inventory | 2 877 marked elements | M13 Model Element Inventory |
 
 ## D. Not produced (honest gaps)
 - Reinforcement detail drawings per member; setting-out drawings.

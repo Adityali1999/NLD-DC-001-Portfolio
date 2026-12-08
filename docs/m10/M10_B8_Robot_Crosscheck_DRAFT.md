@@ -1,6 +1,14 @@
 # M10-B8 Robot cross-checks: HC01 roof beam and HC04 office slab strip (DRAFT)
-Written 2026-11-29 04:00 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Computational cross-check by the same author: NOT independent professional verification.**
-Software: Autodesk Robot Structural Analysis Professional 2026 (version 26) via COM; script `M10_B8_robot_crosscheck.ps1`; models `M10_B8_HC01_beam.rtd`, `M10_B8_HC04_strip.rtd`; raw `M10_B8_robot_results.txt`, `M10_B8_strip_raw.json`.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Computational cross-check by the same author: NOT independent professional verification.**
+Software: Autodesk Robot Structural Analysis Professional 2026 (version 26) via COM; script M10 B8 robot crosscheck; models `M10_B8_HC01_beam.rtd`, `M10_B8_HC04_strip.rtd`; raw M10 B8 robot results, M10 B8 strip raw.
 Note: the first run gave fixed-end results (136 kNm = wL²/24) because the support labels did not release rotation explicitly; corrected (RY = 0) and re-run. Only the corrected run is reported.
 
 ## 1. HC01 roof beam 400 x 1000, simply supported 11.0 m

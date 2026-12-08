@@ -1,9 +1,17 @@
 # M12 Highways, parking and circulation review (DRAFT)
-Written 2026-11-29 16:15 (Europe/London). Portfolio project NLD-DC-001. **DRAFT. Self-check against the model and earlier studies; local standards are flagged [CHECK] where not held.**
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project NLD-DC-001. **DRAFT. Self-check against the model and earlier studies; local standards are flagged [CHECK] where not held.**
 
 Inputs:
 - **Layout and levels:** T16 site layout (junction L1), T17/T17b Vehicle Tracking base, M11 T17c swept paths, T20 pavements, T14 fire route.
-- **Car park:** config.PAVEMENTS and the car park markings in lib/dc/envelope.py (bays counted below).
+- **Car park:** config.PAVEMENTS and the car park markings in the model (bays counted below).
 
 ## 1. Access and junction
 
@@ -58,9 +66,9 @@ Inputs:
 - **Done:** access route geometry verified by software swept paths (forward), corner defect fixed, parking counted.
 - **Not done:** reverse docking verification; junction design; parking/EV/cycle compliance against the local standard and AD S.
 - **Recommended:**
-  - add 1 accessible bay;
-  - add EV cable routes (about 9) and 1 charger;
-  - add covered cycle stands;
-  - add a marked driver walkway and a footway with a crossing.
+ - add 1 accessible bay;
+ - add EV cable routes (about 9) and 1 charger;
+ - add covered cycle stands;
+ - add a marked driver walkway and a footway with a crossing.
 
 These are layout additions and are not modelled yet.

@@ -1,3 +1,10 @@
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
 ---
 title: NLD-DC-001 Industrial Distribution Centre
 ---
@@ -69,7 +76,7 @@ title: NLD-DC-001 Industrial Distribution Centre
 
 - **Stability without bracing:** cantilever precast columns share gable wind through steel head ties; checked by hand, by an own plane-frame solver with P-Delta, and in Robot Structural Analysis 2026.
 - **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); laps and anchorage (beam bars re-detailed into the columns); slotted robustness tie across the movement joint; pond ballast specification tightened after an alternative uplift check.
-- **BIM:** Revit 2026 model with 0 failures and 0 warnings, run logs, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
+- **BIM:** Revit 2026 model with 0 failures and 0 warnings, model check records, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
 - **Coordination beyond "zero warnings":** in-model clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified in that run). A re-run on the latest IFC remains outstanding.
 - **Swept paths:** Autodesk Vehicle Tracking (FTA 2016 artic): inbound access and forward apron runs completed. The corner was revised to an 8 m kerb radius. Reverse docking and outbound tracking remain outstanding.
 

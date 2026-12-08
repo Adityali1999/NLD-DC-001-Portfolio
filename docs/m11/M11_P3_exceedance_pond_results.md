@@ -1,4 +1,11 @@
-# M11-P3 pond and exceedance check (M11_P3_exceedance_pond.py)
+# M11-P3 pond and exceedance check (M11 P3 exceedance pond)
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
 Pond stage-storage: V(TWL 23.40) = 760 m3, V(bank 23.70) = 1406 m3
 
 | Event | Critical D (h) | Required storage (m3) | Peak level (m AOD) | Freeboard to bank 23.70 (m) |

@@ -1,5 +1,13 @@
 # BM02 BIM execution plan, with information requirements (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows the ISO 19650 structure in outline (standard not reproduced). Covers BM01 (information requirements), BM03 (delivery plan), BM05 (level of information need), BM07 (CDE), BM08 (naming and revisions), BM09 (federation), BM11 (authoring standards) and BM14 (exchanges).
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project. Follows the ISO 19650 structure in outline (standard not reproduced). Covers BM01 (information requirements), BM03 (delivery plan), BM05 (level of information need), BM07 (CDE), BM08 (naming and revisions), BM09 (federation), BM11 (authoring standards) and BM14 (exchanges).
 
 ## 1. Information requirements (BM01)
 
@@ -7,15 +15,15 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 |---|---|---|
 | Portfolio demonstration of a coordinated preliminary design | Federated structural/civil model, drawings, calculations, verification evidence | RVT, IFC4, PDF, MD |
 | Coordination | Clash-free primary structure, documented clash classes | IFC4 → Navisworks; in-model checks every run |
-| Quantities (indicative) | Concrete, steel placeholder, rebar mass | CSV schedules (phase 6f), BBS (phase 6d) |
+| Quantities (indicative) | Concrete, steel placeholder, rebar mass | CSV schedules, BBS |
 | Georeferenced exchange | Real-world coordinates | IFC4 with IfcMapConversion, EPSG:27700 (BM10) |
 
 ## 2. Model authoring (BM11)
 - Authoring tool: Revit 2026, template `Structural Analysis-DefaultGBRENU.rte`.
-- Every model change passes a commit gate: commit only if every check passes, 0 failures and no new warnings; otherwise roll back. Every run writes `19_Automation_Logs/run_<stamp>.md`.
-- Every model element carries a unique mark (instance comments). Marks are the key between model, IFC, clash reports and schedules (`id_marks_latest.csv`).
-- DirectShape is used for placeholders without families (connections, envelope, steel); names never contain ':' or ';'.
-- Design revisions D1 … D1w are controlled by `config.DESIGN_REV`; deletions by mark pattern in `revise.py`.
+- Every model change passes a model check gate: it is accepted only if every check passes, 0 failures and no new warnings; otherwise roll back. Every run writes run <stamp>.
+- Every model element carries a unique mark (instance comments). Marks are the key between model, IFC, clash reports and schedules (id marks latest).
+- placeholder solid is used for placeholders without families (connections, envelope, steel); names never contain ':' or ';'.
+- Design revisions D1 … D1w are controlled by `config.DESIGN_REV`; deletions by mark pattern in revise.
 
 ## 3. Level of information need (BM05)
 
@@ -37,7 +45,7 @@ NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project. Follows
 | Work in progress | Local project folder `C:\DC_Distribution_Centre_2026` (numbered discipline folders) |
 | Shared / checked | Private project repository `BIM-Automation-Workspace` (branches per milestone, merged by pull request) |
 | Published | Public project website `NLD-DC-001-Portfolio` |
-| Archive | `20_Project_Backups` (code and model before each revision) |
+| Archive | the project records (code and model before each revision) |
 
 Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILES_MANIFEST.md`. Licensed standards are never uploaded.
 
@@ -56,15 +64,15 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 
 ## 6. Federation and coordination (BM09)
 - Single authoring model (structure, civil, envelope placeholders) exported to IFC4 each run.
-In-model checks every run (pocket voids, rebar segment clashes, classified solid intersections, phase 6e) and Navisworks Clash Detective on the IFC (M11: 2 538 hard clashes, all classified, 0 unclassified).
+In-model checks every run (pocket voids, rebar segment clashes, classified solid intersections) and Navisworks Clash Detective on the IFC (M11: 2 538 hard clashes, all classified, 0 unclassified).
 - Vehicle Tracking (Civil 3D 2027) on a DXF/DWG base exported from the layout (T17b).
 
 ## 7. Information exchanges and delivery plan (BM03, BM14)
 
 | Exchange | From → to | Format | Frequency |
 |---|---|---|---|
-| Model → IFC | Revit → `18_Final_Delivery/IFC` | IFC4 georeferenced | Every master run |
-| Model → drawings | Revit sheets PF-01–06 → PDF/PNG | PDF, PNG | Every run (phase 6c) |
+| Model → IFC | Revit → the project records | IFC4 georeferenced | Every model update |
+| Model → drawings | Revit sheets PF-01–06 → PDF/PNG | PDF, PNG | Every run |
 | Model → schedules | Revit → CSV/MD | CSV | Every run (phases 6d, 6f) |
 | Model → visualisation | Revit → Datasmith → Twinmotion | .udatasmith, .tm | On demand |
 | Structure → analysis | Hand data → Robot (COM) | .rtd | SA02, M11-P2 |
@@ -73,4 +81,4 @@ Files over 25 MB are not uploaded; they are listed with SHA-256 in `SKIPPED_FILE
 The deliverables themselves are listed in FD07 (master document register) and the repository index.
 
 ## 8. Quality checks on information
-See QA01 (quality plan): run-log evidence, commit gate, IFC validation (M13), consistency matrix, verification register.
+See QA01 (quality plan): model check records, model check gate, IFC validation (M13), consistency matrix, verification register.

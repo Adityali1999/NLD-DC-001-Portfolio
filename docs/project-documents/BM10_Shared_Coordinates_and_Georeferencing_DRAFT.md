@@ -1,16 +1,24 @@
 # BM10 Shared coordinates and georeferencing report (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio project, DRAFT.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project, DRAFT.
 
 ## 1. Datum
 
 | Item | Value | Source |
 |---|---|---|
-| Revit internal origin | British National Grid E 504 700, N 287 980 | `config.SITE_E`, `SITE_N`; `setup.py _site_position` |
+| Revit internal origin | British National Grid E 504 700, N 287 980 | `config.SITE_E`, `SITE_N`; setup _site_position` |
 | Model elevation 0.00 | FFL = 25.30 m AOD (ODN) | `config.SITE_FFL_AOD` (T19, raised from 25.00, decision 28/11/2026) |
 | Geographic position (sun studies) | 52.4797 N, 0.4598 W | `config.SITE_LAT/LON` (M11 correction) |
 | Horizontal CRS | OSGB36 / British National Grid, EPSG:27700 | `config.IFC_GEOREF` |
 | Vertical datum | Ordnance Datum Newlyn (named in the CRS description) | `config.IFC_GEOREF` |
-| Project north | Grid aligned to BNG (no rotation) | setup.py |
+| Project north | Grid aligned to BNG (no rotation) | setup |
 
 ## 2. Model levels relative to the datum
 
@@ -30,7 +38,7 @@ IFC4 export (docs.export_ifc) passes the georeference options `GeoRefEPSGCode`, 
 | Check | Result | Evidence |
 |---|---|---|
 | BNG → WGS84 conversion of the origin | Within 1 m of an independent conversion | M11 report P3 |
-| LiDAR terrain mesh position | EA 1 m / 5 m DTM tiles placed at true BNG | `terrain.py`, T03 |
+| LiDAR terrain mesh position | EA 1 m / 5 m DTM tiles placed at true BNG | terrain, T03 |
 | IFC site placement | E 504 700, N 287 980, 25.30 m AOD | M11 report |
 
 ## 5. Limitations

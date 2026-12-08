@@ -1,5 +1,11 @@
 # Navisworks Clash Detective, NLD-DC-001 (M11-P4)
 
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
 Test: all vs all, hard, tolerance 1 mm, composite objects; report M11_clash_run2_111603.xml; Navisworks Manage 2026; total 2538
 
 | Verdict | Class | Clashes | Max overlap (m) | Example marks | Model x, y, z range (m) |

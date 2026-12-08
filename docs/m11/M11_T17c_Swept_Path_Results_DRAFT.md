@@ -1,5 +1,13 @@
 # M11 / T17c swept-path study, HGV access and dock D8 (DRAFT)
-Written 2026-11-29 14:08 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Self-check; Education licence (non-commercial).**
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Self-check; Education licence (non-commercial).**
 
 Software: Autodesk Civil 3D 2027 with Vehicle Tracking 2027 (Education).
 - **Base:** `T17b_Vehicle_Tracking_Base.dxf`, regenerated 29/11/2026 from config D1t. Layer VT-PATH holds the design paths; the D8 trailer is on its own layer and frozen for the test.
@@ -22,11 +30,11 @@ Software: Autodesk Civil 3D 2027 with Vehicle Tracking 2027 (Education).
 - re-run with a corner radius at (80, 72);
 - other docks;
 - fire appliance on the fire route (the London Fire Brigade library is available);
-Drawing saved by Aditya at 14:10:30 as `07_Civil_Engineering/T17b_Vehicle_Tracking_Base.dwg` (535 KB), containing runs 1 and 2 and the M11 paths.
+Drawing saved by Aditya at 14:10:30 as T17b Vehicle Tracking Base (535 KB), containing runs 1 and 2 and the M11 paths.
 
 ## T17c-1 resolved (14:22)
 - **Drawing:** an 8 m kerb radius was added on VT-PAVED at the road/apron inner corner, centred at (88, 80) and running from (80, 80) to (88, 72). The DWG was saved at about 14:22 and the radius was added to the DXF generator.
 - **Clearance:** the run-1 envelope passes through the old square corner at about 45°. The nearest kerb point is the arc midpoint (82.3, 74.3), **about 3.3 m** from the envelope; the old corner gave about 0 m.
 - **No re-run:** the envelope depends only on the path and the vehicle, which are unchanged, so a re-run would give an identical envelope.
-- **Model:** taper pavement CV-ACCESS-NE-TAPER (8 x 8 m, HD 250, same fall as CV-ACCESS2: −1.52 at x 88 to −1.20 at x 80). run_20261129_141952 COMMITTED: 1 created, 0 failed, 0/0 warnings; Revit clash phase 0 genuine / 0 unclassified. Model saved 14:21:22. The square taper is conservative (more paving than the fillet).
+- **Model:** taper pavement CV-ACCESS-NE-TAPER (8 x 8 m, HD 250, same fall as CV-ACCESS2: −1.52 at x 88 to −1.20 at x 80). model issue 29/11/2026 issued: 1 created, 0 failed, 0/0 warnings; in-model clash check 0 genuine / 0 unclassified. Model saved 14:21:22. The square taper is conservative (more paving than the fillet).
 

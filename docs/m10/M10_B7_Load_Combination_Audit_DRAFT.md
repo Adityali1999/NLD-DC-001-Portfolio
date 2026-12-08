@@ -1,5 +1,12 @@
 # M10-B7 Governing load-combination audit (DRAFT)
-Written 2026-11-29 03:56 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Self-check (not independent).**
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
 Basis read from the licensed copies held locally (not reproduced): **NA to BS EN 1990:2002+A1:2005**, Table NA.A1.1 (ψ factors), Table NA.A1.2(A) (EQU: γG,sup 1.10, γG,inf 0.90, γQ 1.5), Table NA.A1.2(B) note (Expression 6.10 or 6.10a/6.10b "as desired"). The project uses **Expression 6.10** (γG 1.35, γQ 1.5) throughout: conservative against 6.10a/b.
 
 ## ψ factors used vs UK NA (verified 2026-11-29)

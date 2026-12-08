@@ -1,5 +1,13 @@
 # FB08 Connection and bolt schedule (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Compiled from the hand checks; **preliminary, not for fabrication; final connection design by the precast and steel suppliers (X8).** Counts are from the model where the placeholders exist.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Compiled from the hand checks; **preliminary, not for fabrication; final connection design by the precast and steel suppliers (X8).** Counts are from the model where the placeholders exist.
 
 | Ref | Connection | Components | Governing check | Source |
 |---|---|---|---|---|

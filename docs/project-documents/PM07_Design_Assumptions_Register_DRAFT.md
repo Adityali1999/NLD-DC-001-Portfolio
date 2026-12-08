@@ -1,5 +1,12 @@
 # PM07 Design inputs and assumptions register (DRAFT)
-NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [ASSUMED], [TBC] and [CHECK] tag in the project documents, with its context. Also covers PM05 (engineering inputs): each assumption names the input it stands in for. Consolidated earlier register: `05_Structural_Design/Calcs/M10_F_Verification_and_Assumptions_Register_DRAFT.md`.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Generated 2026-12-02 04:37 by make project documents: every [ASSUMED], [TBC] and [CHECK] tag in the project documents, with its context. Also covers PM05 (engineering inputs): each assumption names the input it stands in for. Consolidated earlier register: M10 F Verification and Assumptions Register.
 
 | # | File | Statement (up to the tag) | Continues |
 |---|---|---|---|
@@ -7,7 +14,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 2 | `Client_Requirements_Register.md` | Herne Farm Lot 1 is east of the road / DECIDED (Aditya): keep the placement as a hypothetical site west of the A605; not presented as Lot 1. Access from a local road [TBC] | / |
 | 3 | `Operational_Brief_DRAFT.md` | / Usable height for storage / 9.0 − about 1.0 m (sprinklers, lights) = about 8.0 m to the top of the stored load / Assumed clearance [CHECK sprinkler design] | / |
 | 4 | `Operational_Brief_DRAFT.md` | bay between the canopy columns: 8 docks maximum under the canopy. Rule of thumb for an ambient DC is about 1 dock per 500 to 1 000 m² (5 to 9 docks for 4 400 m²) [ASSUMED rule] | . |
-| 5 | `Operational_Brief_DRAFT.md` | HGV, about 40 staff on the largest shift, about 40 car spaces + 2 accessible + cycle parking [DECISION, Aditya, 28/11/2026]; parking against the local standard [CHECK] | . B rejected (double HGV traffic, night noise near the sch |
+| 5 | `Operational_Brief_DRAFT.md` | HGV, about 40 staff on the largest shift, about 40 car spaces + 2 accessible + cycle parking [Decision 28/11/2026]; parking against the local standard [CHECK] | . B rejected (double HGV traffic, night noise near the sch |
 | 6 | `Operational_Brief_DRAFT.md` | a day (15 in, 15 out), design vehicle 16.5 m articulated HGV, about 40 staff on the largest shift (car parking about 40 spaces + 2 accessible + cycle parking) [ASSUMED] | . Drives pavement traffic (T20), yard and parking layout ( |
 | 7 | `Operational_Brief_DRAFT.md` | / Staff and parking / About 40 staff per shift; about 40 car spaces + 2 accessible + cycle parking [CHECK local standard] | / |
 | 8 | `M10_A6_Serviceability_Review_DRAFT.md` | settlement, open pad foundations / about 50 mm / EN 1997-1:2004 Annex H (informative), as used in T06. The 2024 edition is held but DRM-protected and was not re-read [CHECK] | / |
@@ -43,12 +50,12 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 38 | `T16_Site_Layout_DRAFT.md` | / Peak hour (for junction design) / about 10% of AADF = 2 150 vehicles/h two-way [ASSUMED] | / Typical inter-urban peak-hour factor / |
 | 39 | `T16_Site_Layout_DRAFT.md` | / Development traffic / 8 docks: about 80 to 120 HGV movements/day + about 90 cars (45 bays x 2) [ASSUMED] | = about 1% of AADF, about 5% more HGVs / Trip rates not fro |
 | 40 | `T16_Site_Layout_DRAFT.md` | flows for the new junction (ghost-island right turn, DMRB CD 123) and the access-road pavement (T20). A junction capacity model (PICADY/Junctions) is not available here [TBC] | . |
-| 41 | `T17_Swept_Paths_DRAFT.md` | ## Vehicle [ASSUMED typical UK maximum articulated HGV] |  |
+| 41 | `T17_Swept_Paths_DRAFT.md` | ## Vehicle [ASSUMED typical UK maximum articulated HGV] | |
 | 42 | `T17b_Vehicle_Tracking_Brief_DRAFT.md` | / A605 (trunk road, approximate from OSM, ±5 m) / about 128 to 130 / N 287 950 to 288 040 / 22.2 m AOD (−3.10) / Two-way single carriageway [CHECK] | / |
 | 43 | `T17b_Vehicle_Tracking_Brief_DRAFT.md` | / Vehicle / Library entry [CHECK exact name] | / Use / |
-| 44 | `T17b_Vehicle_Tracking_Brief_DRAFT.md` | ## 5. Acceptance criteria [ASSUMED: no UK standard governs private yards; FTA "Designing for Deliveries" is industry guidance and not held] |  |
+| 44 | `T17b_Vehicle_Tracking_Brief_DRAFT.md` | ## 5. Acceptance criteria [ASSUMED: no UK standard governs private yards; FTA "Designing for Deliveries" is industry guidance and not held] | |
 | 45 | `T17b_Vehicle_Tracking_Brief_DRAFT.md` | Command names are from general Vehicle Tracking practice: [CHECK the exact ribbon names in 2026] | . |
-| 46 | `T19_Earthworks_DRAFT.md` | ## Build-ups [ASSUMED] |  |
+| 46 | `T19_Earthworks_DRAFT.md` | ## Build-ups [ASSUMED] | |
 | 47 | `T19_Earthworks_DRAFT.md` | Net surplus about 4 100 m³ of cut (in place; about 5 300 m³ bulked at 1.3 [ASSUMED] | ), plus about 3 100 m³ of topsoil. The building platform |
 | 48 | `T19_Earthworks_DRAFT.md` | ## Edges (finished level against the ground 2 m outside; batters at 1 in 2 [ASSUMED] | ) |
 | 49 | `UK_PUBLIC_DATA_SITE_INVESTIGATION.md` | / Sulfate AC-2s / [ASSUME] / No public data / Keep [TBC] | ; BRE SD1 testing in the GI / |
@@ -62,7 +69,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 57 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Design decision [ASSUMED] | / Place all buildings, yard and raised ground within the |
 | 58 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | Structural effects: Nene valley alluvium and terrace gravels are likely (BGS check [TBC] | ). This affects bearing |
 | 59 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Robustness class (EN 1991-1-7) / CC2a (§12; decision Aditya 27/11/2026; hazardous goods would make it CC3, register I6). Previously [TBC] | : classified using EN 1991-1-7 Table A.1 and UK NA / / |
-| 60 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | ## 5. Ground conditions [ASSUMED, no ground investigation] |  |
+| 60 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | ## 5. Ground conditions [ASSUMED, no ground investigation] | |
 | 61 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Undrained stiffness / E_u = 400 c_u = 30 MPa [ASSUMED] | / Typical range 300 to 500 c_u for stiff clays; used only |
 | 62 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Unit weight / 19 kN/m³ [ASSUMED] | / / |
 | 63 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Groundwater / 22.5 m AOD design (T05: struck 21.5 m AOD in July 1974 at OUNDLE 10; winter 22.0 to 23.0 [ASSUMED] | ). Pocket footing undersides about 23.45 to 23.80, dock key |
@@ -75,7 +82,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 70 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Warehouse pocket footings, canopy pads / XC2 + ground chemical class AC-2s assumed (Jurassic mudstone can contain pyrite) [ASSUMED, GI] | / C32/40 designed concrete to DC-2 limits; footings CEM I |
 | 71 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | slabs (heated, inside the envelope) / XC1 / C32/40 / 15 + 10 = 25 mm / slab 25, beams and columns 30 / model 40, OK / 2 storeys, office, top floor &lt; 5 m: R30 [CHECK AD B] | . EN 1992-1-2 tabulated minima for R30 (about 200 mm colum |
 | 72 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | top floor &lt; 5 m: R30 [CHECK AD B]. EN 1992-1-2 tabulated minima for R30 (about 200 mm columns, 80 mm beam width, 60 mm slab, axis distances 10 to 25 mm [CHECK EN 1992-1-2] | ) are far exceeded / |
-| 73 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / XC4 (+ XF1 freeze-thaw on vertical faces) / C40/50 [DECISION, Aditya, 27/11/2026] / 30 + 10 = 40 mm / 40 / 40, OK (HC09 updated) / Single storey: none [CHECK AD B] | / |
+| 73 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / XC4 (+ XF1 freeze-thaw on vertical faces) / C40/50 [Decision 27/11/2026] / 30 + 10 = 40 mm / 40 / 40, OK (HC09 updated) / Single storey: none [CHECK AD B] | / |
 | 74 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Canopy / Steel, galvanised / S355 / n/a / n/a / Open canopy: none [CHECK] | / |
 | 75 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Warehouse roof: purlins, cladding, insulation, services / 0.25 kN/m² total (adopted by Aditya, 27/11/2026). Component breakdown and supplier figure [TBC] | / [ASSUMED] / |
 | 76 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Warehouse roof: purlins, cladding, insulation, services / 0.25 kN/m² total (adopted by Aditya, 27/11/2026). Component breakdown and supplier figure [TBC] / [ASSUMED] | / |
@@ -98,7 +105,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 93 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | ## 9. Stability concept (all buildings decided; sketch [TBC, Aditya] | ) |
 | 94 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | bearings (HC05, 15 mm spare), hard tension continuity, extra lifts. Design to BS EN 1993 for the 75 kN tie tension and for compression and buckling over 10 m [TBC] | . Cast-in plates need a design check; protection depends o |
 | 95 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | as too much movement for the doors; H/500 (20 mm) was rejected as meant for brittle cladding and costing more. Door supplier to confirm their guides tolerate 33 mm [TBC] | . The limit relies on load sharing: the steel head ties ne |
-| 96 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | removal of one column drops about 220 m² of roof (over the 100 m² limit), so columns would become key elements. That costs a lot without a matching risk. [TBC, client: no hazardous goods stored; if they are, the class becomes CC3] |  |
+| 96 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | removal of one column drops about 220 m² of roof (over the 100 m² limit), so columns would become key elements. That costs a lot without a matching risk. [TBC, client: no hazardous goods stored; if they are, the class becomes CC3] | |
 | 97 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | Grouted continuity bars were rejected (slots in a congested zone, roof-level grouting, curing delays erection). Design of plates, welds, anchors and bolts to EC3/EC2 [TBC, new hand check HC06] | ; galvanising and fire protection per §7. |
 | 98 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | and lines A and F, in tension (accidental, f_y). S355 needs at least 150 000 / 355 = 423 mm², so the section is not governed by this; the bolts and cast-in plates are [TBC] | . |
 | 99 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | held but not machine-readable (EN 1997-1:2024, DRM) or not held (TR34, EN 1997-2, BRE SD1, CIRIA C766, BS 9999, BS EN 12845) / Clause references to these are marked [CHECK] | / |
@@ -126,7 +133,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 121 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Δa2 = Δa3 (construction deviations) / 25 mm [ASSUMED, to be set from the precaster's tolerance class to BS EN 13670] | / |
 | 122 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Joint gap between the two beam ends / 20 mm [ASSUMED] | , so each beam has 300 − 10 = 290 mm of column head / |
 | 123 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Grout in the beam sleeve / Non-shrink grout, strength not less than the C40 used above [ASSUMED, supplier TBC] | ; corrugated sleeve / / |
-| 124 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | cannot provide continuity: tie detail: bolted steel plates and strap across the joint, tied to the column-head plate [DECISION, Aditya, 27/11/2026]. Design in HC06 [TBC] | / |
+| 124 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | cannot provide continuity: tie detail: bolted steel plates and strap across the joint, tied to the column-head plate [Decision 27/11/2026]. Design in HC06 [TBC] | / |
 | 125 | `HC06_Head_Ties_and_Tie_Plates_DRAFT.md` | next beam. The 150 kN tie goes from the beam-end top plate down to a plate on the column's inner face below the beam soffit (bracket). Geometry needs a detail drawing [TBC] | / |
 | 126 | `HC06_Head_Ties_and_Tie_Plates_DRAFT.md` | / Galvanised design (μ = 0.2) used. Fire resistance of a single-storey warehouse frame is usually not required, apart from near boundaries (Approved Document B) [TBC, DBR §7] | / |
 | 127 | `HC06_Head_Ties_and_Tie_Plates_DRAFT.md` | / Plate thickness and edge distances on the concrete / Cast-in plate 200 x 200 x 15 [ASSUMED] | ; check local concrete breakout for the anchor bars (lappe |
@@ -137,7 +144,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 132 | `HC07_Canopy_Steel_Frame_DRAFT.md` | 0.65 kN/m² does not tip it. 1.8 m rejected (margin 1.15, sudden failure mode); 2.2 m rejected (over-sized, yard space). Reinforcement: nominal mesh top and bottom [TBC] | . |
 | 133 | `HC07_Canopy_Steel_Frame_DRAFT.md` | Embedment and block footing (about 1.2 x 1.2 x 1.2 m) [TBC] | , or a proprietary impact-rated bollard with a supplier ce |
 | 134 | `HC07_Canopy_Steel_Frame_DRAFT.md` | Proprietary cold-rolled purlins (10 m spans, about 1.8 m centres) and deck: supplier design for G, snow drift (accidental) and uplift [TBC supplier] | . |
-| 135 | `HC08_Office_Frame_DRAFT.md` | column moments. DBR §10 software analysis is not done; this replaces it for now and is recorded as a limitation. C32/40 in situ, B500B, cover 30 mm beams and columns [ASSUMED] | . Calc script: HC08_office_frame_calc.py. |
+| 135 | `HC08_Office_Frame_DRAFT.md` | column moments. DBR §10 software analysis is not done; this replaces it for now and is recorded as a limitation. C32/40 in situ, B500B, cover 30 mm beams and columns [ASSUMED] | . Calc script: HC08 office frame calc. |
 | 136 | `HC08_Office_Frame_DRAFT.md` | / Edge, floor / 2/3 x (15.04 x 2.5) + rib + cladding 1.35 x 2.0 [ASSUMED] | / 31.3 / |
 | 137 | `HC08_Office_Frame_DRAFT.md` | ## Columns 400 x 400 (sway frame; l0 = 1.3h = 4.7 m [ASSUMED] | , λ = 41 > λ_lim, so second order by nominal curvature, e2 |
 | 138 | `HC08_Office_Frame_DRAFT.md` | spacing 300 mm ≤ 400 mm. Links H8 @ 300 in the intermediate region (Table 12.3: s_max,col = 20φ = 320 ≤ min(h, b, 300) = 300 mm); closer spacing in the end regions [CHECK Table 12.3 end-region rule] | . Minimum A_s = max(0.1 N/f_yd = 173; 0.002 A_c = 320) mm² |
@@ -146,11 +153,11 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 141 | `HC09_Gatehouse_DRAFT.md` | / Glazing or cladding on the beams / 1.5 kN/m [ASSUMED] | / |
 | 142 | `HC09_Gatehouse_DRAFT.md` | ## Roof slab (two-way, l_y/l_x = 1.33, four edges simply supported: BS 8110-1 Table 3.13 α_sx 0.093 [CHECK] | ) |
 | 143 | `HC10_Office_Pad_Reinforcement_DRAFT.md` | Code: BS EN 1992-1-1:2023 + UK NA. C32/40, B500B, d_dg 36 mm (D_lower 20 mm [ASSUMED] | ). Cover 50 mm as modelled (DBR §7 minimum: 25 + 15 agains |
-| 144 | `HC10_Office_Pad_Reinforcement_DRAFT.md` | No shear or punching reinforcement needed. The short-shear-span enhancement for compact footings was ignored (safe). [CHECK the β formula, b_b definition and the k_pb cap in 8.4.2 and 8.4.3] |  |
-| 145 | `HC10_Office_Pad_Reinforcement_DRAFT.md` | ver 30 + link 8 = 38 mm: l_bd 522 mm; l_0 = k_ls l_bd, k_ls 1.0 → 522, 1.2 → 626 [CHECK k_ls in 11.5: Aditya to read in the licensed viewer; the PDF is DRM-protected so it was not machine-read. Result is the same for either value] | / Lap ≥ 626 mm. Model: 40φ = 640 mm (config REBAR_LAP |
+| 144 | `HC10_Office_Pad_Reinforcement_DRAFT.md` | No shear or punching reinforcement needed. The short-shear-span enhancement for compact footings was ignored (safe). [CHECK the β formula, b_b definition and the k_pb cap in 8.4.2 and 8.4.3] | |
+| 145 | `HC10_Office_Pad_Reinforcement_DRAFT.md` | ver 30 + link 8 = 38 mm: l_bd 522 mm; l_0 = k_ls l_bd, k_ls 1.0 → 522, 1.2 → 626 [CHECK k_ls in 11.5: to be confirmed against the licensed standard. Result is the same for either value] | / Lap ≥ 626 mm. Model: 40φ = 640 mm (config REBAR_LAP |
 | 146 | `HC11_Precast_Lifting_DRAFT.md` | Assumptions [ASSUMED] | : dynamic/handling factor ψ = 1.5 (crane lift and tilting; |
 | 147 | `HC11_Precast_Lifting_DRAFT.md` | = 2.56 MPa; cracking checked on the characteristic moment including ψ. Lifting inserts, their capacity, embedment and edge distances are the supplier's design [TBC, register I3] | . |
-| 148 | `HC12_Ground_Slab_TR34_DRAFT.md` | 4th edition method. TR34 is not in the licensed document set: formulae, load factors and fibre coefficients are from the author's knowledge of TR34 and are marked [CHECK TR34] | . Calc script: HC12_slab_calc.py. |
+| 148 | `HC12_Ground_Slab_TR34_DRAFT.md` | 4th edition method. TR34 is not in the licensed document set: formulae, load factors and fibre coefficients are from the author's knowledge of TR34 and are marked [CHECK TR34] | . Calc script: HC12 slab calc. |
 | 149 | `HC12_Ground_Slab_TR34_DRAFT.md` | / Pallet / 1 000 kg (9.81 kN) / [ASSUMED max] | / |
 | 150 | `HC12_Ground_Slab_TR34_DRAFT.md` | x 3 pallets x 4 levels / 2 (front/rear) + 1.5 kN rack = 60.4 kN characteristic; back-to-back uprights 300 mm apart; base plates 100 x 100 / Calculated; plate [ASSUMED] | / |
 | 151 | `HC12_Ground_Slab_TR34_DRAFT.md` | / Reach-truck load wheel / 40 kN static, polyurethane, contact pressure 7 MPa (contact radius 43 mm) / [ASSUMED, typical 2 t reach truck] | / |
@@ -162,12 +169,12 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 157 | `HC12_Ground_Slab_TR34_DRAFT.md` | + M_n)/(1 − a/3l) at a/l ≥ 0.2; dual loads + 1.8 x/l (M_p + M_n); edge: (π(M_p + M_n) + 4M_n)/(1 − 2a/3l) at a/l ≥ 0.2, with 20% load transfer at a doweled joint / [CHECK TR34] | / |
 | 158 | `HC12_Ground_Slab_TR34_DRAFT.md` | / Punching / Loaded area of a back-to-back pair (100 x 500 mm), perimeter at 2d, d = 0.75h, v_min = 0.035 k^1.5 √f_ck / [CHECK TR34] | / |
 | 159 | `HC13_Dock_Wall_DRAFT.md` | 300 mm; base 400 mm under the apron; underside 1.9 m below platform level (0.45 m below the apron formation). C32/40, cover 50 mm (yard de-icing salts assumed, XD3/XF4 [CHECK BS 8500] | ). |
-| 160 | `HC13_Dock_Wall_DRAFT.md` | ## Actions [ASSUMED] |  |
+| 160 | `HC13_Dock_Wall_DRAFT.md` | ## Actions [ASSUMED] | |
 | 161 | `HC14_Secondary_Steel_DRAFT.md` | Governing: zone B with doors open, about 80 cm³ (10 m) and 97 cm³ (11 m); I about 540 / 720 cm⁴ for L/150. Section from supplier tables [TBC] | . |
-| 162 | `HC15_Thermal_Movement_DRAFT.md` | ## Basis [ASSUMED] |  |
+| 162 | `HC15_Thermal_Movement_DRAFT.md` | ## Basis [ASSUMED] | |
 | 163 | `HC15_Thermal_Movement_DRAFT.md` | take their own movement. Dock wall: joints every 10 m (HC13). Cladding and rails: sliding sleeves and expansion details by the supplier at about 20 to 30 m centres [TBC] | . |
 | 164 | `HC15_Thermal_Movement_DRAFT.md` | superseded by HC16 and T06) (undrained, DA1, c_u 75 kPa, rough joint-column moments: X wind 83 kNm, Y wind 72 kNm each, characteristic, x1.15 second-order allowance [ASSUMED] | ): e ≤ 0.30 m (inside B/6, full contact), use ≤ 0.24. Fu |
-| 165 | `HC16_Joint_Footing_DRAFT.md` | ## Actions for each joint column, characteristic [ASSUMED, rough values from HC15, not from analysis] |  |
+| 165 | `HC16_Joint_Footing_DRAFT.md` | ## Actions for each joint column, characteristic [ASSUMED, rough values from HC15, not from analysis] | |
 | 166 | `HC16_Joint_Footing_DRAFT.md` | HC03 single footings. The difference in settlement between these footings and their neighbours is small, but it cannot be quantified without ground investigation data [TBC, T05] | . |
 | 167 | `HC16_Joint_Footing_DRAFT.md` | / Holding-down of the canopy column on the line F joint footings / As HC03 Part 3 [TBC, HC07] | / |
 | 168 | `HC17_Laps_Anchorage_DRAFT.md` | 1 362 sets, 13 718 bars; shapes 00, 11, 21, 51; plus 42 A142 sheets (411 m²). Lengths: Revit bar length rounded up to 25 mm [ASSUMED UK practice; BS 8666 not held] | . No rolling margin or wastage. |
@@ -193,7 +200,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 188 | `M11_P2_Structural_Checks_DRAFT.md` | Result: column section OK for FL3. Footing sliding governs: OK only with full passive resistance (about 10–20 mm movement, acceptable for an accidental action [ASSUMED] | ) or slab restraint. Classes: FL4 (500 kN) bending 0.47 bu |
 | 189 | `M11_P2_Structural_Checks_DRAFT.md` | Uplift acts through the deck on the top (tension) flange: stabilising. OK in both cases. The HC07 [TBC] | flag on line 30 is closed by HC07 Part 2 and this cross-che |
 | 190 | `M13b_alternative_checks_results.md` | and workflow as the original calculations; different method. These are alternative calculations (A in the M13 register), not independent checks. Assumptions marked [ASSUMED] | . |
-| 191 | `M13b_alternative_checks_results.md` | ### (a) Dynamic hard-impact formula (EN 1991-1-7 Annex C form) F = v sqrt(k m), m = 7.0 t, k = 300 kN/m [ASSUMED] |  |
+| 191 | `M13b_alternative_checks_results.md` | ### (a) Dynamic hard-impact formula (EN 1991-1-7 Annex C form) F = v sqrt(k m), m = 7.0 t, k = 300 kN/m [ASSUMED] | |
 | 192 | `M13b_alternative_checks_results.md` | / Impact speed v (m/s) [ASSUMED] | / F_dyn (kN) / F_dyn / static 5W (345 kN) / |
 | 193 | `M13b_alternative_checks_results.md` | ### (a) Global factor of safety form (unfactored weights; common target FoS >= 1.10 for flotation [ASSUMED target] | ) |
 | 194 | `SA01_Frame_Analysis_DRAFT.md` | software. Its checks are equilibrium (below) and agreement with closed-form hand results. Cross-check with Robot or Tekla Structural Designer before any real use [TBC: brief in SA02_Commercial_Crosscheck_Brief_DRAFT.md] | . |
@@ -209,7 +216,7 @@ NLD-DC-001. Generated 2026-12-02 04:37 by `make_project_documents.py`: every [AS
 | 204 | `M11_P1_Pond_Uplift_Mitigation_DRAFT.md` | Consequences: about 1 800 m³ more excavation and fill (balanced by the surplus); inlet and outlet chambers need their own flotation check at 23.5 [TBC] | ; liner and protection geotextile by the supplier. |
 | 205 | `M11_P3_exceedance_pond_results.md` | threshold: FFL 25.30 vs apron 24.10 (1.20 m) and car park about 24.85 (0.45 m): above the 150 mm minimum; external levels fall away from the buildings in T16/T19 [ASSUMED from the grading intent; no proposed TIN surface] | . |
 | 206 | `M11_T17c_Swept_Path_Results_DRAFT.md` | touches the square corner where the access road meets the apron (x 80, y 72), with about zero clearance. That corner needs a kerb radius or taper (about 6–10 m [TBC by re-run] | ) / |
-| 207 | `M12_Highways_and_Circulation_Review_DRAFT.md` | Written 2026-11-29 16:15 (Europe/London). Portfolio project NLD-DC-001. DRAFT. Self-check against the model and earlier studies; local standards are flagged [CHECK] | where not held. |
+| 207 | `M12_Highways_and_Circulation_Review_DRAFT.md` | Portfolio project NLD-DC-001. DRAFT. Self-check against the model and earlier studies; local standards are flagged [CHECK] | where not held. |
 | 208 | `M12_Highways_and_Circulation_Review_DRAFT.md` | / Road level 22.2–22.6 m AOD vs design flood 22.0 / Recorded / T16, T04 / Safe access in the FRA [CHECK] | / |
 | 209 | `M12_Highways_and_Circulation_Review_DRAFT.md` | / Apron depth 40 m in front of the dock face / Consistent with common 35–40 m guidance for 16.5 m artics [CHECK operator] | / |
 | 210 | `M12_Highways_and_Circulation_Review_DRAFT.md` | about 4 400 + office 2 x 300) / 45 spaces is about 1 per 110 m². B8 standards are typically maximum rates around 1 per 150–250 m² for warehousing plus office rates [CHECK North Northamptonshire parking standard] | . Provision is plausible but unconfirmed / |

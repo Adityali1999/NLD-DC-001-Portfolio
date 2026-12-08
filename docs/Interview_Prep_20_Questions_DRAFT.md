@@ -1,5 +1,13 @@
 # NLD-DC-001: 20 technical interview questions and answers (DRAFT)
-Written 2026-11-28 16:48 (Europe/London). Answers describe the actual decisions in the project files and their limits. Nothing here claims an independent check. Reference in brackets = the calculation or note to open if asked for detail.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 28 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Answers describe the actual decisions in the project files and their limits. Nothing here claims an independent check. Reference in brackets = the calculation or note to open if asked for detail.
 
 ## Precast reinforced-concrete design
 **1. Why precast concrete rather than a steel portal frame?**

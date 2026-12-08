@@ -1,6 +1,13 @@
 # M11-P2 structural checks: forklift impact, canopy uplift LTB, office slab plate model (DRAFT)
-Written 2026-11-29 06:18 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Self-check only, not independently verified.**
-Scripts and results: `M11_P2_forklift_canopy_calc.py` / `_results.txt`; `M11_P2_robot_slab_plate.ps1` / `M11_P2_robot_slab_plate_results.txt`; Robot models `M11_P2_slab_A_h100/h50/h25.rtd`.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Scripts and results: M11 P2 forklift canopy calc / results; M11 P2 robot slab plate / M11 P2 robot slab plate results; Robot models `M11_P2_slab_A_h100/h50/h25.rtd`.
 
 ## 1. Forklift accidental impact on internal warehouse columns
 Basis: BS EN 1991-1-7:2006+A1 4.4 with UK NA NA.2.21 (recommended value): **F = 5W at 0.75 m** above floor; W from BS EN 1991-1-1 Table 6.5. Accidental combination, γ_c 1.2, γ_s 1.0 (EC2 Table 2.1N). **Forklift class FL3 (W = 69 kN) [ASSUMED: 2.5 t counterbalance / reach trucks; confirm with the operator].**

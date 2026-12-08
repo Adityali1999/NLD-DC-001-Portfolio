@@ -1,6 +1,13 @@
 # M10-A6 Reopened serviceability review: groundwater 23.5, settlement and differential movement (DRAFT)
-Written 2026-11-29 03:58 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Self-check (not independent).**
-Script `M10_A6_serviceability_calc.py` (runs T06 and T06 Part 2 in memory; their files unchanged), results `M10_A6_serviceability_results.txt`.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Calculation: M10 A6 serviceability calc (runs T06 and T06 Part 2 in memory; their files unchanged), results M10 A6 serviceability results.
 Review instruction (2026-11-29): retain 23.5 m AOD as an adverse groundwater scenario; reassess settlement serviceability; do not redesign until the governing criteria are justified.
 
 ## 1. Groundwater 23.5 m AOD (retained as an adverse scenario)

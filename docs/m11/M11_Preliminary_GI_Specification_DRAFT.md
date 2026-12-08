@@ -1,5 +1,13 @@
 # M11 Preliminary ground investigation specification (DRAFT)
-Written 2026-11-29 16:12 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - scope for future validation, not a contract specification.**
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio project NLD-DC-001. **DRAFT - scope for future validation, not a contract specification.**
 
 It consolidates:
 - T05 §10 (desk study GI scope);
@@ -56,11 +64,11 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 ## 5. Deliverables expected from the GI contractor
 - **Factual report:** AGS 4 data and logs.
 - **Interpretative report:**
-  - ground model revision;
-  - characteristic values;
-  - groundwater regime;
-  - gas risk;
-  - aggressive ground.
+ - ground model revision;
+ - characteristic values;
+ - groundwater regime;
+ - gas risk;
+ - aggressive ground.
 - **Then the designer re-runs T05/T06, M10-A6 and M11-P1, and revisits the 350 mm pad level (M11-L1) once the as-designed formation is confirmed.**
 
 ## 6. Not included (state, do not assume)

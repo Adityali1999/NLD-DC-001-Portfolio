@@ -1,5 +1,12 @@
 # PM03 Scope of works (DRAFT)
-NLD-DC-001 Industrial Distribution Centre. Written 2026-12-01 20:20 (Europe/London). **Portfolio project: fictional client, real site east of Oundle. DRAFT, LOD 300, not for construction, no independent review.**
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
 
 ## 1. Purpose
 Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a distribution centre as a professional portfolio, using real public site data, reproducible calculations and a Revit model, and publish it honestly with its limits.
@@ -25,7 +32,7 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 | Geotechnical desk study and preliminary foundations | Ground investigation (external, X1) |
 | Civil: levels, earthworks, pavements, drainage strategy, access, parking | Hydraulic network model with licensed rainfall (X4) |
 | BIM: Revit 2026 model, IFC4 georeferenced, clash checks (Revit + Navisworks) | Supplier designs: precast connections, cladding, purlins, levellers, sprinklers (X8) |
-| Swept paths (Vehicle Tracking, forward runs) | Reverse docking swept paths (X7, needs the user at the software) |
+| Swept paths (Vehicle Tracking, forward runs) | Reverse docking swept paths (X7, needs manual reverse-drive input in the swept-path software) |
 | Outline fire strategy | Fire engineer / Building Control approval (X10) |
 | Portfolio publication (online repository, case study, learning package) | Construction stage documents (method statements, ITPs, H&S file) |
 
@@ -39,4 +46,4 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 - Known modelling limitation: pad footings modelled 350 mm higher than the T06 design level (M11-L1, X14).
 
 ## 6. Deliverables
-See `18_Final_Delivery/Delivery/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md` (FD07) and the repository `MASTER_DELIVERABLE_INDEX.md`.
+See NLD-DC-001 MASTER DOCUMENT REGISTER (FD07) and the repository `MASTER_DELIVERABLE_INDEX.md`.

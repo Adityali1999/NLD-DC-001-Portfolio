@@ -1,5 +1,12 @@
 # M10-F1/F2 Verification register and assumptions register (DRAFT)
-Written 2026-11-29 (Europe/London). Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION.**
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 29 November 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
 Verification levels used here (distinct, never merged):
 - **SC: self-check**: the same author rechecks by hand, script or a second method.
 - **CX: computational cross-check**: a different program, by the same author (own solver SA01; Autodesk Robot 2026). **Not independent.**
@@ -25,7 +32,7 @@ Verification levels used here (distinct, never merged):
 | T13 / T13b cracking | pass; 50% GGBS | SC | T13, T13b | EC2:2023 9.2, Annex D; BS 8500-1 A.8.2 | Heat data |
 | T06 + UKPD + M10-A6 foundations | settlement ≤ 53 mm adverse | SC (sensitivity) | T06, UKPD, M10_A6 | EN 1997-1:2004 Annex H criteria (informative) | GI, oedometer |
 | Load combinations (all) | factors agree | SC against the NA | M10_B7 | EN 1990 UK NA Tables NA.A1.1, NA.A1.2(A), (B) | – |
-| Model geometry / clashes | 0 Revit warnings; **pocket top-mat conflict found** (M10_B5) | SC (Revit audit, script) | run logs; M10_B5 | – | Navisworks clash (M11); fix top mat (M11) |
+| Model geometry / clashes | 0 Revit warnings; **pocket top-mat conflict found** (M10_B5) | SC (Revit audit, script) | model check records; M10_B5 | – | Navisworks clash (M11); fix top mat (M11) |
 | Drawings vs calcs | PF notes quote the calcs | SC | calc index §D | – | IR |
 | **Independent professional review** | **none** | – | – | – | Whole package |
 

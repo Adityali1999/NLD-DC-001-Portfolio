@@ -1,5 +1,13 @@
 # CS01 CDM designer risk register (DRAFT)
-NLD-DC-001. Written 2026-12-01 20:20 (Europe/London). Portfolio exercise in the form a designer would keep under CDM 2015 (designer duties: eliminate, reduce, inform). Not a project under a real appointment. **E** = eliminated by design, **R** = reduced, **I** = information to pass on.
+
+| | |
+|---|---|
+| Project | NLD-DC-001 Industrial Distribution Centre – portfolio design study |
+| Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
+| Date | 1 December 2026 |
+| Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
+
+Portfolio exercise in the form a designer would keep under CDM 2015 (designer duties: eliminate, reduce, inform). Not a project under a real appointment. **E** = eliminated by design, **R** = reduced, **I** = information to pass on.
 
 | # | Hazard | Phase | Design response | E/R/I | Residual information for the contractor |
 |---|---|---|---|---|---|
