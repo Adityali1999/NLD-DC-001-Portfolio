@@ -38,7 +38,7 @@ Develop a preliminary (RIBA Stage 2–3 equivalent) multi-discipline design of a
 
 ## 4. Level of development
 - Model: **LOD 300** (geometry and sizes of primary elements; placeholders for connections, envelope, secondary steel).
-- Calculations: hand checks HC01–HC19, T-series technical notes, SA01 own frame solver, SA02 Autodesk Robot cross-checks; all self- or alternative-checked by the same author; none independently verified.
+- Calculations: hand checks HC01–HC19, T-series technical notes, SA01 plane-frame analysis, SA02 Autodesk Robot cross-checks; all self- or alternative-checked by the same author; none independently verified.
 
 ## 5. Exclusions and constraints
 - No paid data, software purchases or licensed standards reproduced (standards cited by clause only).

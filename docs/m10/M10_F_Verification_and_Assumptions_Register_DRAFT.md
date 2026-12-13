@@ -9,7 +9,7 @@
 
 Verification levels used here (distinct, never merged):
 - **SC: self-check**: the same author rechecks by hand, script or a second method.
-- **CX: computational cross-check**: a different program, by the same author (own solver SA01; Autodesk Robot 2026). **Not independent.**
+- **CX: computational cross-check**: a different program, by the same author (SA01 plane-frame analysis; Autodesk Robot 2026). **Not independent.**
 - **IR: independent professional review**: a qualified engineer not involved in the design. **None exists for this project.**
 
 ## F1 Verification register

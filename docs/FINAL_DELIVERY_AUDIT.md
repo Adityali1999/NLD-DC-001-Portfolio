@@ -53,7 +53,7 @@ Screenshots (actual exports from model update, `audit_img/`):
 |---|---|
 | DBR | Rev P30 (+ HC17, HC18, T13b register rows) |
 | Calculation package | 18 hand checks HC01–HC18, SA01, SA02, T03–T21, T13/T13b, T14; indexed |
-| Analysis / verification | SA01 own solver; SA02 Robot 2026 confirms (2D frames). **No independent engineer review** |
+| Analysis / verification | SA01 plane-frame analysis; SA02 Robot 2026 confirms (2D frames). **No independent engineer review** |
 | Assumptions | No GI (ground assumed); FEH rainfall assumed; heat of hydration assumed (T13b); EN 1993-1-8/EN 1090-2, TR34, CIRIA C766 not held |
 | Drawings | PF-01–PF-06 P01, notes current; PF-05 shows the joint tie as a note (sketch `HC18_slotted_joint_tie_detail.png`) |
 | Warnings / clashes | 0 Revit warnings; intentional placeholder solid contacts; no Navisworks clash run |
