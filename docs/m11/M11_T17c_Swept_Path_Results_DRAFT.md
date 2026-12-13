@@ -9,6 +9,20 @@
 
 Portfolio project NLD-DC-001. **DRAFT - NOT FOR CONSTRUCTION. Self-check; Education licence (non-commercial).**
 
+## Status note (13 December 2026)
+
+![Vehicle Tracking runs 1 and 2 on the base drawing](../assets/images/T17c_vehicle_tracking_runs.png)
+
+*Screen capture of the Civil 3D base drawing: inbound run 1 from the access road and forward run 2 along the north strip, with the FTA 2016 design articulated vehicle (16.48 m). The 8 m kerb radius at the road/apron corner is shown.*
+
+| Item | Status |
+|---|---|
+| HGV access from the access road to the apron (runs 1 and 2) | Done in Vehicle Tracking; corner finding T17c-1 fixed with an 8 m kerb radius |
+| Reverse docking, all 8 docks | **Not verified in Vehicle Tracking.** Checked with a project kinematic model (T23): 8 of 8 docks feasible with both neighbours occupied, smallest clearance 1.38 m; docks D6 to D8 need a blind-side reverse |
+| Outbound runs, other docks, fire appliance route | Not run in Vehicle Tracking |
+
+Until the reverse runs are done in Vehicle Tracking (Park Vehicle or AutoDrive), the 40 m apron depth rests on the T23 self-check only.
+
 Software: Autodesk Civil 3D 2027 with Vehicle Tracking 2027 (Education).
 - **Base:** `T17b_Vehicle_Tracking_Base.dxf`, regenerated 29/11/2026 from config D1t. Layer VT-PATH holds the design paths; the D8 trailer is on its own layer and frozen for the test.
 - **Vehicle:** FTA 2016 Design Articulated Vehicle (British library): 16.48 m long, 2.55 m wide, 6.6 m kerb-to-kerb turning radius, 3.0 s lock-to-lock.
