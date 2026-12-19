@@ -6,7 +6,7 @@
 | Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Scheduled on 1 December 2026 from the NLD-DC-001 model, design revision D1w. **LOD 300 placeholders: not for fabrication, procurement or pricing.** Volumes are Revit computed volumes or solid geometry; steel mass = volume x 7 850 kg/m3 only for true-section placeholders.
+Scheduled on 1 December 2026 from the NLD-DC-001 model, design revision D1w. LOD 300 placeholders: not for fabrication, procurement or pricing. Volumes are Revit computed volumes or solid geometry; steel mass = volume x 7 850 kg/m3 only for true-section placeholders.
 
 | Schedule | File | Rows | Total volume (m3) |
 |---|---|---|---|

@@ -7,7 +7,7 @@
 | Date | 29 November 2026 |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-These items **cannot** be closed inside the project with existing software, free public data and self-checking. Each states why, what unblocks it, and what the project did instead.
+These items cannot be closed inside the project with existing software, free public data and self-checking. Each states why, what unblocks it, and what the project did instead.
 
 | # | Requirement | Why it is external | What unblocks it | Interim measure in the project | Affects |
 |---|---|---|---|---|---|

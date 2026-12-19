@@ -34,13 +34,13 @@ title: NLD-DC-001 Industrial Distribution Centre
 
 | Measure | Value |
 |---|---|
-| Necessary documents for a preliminary design package (124) | **87%** – 93 produced, 29 partial ([register](project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md)) |
+| Necessary documents for a preliminary design package (124) | 87% – 93 produced, 29 partial ([register](project-documents/NLD-DC-001_MASTER_DOCUMENT_REGISTER.md)) |
 | All 205 documents of a full project register | 58% – construction, handover and MEP items are out of scope |
-| Verification | Every governing component has an alternative calculation or a software cross-check (Robot, Navisworks, Vehicle Tracking); **0% independent review** |
+| Verification | Every governing component has an alternative calculation or a software cross-check (Robot, Navisworks, Vehicle Tracking); 0% independent review |
 
 ## Explore
 
-| Section | What you will find |
+| Section | Contents |
 |---|---|
 | [Scope of works](project-documents/PM03_Scope_of_Works_DRAFT.md) | What was designed, what was not, and why |
 | [Calculation package](CALCULATION_PACKAGE_INDEX.md) | Hand checks HC01–HC19, technical notes, SA01/SA02 analysis |
@@ -73,11 +73,11 @@ title: NLD-DC-001 Industrial Distribution Centre
 
 ## Design highlights
 
-- **Stability without bracing:** cantilever precast columns share gable wind through steel head ties; checked by hand, by a plane-frame analysis with P-Delta (SA01), and in Robot Structural Analysis 2026 (2D and 3D).
-- **Checks that changed the design:** early-age thermal cracking (CEM I fails, 50% GGBS adopted); laps and anchorage (beam bars re-detailed into the columns); slotted robustness tie across the movement joint; pond ballast specification tightened after an alternative uplift check.
-- **BIM:** Revit 2026 model with 0 failures and 0 warnings, model check records, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
-- **Coordination beyond "zero warnings":** in-model clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified in that run). A re-run on the latest IFC remains outstanding.
-- **Swept paths:** Autodesk Vehicle Tracking (FTA 2016 artic): inbound access and forward apron runs completed. The corner was revised to an 8 m kerb radius. Reverse docking and outbound tracking remain outstanding.
+- Stability without bracing: cantilever precast columns share gable wind through steel head ties; checked by hand, by a plane-frame analysis with P-Delta (SA01), and in Robot Structural Analysis 2026 (2D and 3D).
+- Checks that changed the design: early-age thermal cracking (CEM I fails, 50% GGBS adopted); laps and anchorage (beam bars re-detailed into the columns); slotted robustness tie across the movement joint; pond ballast specification tightened after an alternative uplift check.
+- BIM: Revit 2026 model with 0 failures and 0 warnings, model check records, georeferenced IFC4, bar bending schedule and model schedules generated on every run.
+- Coordination beyond "zero warnings": in-model clash checks on every run plus Navisworks Clash Detective (2 538 hard clashes classified, 0 unclassified in that run). A re-run on the latest IFC remains outstanding.
+- Swept paths: Autodesk Vehicle Tracking (FTA 2016 artic): inbound access and forward apron runs completed. The corner was revised to an 8 m kerb radius. Reverse docking and outbound tracking remain outstanding.
 
 ![Structural framework](assets/images/Structural_framework.png)
 ![Foundations and reinforcement](assets/images/Foundations_and_reinforcement.png)

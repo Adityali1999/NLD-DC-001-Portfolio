@@ -6,7 +6,7 @@
 | Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Generated 2026-12-08 22:22 by make project documents from the standards actually cited in the project documents. **Licensed texts are held privately for reading only; they are cited by clause and never reproduced or uploaded.** Where a document says a standard is not held, its use is marked [CHECK] there.
+Generated 2026-12-08 22:22 by make project documents from the standards actually cited in the project documents. Licensed texts are held privately for reading only; they are cited by clause and never reproduced or uploaded. Where a document says a standard is not held, its use is marked [CHECK] there.
 
 | Standard / guidance | Subject | Cited in (files) | Number of files |
 |---|---|---|---|

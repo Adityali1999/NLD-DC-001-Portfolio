@@ -7,7 +7,7 @@
 | Date | 1 December 2026 |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-England, Approved Documents as the route. Status words: **Addressed** (project document exists), **Partial**, **Not addressed**, **External** (needs a specialist or approval). Nothing here is a compliance certificate.
+England, Approved Documents as the route. Status words: Addressed (project document exists), Partial, Not addressed, External (needs a specialist or approval). Nothing here is a compliance certificate.
 
 | Part | Requirement | Status | Evidence / gap |
 |---|---|---|---|

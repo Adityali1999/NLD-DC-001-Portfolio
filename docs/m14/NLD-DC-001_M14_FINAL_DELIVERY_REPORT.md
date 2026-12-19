@@ -27,8 +27,8 @@
 | 12 | Visual learning package: 30 modules with project-specific diagrams | Visual learning index |
 
 ## 2. Partially completed
-- **Navisworks clash work:** done in M11, but its classified results are not yet re-run on the latest IFC. In-model clash checks run on every model update (0 genuine / 0 unclassified at model update).
-- **Drawings:** sketches only for civil/geotechnical. No reinforcement detail sheets per member.
+- Navisworks clash work: done in M11, but its classified results are not yet re-run on the latest IFC. In-model clash checks run on every model update (0 genuine / 0 unclassified at model update).
+- Drawings: sketches only for civil/geotechnical. No reinforcement detail sheets per member.
 
 ## 3. Blocked (external register X1–X15)
 - GI and winter groundwater;
@@ -60,10 +60,10 @@
 14. Footing level gap mis-stated (0.20 → 0.35 m).
 
 ## 5. Defects resolved
-- **In model and documents:** 1, 2, 3 (by detail + model trim), 4 (ballast design), 5, 6, 7, 11, 12, 13, 14.
-- **Shown adequate:** 10 (steel adequate on the plate envelope).
-- **Design notes only:** 8, 9.
-- **Not modelled:** the 350 mm level itself (X14).
+- In model and documents: 1, 2, 3 (by detail + model trim), 4 (ballast design), 5, 6, 7, 11, 12, 13, 14.
+- Shown adequate: 10 (steel adequate on the plate envelope).
+- Design notes only: 8, 9.
+- Not modelled: the 350 mm level itself (X14).
 
 ## 6. Assumptions changed
 - Side-rail capacities: catalogue side-rail table instead of the purlin proxy.
@@ -83,11 +83,11 @@
 | Roof panel | 0.34 |
 
 ## 8. Model changes (this block)
-- **Run 155557:** gatehouse roof retyped to C40/50.
-- **Run 160440:** 80 purlin/rail placeholders relabelled.
-- **Run 205629 (D1v):** pond membrane at 22.20 + ballast 22.20-23.00 (replaces EN-POND-LINER); 3 accessible bays, 9 EV-ready bays, charger post, cycle shelter (M12). issued, 0 failed, 0/0 warnings.
-- **revise fix (D1v):** the HC09 gatehouse routine no longer forces the roof back to 'DC RC Slab 200' when it carries its own C40/50 duplicate type; this stops 44 gatehouse rebar sets being rebuilt every run. Confirmed by model update (created 0).
-- **Earlier today:**
+- Gatehouse roof retyped to C40/50.
+- 80 purlin/rail placeholders relabelled.
+- D1v: pond membrane at 22.20 + ballast 22.20-23.00 (replaces EN-POND-LINER); 3 accessible bays, 9 EV-ready bays, charger post, cycle shelter (M12)..
+- revise fix (D1v): the HC09 gatehouse routine no longer forces the roof back to 'DC RC Slab 200' when it carries its own C40/50 duplicate type; this stops 44 gatehouse rebar sets being rebuilt every run. Confirmed by model update (created 0).
+- Earlier today:
  - pocket top mats;
  - HT3E/JL3;
  - terrain mesh;
@@ -105,16 +105,16 @@ See the M13 report. Software cross-checks:
 - Vehicle Tracking (forward runs).
 
 ## 10. Deliverable inventory
-- **Index:** `MASTER_DELIVERABLE_INDEX.md` (generated from the repository).
-- **Learning package:** 30 module folders; READMEs completed by the end of the block (see `NLD-DC-001_VISUAL_LEARNING_INDEX.md` for per-module status).
+- Index: `MASTER_DELIVERABLE_INDEX.md` (generated from the repository).
+- Learning package: 30 module folders; READMEs completed by the end of the block (see `NLD-DC-001_VISUAL_LEARNING_INDEX.md` for per-module status).
 
 ## 11. Remaining external requirements
 NLD-DC-001 EXTERNAL REQUIREMENTS REGISTER (X1–X15).
 
 ## 12. Recommended next actions
-2. **Decide on the footing level correction (X14).** The options are:
- - **A:** leave it as a documented limitation;
- - **B:** a model revision to lower the pads 350 mm, with rebar/pocket/stub rebuild.
+2. Decide on the footing level correction (X14). The options are:
+ - A: leave it as a documented limitation;
+ - B: a model revision to lower the pads 350 mm, with rebar/pocket/stub rebuild.
 3. 30 minutes at Vehicle Tracking: reverse into D8 and outbound (X7).
 4. Parking items: 3 accessible bays, 9 EV-ready bays, charger and cycle shelter now modelled (D1v, model update). Still open: driver walkway and footway crossing.
 5. Alternative checks for the forklift (energy method) and pond uplift (second method).
@@ -125,9 +125,9 @@ Work completed after the main report.
 | Item | Result | Evidence |
 |---|---|---|
 | D1v saved | Pond membrane + ballast, 3 accessible bays, 9 EV-ready bays, charger, cycle shelter; saved 30/11 00:07:44; re-run model issue 30/11/2026 created 0 (gatehouse rebar ping-pong fix confirmed) | model check records |
-| M13b alternative checks (same author, different method; not independent) | Forklift: Annex C dynamic force 0.2–0.4 of static 5W (static governs); fibre-integration M_Rd within 0.4% of M11-P2; sliding 0.85 with tan δ (M11-P2's 1.03 is the cautious bound). Ground slab: Westergaard first-crack stresses near or above plain flexural strength at rack legs near joints, so local cracking is expected and the fibre post-crack capacity is essential (HC12 ULS unchanged). Pond: FoS 1.13 agrees, but the limit is 23.52 m AOD at 18 kN/m³ (0.02 m margin) and 17 kN/m³ fails: **specification tightened to γ ≥ 19 kN/m³ tested** | M13b alternative checks results; M11-P1 addendum |
+| M13b alternative checks (same author, different method; not independent) | Forklift: Annex C dynamic force 0.2–0.4 of static 5W (static governs); fibre-integration M_Rd within 0.4% of M11-P2; sliding 0.85 with tan δ (M11-P2's 1.03 is the cautious bound). Ground slab: Westergaard first-crack stresses near or above plain flexural strength at rack legs near joints, so local cracking is expected and the fibre post-crack capacity is essential (HC12 ULS unchanged). Pond: FoS 1.13 agrees, but the limit is 23.52 m AOD at 18 kN/m³ (0.02 m margin) and 17 kN/m³ fails: specification tightened to γ ≥ 19 kN/m³ tested | M13b alternative checks results; M11-P1 addendum |
 | Verification register | 0 self-check-only rows (was 3); all rows have an alternative calculation or a software cross-check; still 0 independent | M13 register |
-| D1w pedestrian routes | Drivers' walkway apron → gatehouse (CV-WALK-DRV1/2); 2 m footway A605 → car park on the side away from HGVs (CV-FOOT-ACC/RD). model issue 30/11/2026 issued, 4 created, 0 failed, 0/0 warnings, no clash pairs for review; 4 LD 150 slabs in IFC 002041; saved 00:21:51 | run log, clash report |
+| D1w pedestrian routes | Drivers' walkway apron → gatehouse (CV-WALK-DRV1/2); 2 m footway A605 → car park on the side away from HGVs (CV-FOOT-ACC/RD). model issue 30/11/2026, no clash pairs for review; 4 LD 150 slabs in IFC; | run log, clash report |
 | Consistency matrix | 22 rows: 18 match, 3 documented mismatch, 1 partial | M13 matrix |
 
 Still open: X14 footing level (default kept: documented limitation, option A), reverse docking swept path (needs Aditya at Vehicle Tracking), Navisworks re-run on the latest IFC, and the external items X1–X15.

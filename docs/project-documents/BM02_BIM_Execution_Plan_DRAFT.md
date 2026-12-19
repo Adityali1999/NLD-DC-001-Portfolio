@@ -23,7 +23,7 @@ Portfolio project. Follows the ISO 19650 structure in outline (standard not repr
 - Every model change passes a model check gate: it is accepted only if every check passes, 0 failures and no new warnings; otherwise roll back. Every run writes run <stamp>.
 - Every model element carries a unique mark (instance comments). Marks are the key between model, IFC, clash reports and schedules (id marks latest).
 - placeholder solid is used for placeholders without families (connections, envelope, steel); names never contain ':' or ';'.
-- Design revisions D1 … D1w are controlled by `config.DESIGN_REV`; deletions by mark pattern in revise.
+- Design revisions D1 to D1w are recorded in the design decision register; superseded elements are removed at each revision.
 
 ## 3. Level of information need (BM05)
 

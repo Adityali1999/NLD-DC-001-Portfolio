@@ -7,7 +7,7 @@
 | Date | 28 November 2026 |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Every item is a preliminary calculation: **self-checked only, not independently verified** (status ladder: Modelled > Calculated > Analysed > Verified). Design basis: NLD-DC-001 Design Basis Report Rev P37. Decisions are recorded in each document with their date.
+Every item is a preliminary calculation: self-checked only, not independently verified (status ladder: Modelled > Calculated > Analysed > Verified). Design basis: NLD-DC-001 Design Basis Report Rev P37. Decisions are recorded in each document with their date.
 
 ## A. Structural calculations
 | ID | Subject | Calculation file(s) | Key result | Status |
@@ -62,12 +62,12 @@ Every item is a preliminary calculation: **self-checked only, not independently 
 
 ## D. Model, calculation and drawing consistency (checked 2026-11-28 16:53)
 
-> **P03 note (9 December 2026, documentation review):** this section records the check of 28 November 2026 (model D1q). Superseded at D1z: rebar 1 704 sets, 14 244 bars, 74.6 t; warehouse pad tops lowered to the T06 level (D1x); pocket voids cut in the pocket footings; gatehouse roof uses its own C40/50 slab type; Navisworks clash detection run on the D1z IFC (2 724 clashes, all classified, one genuine item C3 open); T22 drainage network modelled. The table below is kept as the record of that date.
+> P03 note (9 December 2026, documentation review): this section records the check of 28 November 2026 (model D1q). Superseded at D1z: rebar 1 704 sets, 14 244 bars, 74.6 t; warehouse pad tops lowered to the T06 level (D1x); pocket voids cut in the pocket footings; gatehouse roof uses its own C40/50 slab type; Navisworks clash detection run on the D1z IFC (2 724 clashes, all classified, one genuine item C3 open); T22 drainage network modelled. The table below is kept as the record of that date.
 
 | Check | Result |
 |---|---|
-| Latest model issue | model issue 28/11/2026 (D1q): issued, 0 failed, Revit warnings 0 / 0; rebar 1 362 sets; model saved 18:02:21 (10.9 MB) |
-| IFC | NLD-DC-001 DRAFT 20261128 180106 (BNG coordinates) |
+| Latest model issue | model issue 28/11/2026 (D1q); rebar 1 362 sets; |
+| IFC | NLD-DC-001 DRAFT, issue of 28/11/2026 (BNG coordinates) |
 | Member sizes model vs calcs | Columns 600 x 600, beams 400 x 1000, footings 3.5 / 4.5 m, office and gatehouse sizes, dock wall, canopy, pavements: match the calcs (generated from config, which cites the calcs) |
 | Known model-vs-design differences (stated on the drawings) | Warehouse pad tops modelled at FFL (design 0.35 m below); pocket voids not cut (embedment shown by stubs); envelope, doors, purlins, sprinkler plant, pond and markings are LOD 300 placeholders; gatehouse roof shares a slab type labelled C32/40 (design C40/50) |
 | Clashes | 0 Revit warnings. Intentional placeholder solid contacts: compartment wall crossing the joint link ties (fire-stopping detail), purlins on beams, cladding on column faces. No Navisworks clash run |

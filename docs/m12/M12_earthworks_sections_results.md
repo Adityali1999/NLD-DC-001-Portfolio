@@ -1,4 +1,4 @@
-# M12 earthworks sections (existing EA LiDAR vs proposed, from config D1u)
+# M12 Earthworks sections: existing ground (EA LiDAR) against proposed levels
 
 | | |
 |---|---|

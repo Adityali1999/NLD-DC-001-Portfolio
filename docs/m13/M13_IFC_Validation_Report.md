@@ -6,7 +6,7 @@
 | Client | Hypothetical (portfolio study). Real site east of Oundle used as a setting only; no connection with the landowner |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Generated 2026-11-29 21:00 by M13 model qa from `issued IFC model`.
+Checked on 29/11/2026 against the issued IFC model.
 
 | Check | Result | Status |
 |---|---|---|

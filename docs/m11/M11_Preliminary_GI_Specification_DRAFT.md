@@ -7,7 +7,7 @@
 | Date | 29 November 2026 |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Portfolio project NLD-DC-001. **DRAFT - scope for future validation, not a contract specification.**
+Portfolio project NLD-DC-001. DRAFT - scope for future validation, not a contract specification.
 
 It consolidates:
 - T05 §10 (desk study GI scope);
@@ -18,10 +18,10 @@ It consolidates:
 
 Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 
-**Every item exists to close a named design uncertainty.** Each one is ranked:
-- **A:** changes a size or level;
-- **B:** confirms an assumption;
-- **C:** construction or environmental.
+Every item exists to close a named design uncertainty. Each one is ranked:
+- A: changes a size or level;
+- B: confirms an assumption;
+- C: construction or environmental.
 
 ## 1. Exploratory holes (about 14 positions; model coordinates in m)
 
@@ -39,7 +39,7 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 | Test | Where | Closes |
 |---|---|---|
 | SPT N with depth; energy-ratio certificate | All BHs | Gravel φ', settlement E' (T06 used E' 30–50 MPa) |
-| Falling- or rising-head permeability | BH7 and two warehouse BHs | Pond underdrain option A discharge (1.8 l/s used an **assumed** k of 5 x 10⁻⁴ m/s); dewatering for 23.45 formations |
+| Falling- or rising-head permeability | BH7 and two warehouse BHs | Pond underdrain option A discharge (1.8 l/s used an assumed k of 5 x 10⁻⁴ m/s); dewatering for 23.45 formations |
 | BRE 365 soakage | Car park, WS4 | Infiltration (T21 assumed no infiltration) |
 | CBR (plate or DCP) | Apron, road, car park | T20 pavement thickness |
 
@@ -47,7 +47,7 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 
 | Item | Duration | Closes |
 |---|---|---|
-| Standpipes with data loggers in BH1, BH5, BH7, plus one at the north site edge | **Over a full winter (October to April), plus a pre-construction summer reading** | Adverse 23.5 m AOD retained in M10-A6; pond uplift (M11-P1); dock key 22.90 and pad formations 23.45 relative to the water table. Monitoring **confirms** the assumption; it does not replace the ballast |
+| Standpipes with data loggers in BH1, BH5, BH7, plus one at the north site edge | Over a full winter (October to April), plus a pre-construction summer reading | Adverse 23.5 m AOD retained in M10-A6; pond uplift (M11-P1); dock key 22.90 and pad formations 23.45 relative to the water table. Monitoring confirms the assumption; it does not replace the ballast |
 | Ground-gas monitoring (CH₄, CO₂, O₂, flow, atmospheric pressure) | 6 visits over 3 months, including falling pressure (CIRIA C665 intent) | Historic gravel pit 0.3–0.5 km south (UKPD correction 2); gas protection measures for the office and gatehouse |
 | River level correlation (EA gauge data) | Same period | Groundwater–Nene continuity (T05) |
 
@@ -57,19 +57,19 @@ Basis: the intent of BS 5930 and EN 1997-2 (licensed texts not reproduced).
 |---|---|---|
 | Classification: moisture content, Atterberg limits, PSD | All strata | Shrink–swell (gatehouse, kerbs), gravel fines |
 | Undrained triaxial / consolidation (oedometer) | Clay U100s from BH1–BH6 | c_u,k 50 kPa at the top (T05) and settlement parameters |
-| BRE SD1 suite: pH, water-soluble and total sulfate, total sulfur (pyrite) | Clay and groundwater | Concrete class: **AC-2s is assumed**; pyritic Upper Lias could raise it (T05) |
+| BRE SD1 suite: pH, water-soluble and total sulfate, total sulfur (pyrite) | Clay and groundwater | Concrete class: AC-2s is assumed; pyritic Upper Lias could raise it (T05) |
 | Contamination screen (metals, PAH, TPH, asbestos) | Topsoil and any made ground | Reuse of the 2 400 m³ surplus and ballast soil (M11-P1 needs γ ≥ 18 kN/m³ compacted) |
 | Compaction tests (Proctor) on site-won soil | Gravel and clay | Ballast density for the pond and platform fill |
 
 ## 5. Deliverables expected from the GI contractor
-- **Factual report:** AGS 4 data and logs.
-- **Interpretative report:**
+- Factual report: AGS 4 data and logs.
+- Interpretative report:
  - ground model revision;
  - characteristic values;
  - groundwater regime;
  - gas risk;
  - aggressive ground.
-- **Then the designer re-runs T05/T06, M10-A6 and M11-P1, and revisits the 350 mm pad level (M11-L1) once the as-designed formation is confirmed.**
+- Then the designer re-runs T05/T06, M10-A6 and M11-P1, and revisits the 350 mm pad level (M11-L1) once the as-designed formation is confirmed.
 
 ## 6. Not included (state, do not assume)
 - Geophysics (only needed if karst or old pit backfill extends onto the site).

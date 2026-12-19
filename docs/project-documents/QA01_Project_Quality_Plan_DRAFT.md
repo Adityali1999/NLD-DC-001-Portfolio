@@ -19,8 +19,8 @@ Portfolio project. Describes the controls actually used; it does not claim a cer
 
 | Control | How | Evidence |
 |---|---|---|
-| Model change control | Commit gate (all phases OK, 0 failed, no new warnings) or rollback | run |
-| Revision control | `config.DESIGN_REV` (D1 … D1w); code and model backed up before each revision | the project records |
+| Model change control | A model update is kept only if it adds no errors or warnings; otherwise it is reverted | model records |
+| Revision control | Design revisions D1 to D1w; model backed up before each revision | the project records |
 | Calculation checking | Self-check, alternative calculation (A), software cross-check (C); independent (I) = none | M13 verification register |
 | Model–calculation consistency | Matrix re-run after each revision | M13 consistency matrix (18/3/1) |
 | Model health | Revit warnings 0/0 required; IFC validation | Run logs; M13 IFC validation |

@@ -13,11 +13,11 @@ Portfolio project, DRAFT.
 
 | Item | Value | Source |
 |---|---|---|
-| Revit internal origin | British National Grid E 504 700, N 287 980 | `config.SITE_E`, `SITE_N`; setup _site_position` |
-| Model elevation 0.00 | FFL = 25.30 m AOD (ODN) | `config.SITE_FFL_AOD` (T19, raised from 25.00, decision 28/11/2026) |
-| Geographic position (sun studies) | 52.4797 N, 0.4598 W | `config.SITE_LAT/LON` (M11 correction) |
-| Horizontal CRS | OSGB36 / British National Grid, EPSG:27700 | `config.IFC_GEOREF` |
-| Vertical datum | Ordnance Datum Newlyn (named in the CRS description) | `config.IFC_GEOREF` |
+| Revit internal origin | British National Grid E 504 700, N 287 980 | Model setup (shared coordinates) |
+| Model elevation 0.00 | FFL = 25.30 m AOD (ODN) | Model setup (T19, raised from 25.00, decision 28/11/2026) |
+| Geographic position (sun studies) | 52.4797 N, 0.4598 W | Model setup (M11 correction) |
+| Horizontal CRS | OSGB36 / British National Grid, EPSG:27700 | IFC export settings |
+| Vertical datum | Ordnance Datum Newlyn (named in the CRS description) | IFC export settings |
 | Project north | Grid aligned to BNG (no rotation) | setup |
 
 ## 2. Model levels relative to the datum

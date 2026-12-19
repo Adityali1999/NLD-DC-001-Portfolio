@@ -61,7 +61,7 @@ Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and
 | 49 | `UK_PUBLIC_DATA_SITE_INVESTIGATION.md` | / Sulfate AC-2s / [ASSUME] / No public data / Keep [TBC] | ; BRE SD1 testing in the GI / |
 | 50 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / [ASSUMED] | / Engineering assumption made because real data does not |
 | 51 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / [TBC] | / To be determined by the engineer (read the code / m |
-| 52 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | the frame analyses, but no engineer has reviewed the calculations and the Vehicle Tracking run is not done. All soil and groundwater parameters, and every value tagged [ASSUMED] | , are unverified assumptions. |
+| 52 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | the frame analyses, but no engineer has reviewed the calculations and the Vehicle Tracking run is not done. All soil and groundwater parameters, and every value tagged [ASSUMED] |, are unverified assumptions. |
 | 53 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | (status ladder: "Modelled" with calculations behind it). Items still open are listed in §13 and marked [TBC] | . |
 | 54 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | conservative for snow and wind). Rural, open farmland, about 60 km or more from the sea (The Wash): [TBC] | measure. |
 | 55 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | about 200 m SSE, has outline consent for up to 65 dwellings and 65 extra-care units (19/01355/OUT, 2020): HGV yard noise and lighting at the boundary need assessment [TBC] | . Site status (T16, 28/11/2026): the placement is west of |
@@ -93,12 +93,12 @@ Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and
 | 81 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Canopy drift: geometry / h = 10.0 − 6.0 = 4.0 m; b₁ = 55 m (warehouse, snow source); b₂ = 8 m (canopy). [TBC] | verify b₁/b₂ convention on Figure B2 / Calculated / |
 | 82 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Orography / Not significant, c_o = 1.0 [ASSUMED] | : gentle Nene valley, 24 to 28 m AOD. [TBC] check slop |
 | 83 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Orography / Not significant, c_o = 1.0 [ASSUMED]: gentle Nene valley, 24 to 28 m AOD. [TBC] | check slopes against Figure NA.2 / UK NA Fig. NA.2 / |
-| 84 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | #### 8.4.1 Warehouse external pressure coefficients (h = 10 m, 80 x 55 m, flat roof, sharp eaves [ASSUMED] | , no parapet) |
+| 84 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | #### 8.4.1 Warehouse external pressure coefficients (h = 10 m, 80 x 55 m, flat roof, sharp eaves [ASSUMED] |, no parapet) |
 | 85 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Dock doors open (dominant north face) / Openings ≥ 3 × the rest [ASSUMED] | : c_pi = 0.9 c_pe. North face windward: 0.9 × 0.7 = +0.6 |
 | 86 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | rest [ASSUMED]: c_pi = 0.9 c_pe. North face windward: 0.9 × 0.7 = +0.63. Doors in a side zone: down to 0.9 × −1.2 = −1.08 (area-weighted c_pe at the doors [TBC] | once the door layout is fixed) / Persistent ULS, γ_Q = |
 | 87 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | (decision: Aditya, 27/11/2026). Doors are not assumed shut in a storm. This is more onerous than PD 6688-1-4, which permits treating doors-open as accidental. Reason [TBC, Aditya's words] | / EN 7.2.9(3), PD 6688-1-4 / |
 | 88 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | Layout [ASSUMED from model grid] | : precast roof beams 400 x 1000 span 11 m (55 m direction) |
-| 89 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Roof build-up (sheeting, insulation, purlins, services) / 0.25 kN/m² [ASSUMED, adopted by Aditya 27/11/2026] | , to be replaced by the roofing supplier's figure × 10 m / |
+| 89 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Roof build-up (sheeting, insulation, purlins, services) / 0.25 kN/m² [ASSUMED, adopted by Aditya 27/11/2026] |, to be replaced by the roofing supplier's figure × 10 m / |
 | 90 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Must resist net uplift: ≈ 33 kN per bearing (north spans, doors open). The placeholder dowels in the model must be designed for tension, not just shear [TBC] | / |
 | 91 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | / Columns and foundations / Overall uplift not yet checked [TBC] | ; column and footing self-weight expected to govern / |
 | 92 | `NLD-DC-001_Design_Basis_Report_DRAFT.md` | Gable roof beam (x = 0, [ASSUMED] | a beam on the gable grid line), north span, tributary wid |
@@ -117,7 +117,7 @@ Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and
 | 105 | `HC02_Warehouse_Column_DRAFT.md` | / τ_Rd,c (8.27, axial ignored) / 0.66/1.4 x (100 x 0.00457 x 40 x 36/537.5)^(1/3); d_dg = 16 + 20 = 36 mm [ASSUMED D = 20 mm] | / 0.50 MPa ≥ 0.35, OK / |
 | 106 | `HC02_Warehouse_Column_DRAFT.md` | / Slab + waterproofing / (0.2 x 25 + 0.5 [ASSUMED finishes] | ) x 10 x 4 (half the 8 m depth) / 220 kN / |
 | 107 | `HC02_Warehouse_Column_DRAFT.md` | / Eccentricity / Corbel bearing 200 mm out from the column face [ASSUMED] | : e = 300 + 200 / 0.50 m / |
-| 108 | `HC02_Warehouse_Column_DRAFT.md` | ### Method 2: global magnification (O.8.2, Formula O.24), EI = 0.4 E_cd I_c / (1 + φ_eff) (O.3); φ(∞, t0) = 1.8 [ASSUMED] | , φ_eff = φ x M_qp/M_Ed |
+| 108 | `HC02_Warehouse_Column_DRAFT.md` | ### Method 2: global magnification (O.8.2, Formula O.24), EI = 0.4 E_cd I_c / (1 + φ_eff) (O.3); φ(∞, t0) = 1.8 [ASSUMED] |, φ_eff = φ x M_qp/M_Ed |
 | 109 | `HC03_Warehouse_Pocket_Footing_DRAFT.md` | Footing concrete C32/40, cast in place in an open excavation [ASSUMED, DBR §6/§7 TBC] | : f_cd = 1.0 x 1.0 x 32 / 1.5 = 21.3 MPa (k_cip applies on |
 | 110 | `HC03_Warehouse_Pocket_Footing_DRAFT.md` | x 1.0 x 32 / 1.5 = 21.3 MPa (k_cip applies only to members cast deep in the ground without casing, 4.3.3(4), so not here); f_ctm = 3.0 MPa; cover 50 mm on blinding [ASSUMED] | . |
 | 111 | `HC03_Warehouse_Pocket_Footing_DRAFT.md` | x 3.5 x 1.5 m, are OK with the canopy column on them. The canopy holding-down bolts need anchoring into the footing for 34 kN tension plus the 28 kNm base moment [TBC with the base plate design, HC07] | . |
@@ -127,11 +127,11 @@ Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and
 | 115 | `HC04_Office_Slab_DRAFT.md` | / Ground floor slab / Ground-bearing (B2 3.0 kN/m²): TR34 or nominal mesh [TBC] | / |
 | 116 | `HC04_Office_Slab_DRAFT.md` | / Holes, stair opening / Stair position unknown: trimming steel around the opening [TBC] | / |
 | 117 | `HC04_Office_Slab_DRAFT.md` | / Fire / 250 mm with 25 mm cover is ample for REI 60 (axis distance about 30 mm) [CHECK EN 1992-1-2] | / |
-| 118 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Pad / 150 mm long, 350 mm wide (25 mm in from each beam side), 10 mm thick, elastomeric [ASSUMED type] | / config.PAD_ / |
+| 118 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Pad / 150 mm long, 350 mm wide (25 mm in from each beam side), 10 mm thick, elastomeric [ASSUMED type] | – |
 | 119 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Horizontal (wind and stability transfer, robustness ties) / [TBC: needs the DBR §9 stability concept and the §12 robustness class] | / / |
 | 120 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Pad material limit / f_bed from the pad supplier / [TBC supplier] | / |
 | 121 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Δa2 = Δa3 (construction deviations) / 25 mm [ASSUMED, to be set from the precaster's tolerance class to BS EN 13670] | / |
-| 122 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Joint gap between the two beam ends / 20 mm [ASSUMED] | , so each beam has 300 − 10 = 290 mm of column head / |
+| 122 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Joint gap between the two beam ends / 20 mm [ASSUMED] |, so each beam has 300 − 10 = 290 mm of column head / |
 | 123 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | / Grout in the beam sleeve / Non-shrink grout, strength not less than the C40 used above [ASSUMED, supplier TBC] | ; corrugated sleeve / / |
 | 124 | `HC05_Roof_Beam_Bearing_Connection_DRAFT.md` | cannot provide continuity: tie detail: bolted steel plates and strap across the joint, tied to the column-head plate [Decision 27/11/2026]. Design in HC06 [TBC] | / |
 | 125 | `HC06_Head_Ties_and_Tie_Plates_DRAFT.md` | next beam. The 150 kN tie goes from the beam-end top plate down to a plate on the column's inner face below the beam soffit (bracket). Geometry needs a detail drawing [TBC] | / |
@@ -142,11 +142,11 @@ Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and
 | 130 | `HC07_Canopy_Steel_Frame_DRAFT.md` | in compression and unrestrained over 7.0 m; the top-flange restraint from the purlins is ignored (conservative). Properties I_z 764 cm⁴, I_t 14.7 cm⁴, I_w 0.164 dm⁶ [CHECK tables] | . |
 | 131 | `HC07_Canopy_Steel_Frame_DRAFT.md` | / Anchorage in concrete / Cast-in headed bolts with anchor plates, h_ef = 400 mm; cone N_Rk,c ≈ 8.9 √32 x 400^1.5 = 403 kN, /1.5 = 269 kN ≫ 48 kN [CHECK EN 1992-4, not in the licensed set] | . Edge distance to the warehouse footing edge 0.75 m ≥ 1.5 |
 | 132 | `HC07_Canopy_Steel_Frame_DRAFT.md` | 0.65 kN/m² does not tip it. 1.8 m rejected (margin 1.15, sudden failure mode); 2.2 m rejected (over-sized, yard space). Reinforcement: nominal mesh top and bottom [TBC] | . |
-| 133 | `HC07_Canopy_Steel_Frame_DRAFT.md` | Embedment and block footing (about 1.2 x 1.2 x 1.2 m) [TBC] | , or a proprietary impact-rated bollard with a supplier ce |
+| 133 | `HC07_Canopy_Steel_Frame_DRAFT.md` | Embedment and block footing (about 1.2 x 1.2 x 1.2 m) [TBC] |, or a proprietary impact-rated bollard with a supplier ce |
 | 134 | `HC07_Canopy_Steel_Frame_DRAFT.md` | Proprietary cold-rolled purlins (10 m spans, about 1.8 m centres) and deck: supplier design for G, snow drift (accidental) and uplift [TBC supplier] | . |
 | 135 | `HC08_Office_Frame_DRAFT.md` | column moments. DBR §10 software analysis is not done; this replaces it for now and is recorded as a limitation. C32/40 in situ, B500B, cover 30 mm beams and columns [ASSUMED] | . Calc script: HC08 office frame calc. |
 | 136 | `HC08_Office_Frame_DRAFT.md` | / Edge, floor / 2/3 x (15.04 x 2.5) + rib + cladding 1.35 x 2.0 [ASSUMED] | / 31.3 / |
-| 137 | `HC08_Office_Frame_DRAFT.md` | ## Columns 400 x 400 (sway frame; l0 = 1.3h = 4.7 m [ASSUMED] | , λ = 41 > λ_lim, so second order by nominal curvature, e2 |
+| 137 | `HC08_Office_Frame_DRAFT.md` | ## Columns 400 x 400 (sway frame; l0 = 1.3h = 4.7 m [ASSUMED] |, λ = 41 > λ_lim, so second order by nominal curvature, e2 |
 | 138 | `HC08_Office_Frame_DRAFT.md` | spacing 300 mm ≤ 400 mm. Links H8 @ 300 in the intermediate region (Table 12.3: s_max,col = 20φ = 320 ≤ min(h, b, 300) = 300 mm); closer spacing in the end regions [CHECK Table 12.3 end-region rule] | . Minimum A_s = max(0.1 N/f_yd = 173; 0.002 A_c = 320) mm² |
 | 139 | `HC08_Office_Frame_DRAFT.md` | EN 1997-1 (2004, 6.6.2(16)): on soft or firm clay, settlements are to be calculated when the ratio of bearing resistance to SLS load is below 3 [CHECK the 2024 edition wording] | . |
 | 140 | `HC09_Gatehouse_DRAFT.md` | / G / slab h x 25 + 1.0 kN/m² roof finishes and insulation [ASSUMED] | / |
@@ -209,10 +209,10 @@ Generated 2026-12-08 22:22 by make project documents: every [ASSUMED], [TBC] and
 | 197 | `T13_Crack_Widths_DRAFT.md` | / Stage / Free strain [ASSUMED] | / εsm − εcm / wk / Result / |
 | 198 | `T13b_Footing_Early_Age_Cracking_DRAFT.md` | 2.5 W/mK, specific heat 1.0 kJ/kgK; top face h 10 W/m²K under polythene, pocket faces h 3.3 (void former); sides and base cast against moist sand and gravel (k 2.0) [ASSUMED] | . 2D ignores heat loss in the third direction: core temper |
 | 199 | `T13b_Footing_Early_Age_Cracking_DRAFT.md` | / External restraint / (D.4) at thermal equilibrium, R_ax,1 = 0.2 for a pad cast on blinding over granular ground [ASSUMED] | / |
-| 200 | `T13b_Footing_Early_Age_Cracking_DRAFT.md` | / Concrete / C32/40, binder 360 kg/m³ [ASSUMED] | , α 10 x 10⁻⁶/K (EC2 default) / |
+| 200 | `T13b_Footing_Early_Age_Cracking_DRAFT.md` | / Concrete / C32/40, binder 360 kg/m³ [ASSUMED] |, α 10 x 10⁻⁶/K (EC2 default) / |
 | 201 | `T13b_Footing_Early_Age_Cracking_DRAFT.md` | / Binders [ASSUMED typical heat data, no EN 12390-14/15 tests] | / CEM I 42.5N: Q∞ 480 kJ/kg, class CR. CEM I + 50% GGBS: 37 |
 | 202 | `T15_Docks_and_Dock_Wall_DRAFT.md` | / Pit / RC box 2.0 x 2.0 x 0.6 m deep inside the platform fill, 200 mm walls and base, front edge = top of the dock wall; supplier support reactions [TBC] | / Nominal; designed with the supplier's loads / |
-| 203 | `M11_P1_Pond_Uplift_Mitigation_DRAFT.md` | / Groundwater discharge / Continuous when GW > 22.9: about 1.8 l/s (Dupuit, gravel k 5 x 10⁻⁴ m/s [ASSUMED] | , saturated thickness 2.5 m): needs consent; adds to the 5 |
+| 203 | `M11_P1_Pond_Uplift_Mitigation_DRAFT.md` | / Groundwater discharge / Continuous when GW > 22.9: about 1.8 l/s (Dupuit, gravel k 5 x 10⁻⁴ m/s [ASSUMED] |, saturated thickness 2.5 m): needs consent; adds to the 5 |
 | 204 | `M11_P1_Pond_Uplift_Mitigation_DRAFT.md` | Consequences: about 1 800 m³ more excavation and fill (balanced by the surplus); inlet and outlet chambers need their own flotation check at 23.5 [TBC] | ; liner and protection geotextile by the supplier. |
 | 205 | `M11_P3_exceedance_pond_results.md` | threshold: FFL 25.30 vs apron 24.10 (1.20 m) and car park about 24.85 (0.45 m): above the 150 mm minimum; external levels fall away from the buildings in T16/T19 [ASSUMED from the grading intent; no proposed TIN surface] | . |
 | 206 | `M11_T17c_Swept_Path_Results_DRAFT.md` | touches the square corner where the access road meets the apron (x 80, y 72), with about zero clearance. That corner needs a kerb radius or taper (about 6–10 m [TBC by re-run] | ) / |

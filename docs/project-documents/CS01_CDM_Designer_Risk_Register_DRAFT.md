@@ -7,7 +7,7 @@
 | Date | 1 December 2026 |
 | Status | DRAFT – preliminary design, self-checked only, not independently verified, not for construction |
 
-Portfolio exercise in the form a designer would keep under CDM 2015 (designer duties: eliminate, reduce, inform). Not a project under a real appointment. **E** = eliminated by design, **R** = reduced, **I** = information to pass on.
+Portfolio exercise in the form a designer would keep under CDM 2015 (designer duties: eliminate, reduce, inform). Not a project under a real appointment. E = eliminated by design, R = reduced, I = information to pass on.
 
 | # | Hazard | Phase | Design response | E/R/I | Residual information for the contractor |
 |---|---|---|---|---|---|
